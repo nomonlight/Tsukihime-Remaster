@@ -1,0 +1,6016 @@
+[
+ {
+  "old": "icon/cursor0.bmp",
+  "old_file": "tsukihime-2000/assets/icon/cursor0.bmp",
+  "status": "approximate",
+  "remake_files": [
+   "TsukiREbuild/web/assets/ui/DISP_PARTS_JA/lineBreak_a.webp"
+  ]
+ },
+ {
+  "old": "icon/cursor1.bmp",
+  "old_file": "tsukihime-2000/assets/icon/cursor1.bmp",
+  "status": "approximate",
+  "remake_files": [
+   "TsukiREbuild/web/assets/ui/DISP_PARTS_JA/pageBreak_a.webp"
+  ]
+ },
+ {
+  "old": "icon/doffcur.bmp",
+  "old_file": "tsukihime-2000/assets/icon/doffcur.bmp",
+  "status": "approximate",
+  "remake_files": [
+   "TsukiREbuild/web/assets/ui/DISP_PARTS_JA/scroll_slider.webp"
+  ]
+ },
+ {
+  "old": "icon/doncur.bmp",
+  "old_file": "tsukihime-2000/assets/icon/doncur.bmp",
+  "status": "approximate",
+  "remake_files": [
+   "TsukiREbuild/web/assets/ui/DISP_PARTS_JA/scroll_slider.webp"
+  ]
+ },
+ {
+  "old": "icon/uoffcur.bmp",
+  "old_file": "tsukihime-2000/assets/icon/uoffcur.bmp",
+  "status": "approximate",
+  "remake_files": [
+   "TsukiREbuild/web/assets/ui/DISP_PARTS_JA/scroll_slider.webp"
+  ]
+ },
+ {
+  "old": "icon/uoncur.bmp",
+  "old_file": "tsukihime-2000/assets/icon/uoncur.bmp",
+  "status": "approximate",
+  "remake_files": [
+   "TsukiREbuild/web/assets/ui/DISP_PARTS_JA/scroll_slider.webp"
+  ]
+ },
+ {
+  "old": "image/bg/bg_01a.jpg",
+  "old_file": "tsukihime-2000/assets/image/bg/bg_01a.jpg",
+  "status": "mapped",
+  "remake_files": [
+   "TsukiREbuild/web/assets/img/IMG0285.avif"
+  ]
+ },
+ {
+  "old": "image/bg/bg_01b.jpg",
+  "old_file": "tsukihime-2000/assets/image/bg/bg_01b.jpg",
+  "status": "mapped",
+  "remake_files": [
+   "TsukiREbuild/web/assets/img/IMG0302.avif"
+  ]
+ },
+ {
+  "old": "image/bg/bg_01c.jpg",
+  "old_file": "tsukihime-2000/assets/image/bg/bg_01c.jpg",
+  "status": "mapped",
+  "remake_files": [
+   "TsukiREbuild/web/assets/img/IMG0297.avif"
+  ]
+ },
+ {
+  "old": "image/bg/bg_01d.jpg",
+  "old_file": "tsukihime-2000/assets/image/bg/bg_01d.jpg",
+  "status": "mapped",
+  "remake_files": [
+   "TsukiREbuild/web/assets/img/IMG0298.avif"
+  ]
+ },
+ {
+  "old": "image/bg/bg_02a.jpg",
+  "old_file": "tsukihime-2000/assets/image/bg/bg_02a.jpg",
+  "status": "mapped",
+  "remake_files": [
+   "TsukiREbuild/web/assets/img/IMG0305.avif"
+  ]
+ },
+ {
+  "old": "image/bg/bg_02b.jpg",
+  "old_file": "tsukihime-2000/assets/image/bg/bg_02b.jpg",
+  "status": "mapped",
+  "remake_files": [
+   "TsukiREbuild/web/assets/img/IMG0306.avif"
+  ]
+ },
+ {
+  "old": "image/bg/bg_03a.jpg",
+  "old_file": "tsukihime-2000/assets/image/bg/bg_03a.jpg",
+  "status": "mapped",
+  "remake_files": [
+   "TsukiREbuild/web/assets/img/IMG0286.avif"
+  ]
+ },
+ {
+  "old": "image/bg/bg_03b.jpg",
+  "old_file": "tsukihime-2000/assets/image/bg/bg_03b.jpg",
+  "status": "mapped",
+  "remake_files": [
+   "TsukiREbuild/web/assets/img/IMG0304.avif"
+  ]
+ },
+ {
+  "old": "image/bg/bg_03c.jpg",
+  "old_file": "tsukihime-2000/assets/image/bg/bg_03c.jpg",
+  "status": "mapped",
+  "remake_files": [
+   "TsukiREbuild/web/assets/img/IMG0296.avif"
+  ]
+ },
+ {
+  "old": "image/bg/bg_04.jpg",
+  "old_file": "tsukihime-2000/assets/image/bg/bg_04.jpg",
+  "status": "mapped",
+  "remake_files": [
+   "TsukiREbuild/web/assets/img/IMG0323.avif"
+  ]
+ },
+ {
+  "old": "image/bg/bg_05a.jpg",
+  "old_file": "tsukihime-2000/assets/image/bg/bg_05a.jpg",
+  "status": "mapped",
+  "remake_files": [
+   "TsukiREbuild/web/assets/img/IMG0338.avif"
+  ]
+ },
+ {
+  "old": "image/bg/bg_05b.jpg",
+  "old_file": "tsukihime-2000/assets/image/bg/bg_05b.jpg",
+  "status": "approximate",
+  "remake_files": [
+   "TsukiREbuild/web/assets/img/IMG0338.avif"
+  ]
+ },
+ {
+  "old": "image/bg/bg_06a.jpg",
+  "old_file": "tsukihime-2000/assets/image/bg/bg_06a.jpg",
+  "status": "mapped",
+  "remake_files": [
+   "TsukiREbuild/web/assets/img/IMG0345.avif"
+  ]
+ },
+ {
+  "old": "image/bg/bg_06b.jpg",
+  "old_file": "tsukihime-2000/assets/image/bg/bg_06b.jpg",
+  "status": "mapped",
+  "remake_files": [
+   "TsukiREbuild/web/assets/img/IMG0347.avif"
+  ]
+ },
+ {
+  "old": "image/bg/bg_06c.jpg",
+  "old_file": "tsukihime-2000/assets/image/bg/bg_06c.jpg",
+  "status": "mapped",
+  "remake_files": [
+   "TsukiREbuild/web/assets/img/IMG0346.avif"
+  ]
+ },
+ {
+  "old": "image/bg/bg_06d.jpg",
+  "old_file": "tsukihime-2000/assets/image/bg/bg_06d.jpg",
+  "status": "approximate",
+  "remake_files": [
+   "TsukiREbuild/web/assets/img/IMG0345.avif"
+  ]
+ },
+ {
+  "old": "image/bg/bg_06e.jpg",
+  "old_file": "tsukihime-2000/assets/image/bg/bg_06e.jpg",
+  "status": "approximate",
+  "remake_files": [
+   "TsukiREbuild/web/assets/img/IMG0347.avif"
+  ]
+ },
+ {
+  "old": "image/bg/bg_06f.jpg",
+  "old_file": "tsukihime-2000/assets/image/bg/bg_06f.jpg",
+  "status": "mapped",
+  "remake_files": [
+   "TsukiREbuild/web/assets/img/IMG0348.avif"
+  ]
+ },
+ {
+  "old": "image/bg/bg_06g.jpg",
+  "old_file": "tsukihime-2000/assets/image/bg/bg_06g.jpg",
+  "status": "mapped",
+  "remake_files": [
+   "TsukiREbuild/web/assets/img/IMG0346.avif"
+  ]
+ },
+ {
+  "old": "image/bg/bg_07a.jpg",
+  "old_file": "tsukihime-2000/assets/image/bg/bg_07a.jpg",
+  "status": "mapped",
+  "remake_files": [
+   "TsukiREbuild/web/assets/img/IMG0350.avif"
+  ]
+ },
+ {
+  "old": "image/bg/bg_07b.jpg",
+  "old_file": "tsukihime-2000/assets/image/bg/bg_07b.jpg",
+  "status": "mapped",
+  "remake_files": [
+   "TsukiREbuild/web/assets/img/IMG0351.avif"
+  ]
+ },
+ {
+  "old": "image/bg/bg_08a.jpg",
+  "old_file": "tsukihime-2000/assets/image/bg/bg_08a.jpg",
+  "status": "generated",
+  "remake_files": [
+   "asset-mapping/generated/bg/bg_08a.png"
+  ]
+ },
+ {
+  "old": "image/bg/bg_08b.jpg",
+  "old_file": "tsukihime-2000/assets/image/bg/bg_08b.jpg",
+  "status": "generated",
+  "remake_files": [
+   "asset-mapping/generated/bg/bg_08b.png"
+  ]
+ },
+ {
+  "old": "image/bg/bg_09a.jpg",
+  "old_file": "tsukihime-2000/assets/image/bg/bg_09a.jpg",
+  "status": "mapped",
+  "remake_files": [
+   "TsukiREbuild/web/assets/img/IMG0360.avif"
+  ]
+ },
+ {
+  "old": "image/bg/bg_09b.jpg",
+  "old_file": "tsukihime-2000/assets/image/bg/bg_09b.jpg",
+  "status": "mapped",
+  "remake_files": [
+   "TsukiREbuild/web/assets/img/IMG0362.avif"
+  ]
+ },
+ {
+  "old": "image/bg/bg_09c.jpg",
+  "old_file": "tsukihime-2000/assets/image/bg/bg_09c.jpg",
+  "status": "mapped",
+  "remake_files": [
+   "TsukiREbuild/web/assets/img/IMG0359.avif"
+  ]
+ },
+ {
+  "old": "image/bg/bg_10a.jpg",
+  "old_file": "tsukihime-2000/assets/image/bg/bg_10a.jpg",
+  "status": "mapped",
+  "remake_files": [
+   "TsukiREbuild/web/assets/img/IMG0398.avif"
+  ]
+ },
+ {
+  "old": "image/bg/bg_10b.jpg",
+  "old_file": "tsukihime-2000/assets/image/bg/bg_10b.jpg",
+  "status": "approximate",
+  "remake_files": [
+   "TsukiREbuild/web/assets/img/IMG0383.avif"
+  ]
+ },
+ {
+  "old": "image/bg/bg_10c.jpg",
+  "old_file": "tsukihime-2000/assets/image/bg/bg_10c.jpg",
+  "status": "mapped",
+  "remake_files": [
+   "TsukiREbuild/web/assets/img/IMG0386.avif"
+  ]
+ },
+ {
+  "old": "image/bg/bg_10d.jpg",
+  "old_file": "tsukihime-2000/assets/image/bg/bg_10d.jpg",
+  "status": "approximate",
+  "remake_files": [
+   "TsukiREbuild/web/assets/img/IMG0398.avif"
+  ]
+ },
+ {
+  "old": "image/bg/bg_10e.jpg",
+  "old_file": "tsukihime-2000/assets/image/bg/bg_10e.jpg",
+  "status": "approximate",
+  "remake_files": [
+   "TsukiREbuild/web/assets/img/IMG0381.avif"
+  ]
+ },
+ {
+  "old": "image/bg/bg_10f.jpg",
+  "old_file": "tsukihime-2000/assets/image/bg/bg_10f.jpg",
+  "status": "mapped",
+  "remake_files": [
+   "TsukiREbuild/web/assets/img/IMG0388.avif"
+  ]
+ },
+ {
+  "old": "image/bg/bg_11a.jpg",
+  "old_file": "tsukihime-2000/assets/image/bg/bg_11a.jpg",
+  "status": "mapped",
+  "remake_files": [
+   "TsukiREbuild/web/assets/img/IMG0378.avif"
+  ]
+ },
+ {
+  "old": "image/bg/bg_11b.jpg",
+  "old_file": "tsukihime-2000/assets/image/bg/bg_11b.jpg",
+  "status": "mapped",
+  "remake_files": [
+   "TsukiREbuild/web/assets/img/IMG0382.avif"
+  ]
+ },
+ {
+  "old": "image/bg/bg_11c.jpg",
+  "old_file": "tsukihime-2000/assets/image/bg/bg_11c.jpg",
+  "status": "mapped",
+  "remake_files": [
+   "TsukiREbuild/web/assets/img/IMG0366.avif"
+  ]
+ },
+ {
+  "old": "image/bg/bg_11d.jpg",
+  "old_file": "tsukihime-2000/assets/image/bg/bg_11d.jpg",
+  "status": "mapped",
+  "remake_files": [
+   "TsukiREbuild/web/assets/img/IMG0367.avif"
+  ]
+ },
+ {
+  "old": "image/bg/bg_11e.jpg",
+  "old_file": "tsukihime-2000/assets/image/bg/bg_11e.jpg",
+  "status": "approximate",
+  "remake_files": [
+   "TsukiREbuild/web/assets/img/IMG0381.avif"
+  ]
+ },
+ {
+  "old": "image/bg/bg_11f.jpg",
+  "old_file": "tsukihime-2000/assets/image/bg/bg_11f.jpg",
+  "status": "mapped",
+  "remake_files": [
+   "TsukiREbuild/web/assets/img/IMG0367.avif"
+  ]
+ },
+ {
+  "old": "image/bg/bg_12a.jpg",
+  "old_file": "tsukihime-2000/assets/image/bg/bg_12a.jpg",
+  "status": "approximate",
+  "remake_files": [
+   "TsukiREbuild/web/assets/img/IMG1664.avif"
+  ]
+ },
+ {
+  "old": "image/bg/bg_12b.jpg",
+  "old_file": "tsukihime-2000/assets/image/bg/bg_12b.jpg",
+  "status": "approximate",
+  "remake_files": [
+   "TsukiREbuild/web/assets/img/IMG1664.avif"
+  ]
+ },
+ {
+  "old": "image/bg/bg_13a.jpg",
+  "old_file": "tsukihime-2000/assets/image/bg/bg_13a.jpg",
+  "status": "approximate",
+  "remake_files": [
+   "TsukiREbuild/web/assets/img/IMG0484.avif"
+  ]
+ },
+ {
+  "old": "image/bg/bg_13b.jpg",
+  "old_file": "tsukihime-2000/assets/image/bg/bg_13b.jpg",
+  "status": "approximate",
+  "remake_files": [
+   "TsukiREbuild/web/assets/img/IMG0484.avif"
+  ]
+ },
+ {
+  "old": "image/bg/bg_14a.jpg",
+  "old_file": "tsukihime-2000/assets/image/bg/bg_14a.jpg",
+  "status": "generated",
+  "remake_files": [
+   "asset-mapping/generated/bg/bg_14a.png"
+  ]
+ },
+ {
+  "old": "image/bg/bg_14b.jpg",
+  "old_file": "tsukihime-2000/assets/image/bg/bg_14b.jpg",
+  "status": "generated",
+  "remake_files": [
+   "asset-mapping/generated/bg/bg_14b.png"
+  ]
+ },
+ {
+  "old": "image/bg/bg_14c.jpg",
+  "old_file": "tsukihime-2000/assets/image/bg/bg_14c.jpg",
+  "status": "generated",
+  "remake_files": [
+   "asset-mapping/generated/bg/bg_14c.png"
+  ]
+ },
+ {
+  "old": "image/bg/bg_14d.jpg",
+  "old_file": "tsukihime-2000/assets/image/bg/bg_14d.jpg",
+  "status": "approximate",
+  "remake_files": [
+   "TsukiREbuild/web/assets/img/IMG0490.avif"
+  ]
+ },
+ {
+  "old": "image/bg/bg_15a.jpg",
+  "old_file": "tsukihime-2000/assets/image/bg/bg_15a.jpg",
+  "status": "mapped",
+  "remake_files": [
+   "TsukiREbuild/web/assets/img/IMG0489.avif"
+  ]
+ },
+ {
+  "old": "image/bg/bg_15b.jpg",
+  "old_file": "tsukihime-2000/assets/image/bg/bg_15b.jpg",
+  "status": "mapped",
+  "remake_files": [
+   "TsukiREbuild/web/assets/img/IMG0487.avif"
+  ]
+ },
+ {
+  "old": "image/bg/bg_15c.jpg",
+  "old_file": "tsukihime-2000/assets/image/bg/bg_15c.jpg",
+  "status": "mapped",
+  "remake_files": [
+   "TsukiREbuild/web/assets/img/IMG0493.avif"
+  ]
+ },
+ {
+  "old": "image/bg/bg_16a.jpg",
+  "old_file": "tsukihime-2000/assets/image/bg/bg_16a.jpg",
+  "status": "mapped",
+  "remake_files": [
+   "TsukiREbuild/web/assets/img/IMG0501.avif"
+  ]
+ },
+ {
+  "old": "image/bg/bg_16b.jpg",
+  "old_file": "tsukihime-2000/assets/image/bg/bg_16b.jpg",
+  "status": "mapped",
+  "remake_files": [
+   "TsukiREbuild/web/assets/img/IMG0501.avif"
+  ]
+ },
+ {
+  "old": "image/bg/bg_17a.jpg",
+  "old_file": "tsukihime-2000/assets/image/bg/bg_17a.jpg",
+  "status": "approximate",
+  "remake_files": [
+   "TsukiREbuild/web/assets/img/IMG0516.avif"
+  ]
+ },
+ {
+  "old": "image/bg/bg_17b.jpg",
+  "old_file": "tsukihime-2000/assets/image/bg/bg_17b.jpg",
+  "status": "approximate",
+  "remake_files": [
+   "TsukiREbuild/web/assets/img/IMG0516.avif"
+  ]
+ },
+ {
+  "old": "image/bg/bg_18a.jpg",
+  "old_file": "tsukihime-2000/assets/image/bg/bg_18a.jpg",
+  "status": "mapped",
+  "remake_files": [
+   "TsukiREbuild/web/assets/img/IMG0506.avif"
+  ]
+ },
+ {
+  "old": "image/bg/bg_18b.jpg",
+  "old_file": "tsukihime-2000/assets/image/bg/bg_18b.jpg",
+  "status": "mapped",
+  "remake_files": [
+   "TsukiREbuild/web/assets/img/IMG0503.avif"
+  ]
+ },
+ {
+  "old": "image/bg/bg_18c.jpg",
+  "old_file": "tsukihime-2000/assets/image/bg/bg_18c.jpg",
+  "status": "approximate",
+  "remake_files": [
+   "TsukiREbuild/web/assets/img/IMG0504.avif"
+  ]
+ },
+ {
+  "old": "image/bg/bg_18e.jpg",
+  "old_file": "tsukihime-2000/assets/image/bg/bg_18e.jpg",
+  "status": "approximate",
+  "remake_files": [
+   "TsukiREbuild/web/assets/img/IMG0508.avif"
+  ]
+ },
+ {
+  "old": "image/bg/bg_19b.jpg",
+  "old_file": "tsukihime-2000/assets/image/bg/bg_19b.jpg",
+  "status": "mapped",
+  "remake_files": [
+   "TsukiREbuild/web/assets/img/IMG0020.avif"
+  ]
+ },
+ {
+  "old": "image/bg/bg_19c.jpg",
+  "old_file": "tsukihime-2000/assets/image/bg/bg_19c.jpg",
+  "status": "mapped",
+  "remake_files": [
+   "TsukiREbuild/web/assets/img/IMG0027.avif"
+  ]
+ },
+ {
+  "old": "image/bg/bg_19d.jpg",
+  "old_file": "tsukihime-2000/assets/image/bg/bg_19d.jpg",
+  "status": "mapped",
+  "remake_files": [
+   "TsukiREbuild/web/assets/img/IMG0022.avif"
+  ]
+ },
+ {
+  "old": "image/bg/bg_20a.jpg",
+  "old_file": "tsukihime-2000/assets/image/bg/bg_20a.jpg",
+  "status": "mapped",
+  "remake_files": [
+   "TsukiREbuild/web/assets/img/IMG0033.avif"
+  ]
+ },
+ {
+  "old": "image/bg/bg_20b.jpg",
+  "old_file": "tsukihime-2000/assets/image/bg/bg_20b.jpg",
+  "status": "mapped",
+  "remake_files": [
+   "TsukiREbuild/web/assets/img/IMG0035.avif"
+  ]
+ },
+ {
+  "old": "image/bg/bg_22a.jpg",
+  "old_file": "tsukihime-2000/assets/image/bg/bg_22a.jpg",
+  "status": "mapped",
+  "remake_files": [
+   "TsukiREbuild/web/assets/img/IMG0221.avif"
+  ]
+ },
+ {
+  "old": "image/bg/bg_22b.jpg",
+  "old_file": "tsukihime-2000/assets/image/bg/bg_22b.jpg",
+  "status": "mapped",
+  "remake_files": [
+   "TsukiREbuild/web/assets/img/IMG0224.avif"
+  ]
+ },
+ {
+  "old": "image/bg/bg_22c.jpg",
+  "old_file": "tsukihime-2000/assets/image/bg/bg_22c.jpg",
+  "status": "mapped",
+  "remake_files": [
+   "TsukiREbuild/web/assets/img/IMG0222.avif"
+  ]
+ },
+ {
+  "old": "image/bg/bg_23a.jpg",
+  "old_file": "tsukihime-2000/assets/image/bg/bg_23a.jpg",
+  "status": "mapped",
+  "remake_files": [
+   "TsukiREbuild/web/assets/img/IMG0226.avif"
+  ]
+ },
+ {
+  "old": "image/bg/bg_23b.jpg",
+  "old_file": "tsukihime-2000/assets/image/bg/bg_23b.jpg",
+  "status": "mapped",
+  "remake_files": [
+   "TsukiREbuild/web/assets/img/IMG0229.avif"
+  ]
+ },
+ {
+  "old": "image/bg/bg_24a.jpg",
+  "old_file": "tsukihime-2000/assets/image/bg/bg_24a.jpg",
+  "status": "mapped",
+  "remake_files": [
+   "TsukiREbuild/web/assets/img/IMG0235.avif"
+  ]
+ },
+ {
+  "old": "image/bg/bg_24b.jpg",
+  "old_file": "tsukihime-2000/assets/image/bg/bg_24b.jpg",
+  "status": "mapped",
+  "remake_files": [
+   "TsukiREbuild/web/assets/img/IMG0242.avif"
+  ]
+ },
+ {
+  "old": "image/bg/bg_24c.jpg",
+  "old_file": "tsukihime-2000/assets/image/bg/bg_24c.jpg",
+  "status": "mapped",
+  "remake_files": [
+   "TsukiREbuild/web/assets/img/IMG0239.avif"
+  ]
+ },
+ {
+  "old": "image/bg/bg_24d.jpg",
+  "old_file": "tsukihime-2000/assets/image/bg/bg_24d.jpg",
+  "status": "mapped",
+  "remake_files": [
+   "TsukiREbuild/web/assets/img/IMG0247.avif"
+  ]
+ },
+ {
+  "old": "image/bg/bg_25a.jpg",
+  "old_file": "tsukihime-2000/assets/image/bg/bg_25a.jpg",
+  "status": "approximate",
+  "remake_files": [
+   "TsukiREbuild/web/assets/img/IMG0427.avif"
+  ]
+ },
+ {
+  "old": "image/bg/bg_25b.jpg",
+  "old_file": "tsukihime-2000/assets/image/bg/bg_25b.jpg",
+  "status": "approximate",
+  "remake_files": [
+   "TsukiREbuild/web/assets/img/IMG0430.avif"
+  ]
+ },
+ {
+  "old": "image/bg/bg_26a.jpg",
+  "old_file": "tsukihime-2000/assets/image/bg/bg_26a.jpg",
+  "status": "mapped",
+  "remake_files": [
+   "TsukiREbuild/web/assets/img/IMG0253.avif"
+  ]
+ },
+ {
+  "old": "image/bg/bg_27a.jpg",
+  "old_file": "tsukihime-2000/assets/image/bg/bg_27a.jpg",
+  "status": "approximate",
+  "remake_files": [
+   "TsukiREbuild/web/assets/img/IMG0532.avif"
+  ]
+ },
+ {
+  "old": "image/bg/bg_27b.jpg",
+  "old_file": "tsukihime-2000/assets/image/bg/bg_27b.jpg",
+  "status": "approximate",
+  "remake_files": [
+   "TsukiREbuild/web/assets/img/IMG0542.avif"
+  ]
+ },
+ {
+  "old": "image/bg/bg_28a.jpg",
+  "old_file": "tsukihime-2000/assets/image/bg/bg_28a.jpg",
+  "status": "mapped",
+  "remake_files": [
+   "TsukiREbuild/web/assets/img/IMG0529.avif"
+  ]
+ },
+ {
+  "old": "image/bg/bg_28b.jpg",
+  "old_file": "tsukihime-2000/assets/image/bg/bg_28b.jpg",
+  "status": "mapped",
+  "remake_files": [
+   "TsukiREbuild/web/assets/img/IMG0535.avif"
+  ]
+ },
+ {
+  "old": "image/bg/bg_29a.jpg",
+  "old_file": "tsukihime-2000/assets/image/bg/bg_29a.jpg",
+  "status": "mapped",
+  "remake_files": [
+   "TsukiREbuild/web/assets/img/IMG0518.avif"
+  ]
+ },
+ {
+  "old": "image/bg/bg_29b.jpg",
+  "old_file": "tsukihime-2000/assets/image/bg/bg_29b.jpg",
+  "status": "mapped",
+  "remake_files": [
+   "TsukiREbuild/web/assets/img/IMG0521.avif"
+  ]
+ },
+ {
+  "old": "image/bg/bg_29c.jpg",
+  "old_file": "tsukihime-2000/assets/image/bg/bg_29c.jpg",
+  "status": "mapped",
+  "remake_files": [
+   "TsukiREbuild/web/assets/img/IMG0522.avif"
+  ]
+ },
+ {
+  "old": "image/bg/bg_30a.jpg",
+  "old_file": "tsukihime-2000/assets/image/bg/bg_30a.jpg",
+  "status": "approximate",
+  "remake_files": [
+   "TsukiREbuild/web/assets/img/IMG0580.avif"
+  ]
+ },
+ {
+  "old": "image/bg/bg_30b.jpg",
+  "old_file": "tsukihime-2000/assets/image/bg/bg_30b.jpg",
+  "status": "approximate",
+  "remake_files": [
+   "TsukiREbuild/web/assets/img/IMG0588.avif"
+  ]
+ },
+ {
+  "old": "image/bg/bg_31a.jpg",
+  "old_file": "tsukihime-2000/assets/image/bg/bg_31a.jpg",
+  "status": "mapped",
+  "remake_files": [
+   "TsukiREbuild/web/assets/img/IMG0581.avif"
+  ]
+ },
+ {
+  "old": "image/bg/bg_31b.jpg",
+  "old_file": "tsukihime-2000/assets/image/bg/bg_31b.jpg",
+  "status": "mapped",
+  "remake_files": [
+   "TsukiREbuild/web/assets/img/IMG0583.avif"
+  ]
+ },
+ {
+  "old": "image/bg/bg_32a.jpg",
+  "old_file": "tsukihime-2000/assets/image/bg/bg_32a.jpg",
+  "status": "mapped",
+  "remake_files": [
+   "TsukiREbuild/web/assets/img/IMG0043.avif"
+  ]
+ },
+ {
+  "old": "image/bg/bg_32b.jpg",
+  "old_file": "tsukihime-2000/assets/image/bg/bg_32b.jpg",
+  "status": "mapped",
+  "remake_files": [
+   "TsukiREbuild/web/assets/img/IMG0046.avif"
+  ]
+ },
+ {
+  "old": "image/bg/bg_32c.jpg",
+  "old_file": "tsukihime-2000/assets/image/bg/bg_32c.jpg",
+  "status": "mapped",
+  "remake_files": [
+   "TsukiREbuild/web/assets/img/IMG0044.avif"
+  ]
+ },
+ {
+  "old": "image/bg/bg_32d.jpg",
+  "old_file": "tsukihime-2000/assets/image/bg/bg_32d.jpg",
+  "status": "approximate",
+  "remake_files": [
+   "TsukiREbuild/web/assets/img/IMG0044.avif"
+  ]
+ },
+ {
+  "old": "image/bg/bg_33a.jpg",
+  "old_file": "tsukihime-2000/assets/image/bg/bg_33a.jpg",
+  "status": "mapped",
+  "remake_files": [
+   "TsukiREbuild/web/assets/img/IMG0080.avif"
+  ]
+ },
+ {
+  "old": "image/bg/bg_33b.jpg",
+  "old_file": "tsukihime-2000/assets/image/bg/bg_33b.jpg",
+  "status": "mapped",
+  "remake_files": [
+   "TsukiREbuild/web/assets/img/IMG0087.avif"
+  ]
+ },
+ {
+  "old": "image/bg/bg_33c.jpg",
+  "old_file": "tsukihime-2000/assets/image/bg/bg_33c.jpg",
+  "status": "mapped",
+  "remake_files": [
+   "TsukiREbuild/web/assets/img/IMG0084.avif"
+  ]
+ },
+ {
+  "old": "image/bg/bg_33d.jpg",
+  "old_file": "tsukihime-2000/assets/image/bg/bg_33d.jpg",
+  "status": "mapped",
+  "remake_files": [
+   "TsukiREbuild/web/assets/img/IMG0074.avif"
+  ]
+ },
+ {
+  "old": "image/bg/bg_34a.jpg",
+  "old_file": "tsukihime-2000/assets/image/bg/bg_34a.jpg",
+  "status": "mapped",
+  "remake_files": [
+   "TsukiREbuild/web/assets/img/IMG0095.avif"
+  ]
+ },
+ {
+  "old": "image/bg/bg_34b.jpg",
+  "old_file": "tsukihime-2000/assets/image/bg/bg_34b.jpg",
+  "status": "mapped",
+  "remake_files": [
+   "TsukiREbuild/web/assets/img/IMG0100.avif"
+  ]
+ },
+ {
+  "old": "image/bg/bg_34c.jpg",
+  "old_file": "tsukihime-2000/assets/image/bg/bg_34c.jpg",
+  "status": "mapped",
+  "remake_files": [
+   "TsukiREbuild/web/assets/img/IMG0102.avif"
+  ]
+ },
+ {
+  "old": "image/bg/bg_35.jpg",
+  "old_file": "tsukihime-2000/assets/image/bg/bg_35.jpg",
+  "status": "generated",
+  "remake_files": [
+   "asset-mapping/generated/bg/bg_35.png"
+  ]
+ },
+ {
+  "old": "image/bg/bg_36a.jpg",
+  "old_file": "tsukihime-2000/assets/image/bg/bg_36a.jpg",
+  "status": "approximate",
+  "remake_files": [
+   "TsukiREbuild/web/assets/img/IMG0114.avif"
+  ]
+ },
+ {
+  "old": "image/bg/bg_36b.jpg",
+  "old_file": "tsukihime-2000/assets/image/bg/bg_36b.jpg",
+  "status": "approximate",
+  "remake_files": [
+   "TsukiREbuild/web/assets/img/IMG0116.avif"
+  ]
+ },
+ {
+  "old": "image/bg/bg_36c.jpg",
+  "old_file": "tsukihime-2000/assets/image/bg/bg_36c.jpg",
+  "status": "approximate",
+  "remake_files": [
+   "TsukiREbuild/web/assets/img/IMG0114.avif"
+  ]
+ },
+ {
+  "old": "image/bg/bg_36d.jpg",
+  "old_file": "tsukihime-2000/assets/image/bg/bg_36d.jpg",
+  "status": "approximate",
+  "remake_files": [
+   "TsukiREbuild/web/assets/img/IMG0115.avif"
+  ]
+ },
+ {
+  "old": "image/bg/bg_37.jpg",
+  "old_file": "tsukihime-2000/assets/image/bg/bg_37.jpg",
+  "status": "approximate",
+  "remake_files": [
+   "TsukiREbuild/web/assets/img/IMG0118.avif"
+  ]
+ },
+ {
+  "old": "image/bg/bg_39.jpg",
+  "old_file": "tsukihime-2000/assets/image/bg/bg_39.jpg",
+  "status": "approximate",
+  "remake_files": [
+   "TsukiREbuild/web/assets/img/IMG0119.avif"
+  ]
+ },
+ {
+  "old": "image/bg/bg_40a.jpg",
+  "old_file": "tsukihime-2000/assets/image/bg/bg_40a.jpg",
+  "status": "mapped",
+  "remake_files": [
+   "TsukiREbuild/web/assets/img/IMG0143.avif"
+  ]
+ },
+ {
+  "old": "image/bg/bg_40b.jpg",
+  "old_file": "tsukihime-2000/assets/image/bg/bg_40b.jpg",
+  "status": "mapped",
+  "remake_files": [
+   "TsukiREbuild/web/assets/img/IMG0148.avif"
+  ]
+ },
+ {
+  "old": "image/bg/bg_40c.jpg",
+  "old_file": "tsukihime-2000/assets/image/bg/bg_40c.jpg",
+  "status": "mapped",
+  "remake_files": [
+   "TsukiREbuild/web/assets/img/IMG0140.avif"
+  ]
+ },
+ {
+  "old": "image/bg/bg_40d.jpg",
+  "old_file": "tsukihime-2000/assets/image/bg/bg_40d.jpg",
+  "status": "mapped",
+  "remake_files": [
+   "TsukiREbuild/web/assets/img/IMG0120.avif"
+  ]
+ },
+ {
+  "old": "image/bg/bg_40e.jpg",
+  "old_file": "tsukihime-2000/assets/image/bg/bg_40e.jpg",
+  "status": "mapped",
+  "remake_files": [
+   "TsukiREbuild/web/assets/img/IMG0144.avif"
+  ]
+ },
+ {
+  "old": "image/bg/bg_40f.jpg",
+  "old_file": "tsukihime-2000/assets/image/bg/bg_40f.jpg",
+  "status": "mapped",
+  "remake_files": [
+   "TsukiREbuild/web/assets/img/IMG0141.avif"
+  ]
+ },
+ {
+  "old": "image/bg/bg_41.jpg",
+  "old_file": "tsukihime-2000/assets/image/bg/bg_41.jpg",
+  "status": "mapped",
+  "remake_files": [
+   "TsukiREbuild/web/assets/img/IMG0150.avif"
+  ]
+ },
+ {
+  "old": "image/bg/bg_42a.jpg",
+  "old_file": "tsukihime-2000/assets/image/bg/bg_42a.jpg",
+  "status": "mapped",
+  "remake_files": [
+   "TsukiREbuild/web/assets/img/IMG0163.avif"
+  ]
+ },
+ {
+  "old": "image/bg/bg_42b.jpg",
+  "old_file": "tsukihime-2000/assets/image/bg/bg_42b.jpg",
+  "status": "approximate",
+  "remake_files": [
+   "TsukiREbuild/web/assets/img/IMG0196.avif"
+  ]
+ },
+ {
+  "old": "image/bg/bg_42c.jpg",
+  "old_file": "tsukihime-2000/assets/image/bg/bg_42c.jpg",
+  "status": "approximate",
+  "remake_files": [
+   "TsukiREbuild/web/assets/img/IMG0163.avif"
+  ]
+ },
+ {
+  "old": "image/bg/bg_44a.jpg",
+  "old_file": "tsukihime-2000/assets/image/bg/bg_44a.jpg",
+  "status": "mapped",
+  "remake_files": [
+   "TsukiREbuild/web/assets/img/IMG0176.avif"
+  ]
+ },
+ {
+  "old": "image/bg/bg_44b.jpg",
+  "old_file": "tsukihime-2000/assets/image/bg/bg_44b.jpg",
+  "status": "approximate",
+  "remake_files": [
+   "TsukiREbuild/web/assets/img/IMG0176.avif"
+  ]
+ },
+ {
+  "old": "image/bg/bg_45a.jpg",
+  "old_file": "tsukihime-2000/assets/image/bg/bg_45a.jpg",
+  "status": "approximate",
+  "remake_files": [
+   "TsukiREbuild/web/assets/img/IMG0180.avif"
+  ]
+ },
+ {
+  "old": "image/bg/bg_45b.jpg",
+  "old_file": "tsukihime-2000/assets/image/bg/bg_45b.jpg",
+  "status": "approximate",
+  "remake_files": [
+   "TsukiREbuild/web/assets/img/IMG0180.avif"
+  ]
+ },
+ {
+  "old": "image/bg/bg_45c.jpg",
+  "old_file": "tsukihime-2000/assets/image/bg/bg_45c.jpg",
+  "status": "approximate",
+  "remake_files": [
+   "TsukiREbuild/web/assets/img/IMG0180.avif"
+  ]
+ },
+ {
+  "old": "image/bg/bg_45d.jpg",
+  "old_file": "tsukihime-2000/assets/image/bg/bg_45d.jpg",
+  "status": "approximate",
+  "remake_files": [
+   "TsukiREbuild/web/assets/img/IMG0180.avif"
+  ]
+ },
+ {
+  "old": "image/bg/bg_45e.jpg",
+  "old_file": "tsukihime-2000/assets/image/bg/bg_45e.jpg",
+  "status": "approximate",
+  "remake_files": [
+   "TsukiREbuild/web/assets/img/IMG0180.avif"
+  ]
+ },
+ {
+  "old": "image/bg/bg_46a.jpg",
+  "old_file": "tsukihime-2000/assets/image/bg/bg_46a.jpg",
+  "status": "mapped",
+  "remake_files": [
+   "TsukiREbuild/web/assets/img/IMG0160.avif"
+  ]
+ },
+ {
+  "old": "image/bg/bg_46b.jpg",
+  "old_file": "tsukihime-2000/assets/image/bg/bg_46b.jpg",
+  "status": "mapped",
+  "remake_files": [
+   "TsukiREbuild/web/assets/img/IMG0161.avif"
+  ]
+ },
+ {
+  "old": "image/bg/bg_46c.jpg",
+  "old_file": "tsukihime-2000/assets/image/bg/bg_46c.jpg",
+  "status": "mapped",
+  "remake_files": [
+   "TsukiREbuild/web/assets/img/IMG0158.avif"
+  ]
+ },
+ {
+  "old": "image/bg/bg_46d.jpg",
+  "old_file": "tsukihime-2000/assets/image/bg/bg_46d.jpg",
+  "status": "approximate",
+  "remake_files": [
+   "TsukiREbuild/web/assets/img/IMG0158.avif"
+  ]
+ },
+ {
+  "old": "image/bg/bg_47.jpg",
+  "old_file": "tsukihime-2000/assets/image/bg/bg_47.jpg",
+  "status": "mapped",
+  "remake_files": [
+   "TsukiREbuild/web/assets/img/IMG0214.avif"
+  ]
+ },
+ {
+  "old": "image/bg/bg_48a.jpg",
+  "old_file": "tsukihime-2000/assets/image/bg/bg_48a.jpg",
+  "status": "mapped",
+  "remake_files": [
+   "TsukiREbuild/web/assets/img/IMG0055.avif"
+  ]
+ },
+ {
+  "old": "image/bg/bg_48b.jpg",
+  "old_file": "tsukihime-2000/assets/image/bg/bg_48b.jpg",
+  "status": "mapped",
+  "remake_files": [
+   "TsukiREbuild/web/assets/img/IMG0071.avif"
+  ]
+ },
+ {
+  "old": "image/bg/bg_48c.jpg",
+  "old_file": "tsukihime-2000/assets/image/bg/bg_48c.jpg",
+  "status": "mapped",
+  "remake_files": [
+   "TsukiREbuild/web/assets/img/IMG0058.avif"
+  ]
+ },
+ {
+  "old": "image/bg/bg_48d.jpg",
+  "old_file": "tsukihime-2000/assets/image/bg/bg_48d.jpg",
+  "status": "mapped",
+  "remake_files": [
+   "TsukiREbuild/web/assets/img/IMG0047.avif"
+  ]
+ },
+ {
+  "old": "image/bg/bg_49.jpg",
+  "old_file": "tsukihime-2000/assets/image/bg/bg_49.jpg",
+  "status": "mapped",
+  "remake_files": [
+   "TsukiREbuild/web/assets/img/IMG0386.avif"
+  ]
+ },
+ {
+  "old": "image/bg/bg_49b.jpg",
+  "old_file": "tsukihime-2000/assets/image/bg/bg_49b.jpg",
+  "status": "mapped",
+  "remake_files": [
+   "TsukiREbuild/web/assets/img/IMG0388.avif"
+  ]
+ },
+ {
+  "old": "image/bg/bg_50.jpg",
+  "old_file": "tsukihime-2000/assets/image/bg/bg_50.jpg",
+  "status": "mapped",
+  "remake_files": [
+   "TsukiREbuild/web/assets/img/IMG0365.avif"
+  ]
+ },
+ {
+  "old": "image/bg/bg_51.jpg",
+  "old_file": "tsukihime-2000/assets/image/bg/bg_51.jpg",
+  "status": "mapped",
+  "remake_files": [
+   "TsukiREbuild/web/assets/img/IMG0574.avif"
+  ]
+ },
+ {
+  "old": "image/bg/bg_51b.jpg",
+  "old_file": "tsukihime-2000/assets/image/bg/bg_51b.jpg",
+  "status": "approximate",
+  "remake_files": [
+   "TsukiREbuild/web/assets/img/IMG1695.avif"
+  ]
+ },
+ {
+  "old": "image/bg/bg_52.jpg",
+  "old_file": "tsukihime-2000/assets/image/bg/bg_52.jpg",
+  "status": "mapped",
+  "remake_files": [
+   "TsukiREbuild/web/assets/img/IMG0263.avif"
+  ]
+ },
+ {
+  "old": "image/bg/bg_53.jpg",
+  "old_file": "tsukihime-2000/assets/image/bg/bg_53.jpg",
+  "status": "mapped",
+  "remake_files": [
+   "TsukiREbuild/web/assets/img/IMG0167.avif"
+  ]
+ },
+ {
+  "old": "image/bg/bg_53b.jpg",
+  "old_file": "tsukihime-2000/assets/image/bg/bg_53b.jpg",
+  "status": "approximate",
+  "remake_files": [
+   "TsukiREbuild/web/assets/img/IMG0167.avif"
+  ]
+ },
+ {
+  "old": "image/bg/bg_54a.jpg",
+  "old_file": "tsukihime-2000/assets/image/bg/bg_54a.jpg",
+  "status": "mapped",
+  "remake_files": [
+   "TsukiREbuild/web/assets/img/IMG0171.avif"
+  ]
+ },
+ {
+  "old": "image/bg/bg_54b.jpg",
+  "old_file": "tsukihime-2000/assets/image/bg/bg_54b.jpg",
+  "status": "approximate",
+  "remake_files": [
+   "TsukiREbuild/web/assets/img/IMG0171.avif"
+  ]
+ },
+ {
+  "old": "image/bg/bg_54c.jpg",
+  "old_file": "tsukihime-2000/assets/image/bg/bg_54c.jpg",
+  "status": "approximate",
+  "remake_files": [
+   "TsukiREbuild/web/assets/img/IMG0171.avif"
+  ]
+ },
+ {
+  "old": "image/bg/bg_54d.jpg",
+  "old_file": "tsukihime-2000/assets/image/bg/bg_54d.jpg",
+  "status": "approximate",
+  "remake_files": [
+   "TsukiREbuild/web/assets/img/IMG0171.avif"
+  ]
+ },
+ {
+  "old": "image/bg/bg_55.jpg",
+  "old_file": "tsukihime-2000/assets/image/bg/bg_55.jpg",
+  "status": "generated",
+  "remake_files": [
+   "asset-mapping/generated/bg/bg_55.png"
+  ]
+ },
+ {
+  "old": "image/bg/bg_55b.jpg",
+  "old_file": "tsukihime-2000/assets/image/bg/bg_55b.jpg",
+  "status": "approximate",
+  "remake_files": [
+   "TsukiREbuild/web/assets/img/IMG1697.avif"
+  ]
+ },
+ {
+  "old": "image/bg/bg_56.jpg",
+  "old_file": "tsukihime-2000/assets/image/bg/bg_56.jpg",
+  "status": "mapped",
+  "remake_files": [
+   "TsukiREbuild/web/assets/img/IMG0006.avif"
+  ]
+ },
+ {
+  "old": "image/bg/bg_57.jpg",
+  "old_file": "tsukihime-2000/assets/image/bg/bg_57.jpg",
+  "status": "generated",
+  "remake_files": [
+   "asset-mapping/generated/bg/bg_57.png"
+  ]
+ },
+ {
+  "old": "image/bg/bg_58.jpg",
+  "old_file": "tsukihime-2000/assets/image/bg/bg_58.jpg",
+  "status": "approximate",
+  "remake_files": [
+   "TsukiREbuild/web/assets/img/IMG1521.avif"
+  ]
+ },
+ {
+  "old": "image/bg/cmo_01.jpg",
+  "old_file": "tsukihime-2000/assets/image/bg/cmo_01.jpg",
+  "status": "mapped",
+  "remake_files": [
+   "TsukiREbuild/web/assets/img/IMG1507.avif"
+  ]
+ },
+ {
+  "old": "image/bg/cmo_02.jpg",
+  "old_file": "tsukihime-2000/assets/image/bg/cmo_02.jpg",
+  "status": "mapped",
+  "remake_files": [
+   "TsukiREbuild/web/assets/img/IMG1510.avif"
+  ]
+ },
+ {
+  "old": "image/bg/cmo_03.jpg",
+  "old_file": "tsukihime-2000/assets/image/bg/cmo_03.jpg",
+  "status": "approximate",
+  "remake_files": [
+   "TsukiREbuild/web/assets/img/IMG3753.avif"
+  ]
+ },
+ {
+  "old": "image/bg/cmo_04a.jpg",
+  "old_file": "tsukihime-2000/assets/image/bg/cmo_04a.jpg",
+  "status": "approximate",
+  "remake_files": [
+   "TsukiREbuild/web/assets/img/IMG1518.avif"
+  ]
+ },
+ {
+  "old": "image/bg/cmo_04b.jpg",
+  "old_file": "tsukihime-2000/assets/image/bg/cmo_04b.jpg",
+  "status": "approximate",
+  "remake_files": [
+   "TsukiREbuild/web/assets/img/IMG1518.avif"
+  ]
+ },
+ {
+  "old": "image/bg/cmo_05.jpg",
+  "old_file": "tsukihime-2000/assets/image/bg/cmo_05.jpg",
+  "status": "mapped",
+  "remake_files": [
+   "TsukiREbuild/web/assets/img/IMG1743.avif"
+  ]
+ },
+ {
+  "old": "image/bg/cmo_05b.jpg",
+  "old_file": "tsukihime-2000/assets/image/bg/cmo_05b.jpg",
+  "status": "mapped",
+  "remake_files": [
+   "TsukiREbuild/web/assets/img/IMG1743.avif"
+  ]
+ },
+ {
+  "old": "image/bg/cmo_06.jpg",
+  "old_file": "tsukihime-2000/assets/image/bg/cmo_06.jpg",
+  "status": "mapped",
+  "remake_files": [
+   "TsukiREbuild/web/assets/img/IMG1744.avif"
+  ]
+ },
+ {
+  "old": "image/bg/cmo_06b.jpg",
+  "old_file": "tsukihime-2000/assets/image/bg/cmo_06b.jpg",
+  "status": "mapped",
+  "remake_files": [
+   "TsukiREbuild/web/assets/img/IMG1744.avif"
+  ]
+ },
+ {
+  "old": "image/bg/cmo_07.jpg",
+  "old_file": "tsukihime-2000/assets/image/bg/cmo_07.jpg",
+  "status": "approximate",
+  "remake_files": [
+   "TsukiREbuild/web/assets/img/IMG1897.avif"
+  ]
+ },
+ {
+  "old": "image/bg/cmo_08.jpg",
+  "old_file": "tsukihime-2000/assets/image/bg/cmo_08.jpg",
+  "status": "approximate",
+  "remake_files": [
+   "TsukiREbuild/web/assets/img/IMG2607.avif"
+  ]
+ },
+ {
+  "old": "image/bg/cmo_09.jpg",
+  "old_file": "tsukihime-2000/assets/image/bg/cmo_09.jpg",
+  "status": "approximate",
+  "remake_files": [
+   "TsukiREbuild/web/assets/img/IMG1879.avif"
+  ]
+ },
+ {
+  "old": "image/bg/cmo_10.jpg",
+  "old_file": "tsukihime-2000/assets/image/bg/cmo_10.jpg",
+  "status": "generated",
+  "remake_files": [
+   "asset-mapping/generated/bg/cmo_10.png"
+  ]
+ },
+ {
+  "old": "image/bg/cmo_11.jpg",
+  "old_file": "tsukihime-2000/assets/image/bg/cmo_11.jpg",
+  "status": "approximate",
+  "remake_files": [
+   "TsukiREbuild/web/assets/img/IMG0212.avif"
+  ]
+ },
+ {
+  "old": "image/bg/cmo_12.jpg",
+  "old_file": "tsukihime-2000/assets/image/bg/cmo_12.jpg",
+  "status": "mapped",
+  "remake_files": [
+   "TsukiREbuild/web/assets/img/IMG0212.avif"
+  ]
+ },
+ {
+  "old": "image/bg/cmo_13.jpg",
+  "old_file": "tsukihime-2000/assets/image/bg/cmo_13.jpg",
+  "status": "approximate",
+  "remake_files": [
+   "TsukiREbuild/web/assets/img/IMG0212.avif"
+  ]
+ },
+ {
+  "old": "image/bg/cmo_14.jpg",
+  "old_file": "tsukihime-2000/assets/image/bg/cmo_14.jpg",
+  "status": "approximate",
+  "remake_files": [
+   "TsukiREbuild/web/assets/img/IMG1866.avif"
+  ]
+ },
+ {
+  "old": "image/bg/cmo_15.jpg",
+  "old_file": "tsukihime-2000/assets/image/bg/cmo_15.jpg",
+  "status": "approximate",
+  "remake_files": [
+   "TsukiREbuild/web/assets/img/IMG1633.avif"
+  ]
+ },
+ {
+  "old": "image/bg/cmo_16.jpg",
+  "old_file": "tsukihime-2000/assets/image/bg/cmo_16.jpg",
+  "status": "generated",
+  "remake_files": [
+   "asset-mapping/generated/bg/cmo_16.png"
+  ]
+ },
+ {
+  "old": "image/bg/cmo_17.jpg",
+  "old_file": "tsukihime-2000/assets/image/bg/cmo_17.jpg",
+  "status": "generated",
+  "remake_files": [
+   "asset-mapping/generated/bg/cmo_17.png"
+  ]
+ },
+ {
+  "old": "image/bg/cmo_18.jpg",
+  "old_file": "tsukihime-2000/assets/image/bg/cmo_18.jpg",
+  "status": "generated",
+  "remake_files": [
+   "asset-mapping/generated/bg/cmo_18.png"
+  ]
+ },
+ {
+  "old": "image/bg/cmo_19.jpg",
+  "old_file": "tsukihime-2000/assets/image/bg/cmo_19.jpg",
+  "status": "generated",
+  "remake_files": [
+   "asset-mapping/generated/bg/cmo_19.png"
+  ]
+ },
+ {
+  "old": "image/bg/cmo_20.jpg",
+  "old_file": "tsukihime-2000/assets/image/bg/cmo_20.jpg",
+  "status": "approximate",
+  "remake_files": [
+   "TsukiREbuild/web/assets/img/IMG1746.avif"
+  ]
+ },
+ {
+  "old": "image/bg/ima_01.jpg",
+  "old_file": "tsukihime-2000/assets/image/bg/ima_01.jpg",
+  "status": "mapped",
+  "remake_files": [
+   "TsukiREbuild/web/assets/img/IMG1592.avif"
+  ]
+ },
+ {
+  "old": "image/bg/ima_02.jpg",
+  "old_file": "tsukihime-2000/assets/image/bg/ima_02.jpg",
+  "status": "mapped",
+  "remake_files": [
+   "TsukiREbuild/web/assets/img/IMG2599.avif"
+  ]
+ },
+ {
+  "old": "image/bg/ima_03.jpg",
+  "old_file": "tsukihime-2000/assets/image/bg/ima_03.jpg",
+  "status": "mapped",
+  "remake_files": [
+   "TsukiREbuild/web/assets/img/IMG1521.avif"
+  ]
+ },
+ {
+  "old": "image/bg/ima_04.jpg",
+  "old_file": "tsukihime-2000/assets/image/bg/ima_04.jpg",
+  "status": "not_needed",
+  "remake_files": []
+ },
+ {
+  "old": "image/bg/ima_05.jpg",
+  "old_file": "tsukihime-2000/assets/image/bg/ima_05.jpg",
+  "status": "mapped",
+  "remake_files": [
+   "TsukiREbuild/web/assets/img/IMG1534.avif"
+  ]
+ },
+ {
+  "old": "image/bg/ima_06.jpg",
+  "old_file": "tsukihime-2000/assets/image/bg/ima_06.jpg",
+  "status": "mapped",
+  "remake_files": [
+   "TsukiREbuild/web/assets/img/IMG1527.avif"
+  ]
+ },
+ {
+  "old": "image/bg/ima_07.jpg",
+  "old_file": "tsukihime-2000/assets/image/bg/ima_07.jpg",
+  "status": "approximate",
+  "remake_files": [
+   "TsukiREbuild/web/assets/img/IMG1532.avif"
+  ]
+ },
+ {
+  "old": "image/bg/ima_08.jpg",
+  "old_file": "tsukihime-2000/assets/image/bg/ima_08.jpg",
+  "status": "mapped",
+  "remake_files": [
+   "TsukiREbuild/web/assets/img/IMG1533.avif"
+  ]
+ },
+ {
+  "old": "image/bg/ima_09.jpg",
+  "old_file": "tsukihime-2000/assets/image/bg/ima_09.jpg",
+  "status": "mapped",
+  "remake_files": [
+   "TsukiREbuild/web/assets/img/IMG2220.avif"
+  ]
+ },
+ {
+  "old": "image/bg/ima_10.jpg",
+  "old_file": "tsukihime-2000/assets/image/bg/ima_10.jpg",
+  "status": "not_needed",
+  "remake_files": [],
+  "content": "纯黑"
+ },
+ {
+  "old": "image/bg/ima_10b.jpg",
+  "old_file": "tsukihime-2000/assets/image/bg/ima_10b.jpg",
+  "status": "not_needed",
+  "remake_files": [],
+  "why": "Solid('#1d344f')"
+ },
+ {
+  "old": "image/bg/ima_11.jpg",
+  "old_file": "tsukihime-2000/assets/image/bg/ima_11.jpg",
+  "status": "not_needed",
+  "remake_files": [],
+  "why": "Solid('#fff')"
+ },
+ {
+  "old": "image/bg/ima_11b.jpg",
+  "old_file": "tsukihime-2000/assets/image/bg/ima_11b.jpg",
+  "status": "not_needed",
+  "remake_files": [],
+  "why": "Solid('#9c0120')"
+ },
+ {
+  "old": "image/bg/ima_12.jpg",
+  "old_file": "tsukihime-2000/assets/image/bg/ima_12.jpg",
+  "status": "mapped",
+  "remake_files": [
+   "TsukiREbuild/web/assets/img/IMG1628.avif"
+  ]
+ },
+ {
+  "old": "image/bg/ima_12b.jpg",
+  "old_file": "tsukihime-2000/assets/image/bg/ima_12b.jpg",
+  "status": "mapped",
+  "remake_files": [
+   "TsukiREbuild/web/assets/img/IMG0756.avif"
+  ]
+ },
+ {
+  "old": "image/bg/ima_13.jpg",
+  "old_file": "tsukihime-2000/assets/image/bg/ima_13.jpg",
+  "status": "mapped",
+  "remake_files": [
+   "TsukiREbuild/web/assets/img/IMG0754.avif"
+  ]
+ },
+ {
+  "old": "image/bg/ima_13b.jpg",
+  "old_file": "tsukihime-2000/assets/image/bg/ima_13b.jpg",
+  "status": "mapped",
+  "remake_files": [
+   "TsukiREbuild/web/assets/img/IMG0755.avif"
+  ]
+ },
+ {
+  "old": "image/bg/ima_14.jpg",
+  "old_file": "tsukihime-2000/assets/image/bg/ima_14.jpg",
+  "status": "approximate",
+  "remake_files": [
+   "TsukiREbuild/web/assets/img/IMG0664.avif"
+  ]
+ },
+ {
+  "old": "image/bg/ima_15.jpg",
+  "old_file": "tsukihime-2000/assets/image/bg/ima_15.jpg",
+  "status": "not_needed",
+  "remake_files": []
+ },
+ {
+  "old": "image/bg/ima_16.jpg",
+  "old_file": "tsukihime-2000/assets/image/bg/ima_16.jpg",
+  "status": "generated",
+  "remake_files": [
+   "asset-mapping/generated/bg/ima_16.png"
+  ]
+ },
+ {
+  "old": "image/bg/ima_17.jpg",
+  "old_file": "tsukihime-2000/assets/image/bg/ima_17.jpg",
+  "status": "approximate",
+  "remake_files": [
+   "TsukiREbuild/web/assets/img/IMG0008.avif"
+  ]
+ },
+ {
+  "old": "image/bg/ima_18.jpg",
+  "old_file": "tsukihime-2000/assets/image/bg/ima_18.jpg",
+  "status": "mapped",
+  "remake_files": [
+   "TsukiREbuild/web/assets/img/IMG1687.avif"
+  ]
+ },
+ {
+  "old": "image/bg/ima_19.jpg",
+  "old_file": "tsukihime-2000/assets/image/bg/ima_19.jpg",
+  "status": "generated",
+  "remake_files": [
+   "asset-mapping/generated/bg/ima_19.png"
+  ]
+ },
+ {
+  "old": "image/bg/ima_20.jpg",
+  "old_file": "tsukihime-2000/assets/image/bg/ima_20.jpg",
+  "status": "generated",
+  "remake_files": [
+   "asset-mapping/generated/bg/ima_20.png"
+  ]
+ },
+ {
+  "old": "image/bg/ima_21.jpg",
+  "old_file": "tsukihime-2000/assets/image/bg/ima_21.jpg",
+  "status": "approximate",
+  "remake_files": [
+   "TsukiREbuild/web/assets/img/IMG1569.avif"
+  ]
+ },
+ {
+  "old": "image/debug/0.jpg",
+  "old_file": "tsukihime-2000/assets/image/debug/0.jpg",
+  "status": "not_needed",
+  "remake_files": []
+ },
+ {
+  "old": "image/debug/1.jpg",
+  "old_file": "tsukihime-2000/assets/image/debug/1.jpg",
+  "status": "not_needed",
+  "remake_files": []
+ },
+ {
+  "old": "image/debug/10.jpg",
+  "old_file": "tsukihime-2000/assets/image/debug/10.jpg",
+  "status": "not_needed",
+  "remake_files": []
+ },
+ {
+  "old": "image/debug/11.jpg",
+  "old_file": "tsukihime-2000/assets/image/debug/11.jpg",
+  "status": "not_needed",
+  "remake_files": []
+ },
+ {
+  "old": "image/debug/12.jpg",
+  "old_file": "tsukihime-2000/assets/image/debug/12.jpg",
+  "status": "not_needed",
+  "remake_files": []
+ },
+ {
+  "old": "image/debug/13.jpg",
+  "old_file": "tsukihime-2000/assets/image/debug/13.jpg",
+  "status": "not_needed",
+  "remake_files": []
+ },
+ {
+  "old": "image/debug/14.jpg",
+  "old_file": "tsukihime-2000/assets/image/debug/14.jpg",
+  "status": "not_needed",
+  "remake_files": []
+ },
+ {
+  "old": "image/debug/15.jpg",
+  "old_file": "tsukihime-2000/assets/image/debug/15.jpg",
+  "status": "not_needed",
+  "remake_files": []
+ },
+ {
+  "old": "image/debug/16.jpg",
+  "old_file": "tsukihime-2000/assets/image/debug/16.jpg",
+  "status": "not_needed",
+  "remake_files": []
+ },
+ {
+  "old": "image/debug/17.jpg",
+  "old_file": "tsukihime-2000/assets/image/debug/17.jpg",
+  "status": "not_needed",
+  "remake_files": []
+ },
+ {
+  "old": "image/debug/18.jpg",
+  "old_file": "tsukihime-2000/assets/image/debug/18.jpg",
+  "status": "not_needed",
+  "remake_files": []
+ },
+ {
+  "old": "image/debug/19.jpg",
+  "old_file": "tsukihime-2000/assets/image/debug/19.jpg",
+  "status": "not_needed",
+  "remake_files": []
+ },
+ {
+  "old": "image/debug/2.jpg",
+  "old_file": "tsukihime-2000/assets/image/debug/2.jpg",
+  "status": "not_needed",
+  "remake_files": []
+ },
+ {
+  "old": "image/debug/20.jpg",
+  "old_file": "tsukihime-2000/assets/image/debug/20.jpg",
+  "status": "not_needed",
+  "remake_files": []
+ },
+ {
+  "old": "image/debug/3.jpg",
+  "old_file": "tsukihime-2000/assets/image/debug/3.jpg",
+  "status": "not_needed",
+  "remake_files": []
+ },
+ {
+  "old": "image/debug/4.jpg",
+  "old_file": "tsukihime-2000/assets/image/debug/4.jpg",
+  "status": "not_needed",
+  "remake_files": []
+ },
+ {
+  "old": "image/debug/5.jpg",
+  "old_file": "tsukihime-2000/assets/image/debug/5.jpg",
+  "status": "not_needed",
+  "remake_files": []
+ },
+ {
+  "old": "image/debug/6.jpg",
+  "old_file": "tsukihime-2000/assets/image/debug/6.jpg",
+  "status": "not_needed",
+  "remake_files": []
+ },
+ {
+  "old": "image/debug/7.jpg",
+  "old_file": "tsukihime-2000/assets/image/debug/7.jpg",
+  "status": "not_needed",
+  "remake_files": []
+ },
+ {
+  "old": "image/debug/8.jpg",
+  "old_file": "tsukihime-2000/assets/image/debug/8.jpg",
+  "status": "not_needed",
+  "remake_files": []
+ },
+ {
+  "old": "image/debug/9.jpg",
+  "old_file": "tsukihime-2000/assets/image/debug/9.jpg",
+  "status": "not_needed",
+  "remake_files": []
+ },
+ {
+  "old": "image/debug/aki.jpg",
+  "old_file": "tsukihime-2000/assets/image/debug/aki.jpg",
+  "status": "not_needed",
+  "remake_files": []
+ },
+ {
+  "old": "image/debug/ark.jpg",
+  "old_file": "tsukihime-2000/assets/image/debug/ark.jpg",
+  "status": "not_needed",
+  "remake_files": []
+ },
+ {
+  "old": "image/debug/ciel.jpg",
+  "old_file": "tsukihime-2000/assets/image/debug/ciel.jpg",
+  "status": "not_needed",
+  "remake_files": []
+ },
+ {
+  "old": "image/debug/hisui.jpg",
+  "old_file": "tsukihime-2000/assets/image/debug/hisui.jpg",
+  "status": "not_needed",
+  "remake_files": []
+ },
+ {
+  "old": "image/debug/koha.jpg",
+  "old_file": "tsukihime-2000/assets/image/debug/koha.jpg",
+  "status": "not_needed",
+  "remake_files": []
+ },
+ {
+  "old": "image/endinglist/akihagood.jpg",
+  "old_file": "tsukihime-2000/assets/image/endinglist/akihagood.jpg",
+  "status": "missing",
+  "remake_files": []
+ },
+ {
+  "old": "image/endinglist/akihatrue.jpg",
+  "old_file": "tsukihime-2000/assets/image/endinglist/akihatrue.jpg",
+  "status": "missing",
+  "remake_files": []
+ },
+ {
+  "old": "image/endinglist/arkgood.jpg",
+  "old_file": "tsukihime-2000/assets/image/endinglist/arkgood.jpg",
+  "status": "missing",
+  "remake_files": []
+ },
+ {
+  "old": "image/endinglist/arktrue.jpg",
+  "old_file": "tsukihime-2000/assets/image/endinglist/arktrue.jpg",
+  "status": "mapped",
+  "remake_files": [
+   "TsukiREbuild/web/assets/ui/GALLERY_PARTS_JA/ending_icon_Arcueid.webp"
+  ]
+ },
+ {
+  "old": "image/endinglist/cielgood.jpg",
+  "old_file": "tsukihime-2000/assets/image/endinglist/cielgood.jpg",
+  "status": "missing",
+  "remake_files": []
+ },
+ {
+  "old": "image/endinglist/cieltrue.jpg",
+  "old_file": "tsukihime-2000/assets/image/endinglist/cieltrue.jpg",
+  "status": "mapped",
+  "remake_files": [
+   "TsukiREbuild/web/assets/ui/GALLERY_PARTS_JA/ending_icon_Ciel_2.webp"
+  ]
+ },
+ {
+  "old": "image/endinglist/hisuigood.jpg",
+  "old_file": "tsukihime-2000/assets/image/endinglist/hisuigood.jpg",
+  "status": "missing",
+  "remake_files": []
+ },
+ {
+  "old": "image/endinglist/hisuitrue.jpg",
+  "old_file": "tsukihime-2000/assets/image/endinglist/hisuitrue.jpg",
+  "status": "missing",
+  "remake_files": []
+ },
+ {
+  "old": "image/endinglist/kohakutrue.jpg",
+  "old_file": "tsukihime-2000/assets/image/endinglist/kohakutrue.jpg",
+  "status": "missing",
+  "remake_files": []
+ },
+ {
+  "old": "image/endinglist/return.jpg",
+  "old_file": "tsukihime-2000/assets/image/endinglist/return.jpg",
+  "status": "approximate",
+  "remake_files": [
+   "TsukiREbuild/web/assets/ui/DISP_PARTS_JA/back_btn.webp"
+  ]
+ },
+ {
+  "old": "image/endlist/akihagood.jpg",
+  "old_file": "tsukihime-2000/assets/image/endlist/akihagood.jpg",
+  "status": "missing",
+  "remake_files": []
+ },
+ {
+  "old": "image/endlist/akihatrue.jpg",
+  "old_file": "tsukihime-2000/assets/image/endlist/akihatrue.jpg",
+  "status": "missing",
+  "remake_files": []
+ },
+ {
+  "old": "image/endlist/arkgood.jpg",
+  "old_file": "tsukihime-2000/assets/image/endlist/arkgood.jpg",
+  "status": "missing",
+  "remake_files": []
+ },
+ {
+  "old": "image/endlist/arktrue.jpg",
+  "old_file": "tsukihime-2000/assets/image/endlist/arktrue.jpg",
+  "status": "mapped",
+  "remake_files": [
+   "TsukiREbuild/web/assets/ui/GALLERY_PARTS_JA/ending_icon_Arcueid.webp"
+  ]
+ },
+ {
+  "old": "image/endlist/cielgood.jpg",
+  "old_file": "tsukihime-2000/assets/image/endlist/cielgood.jpg",
+  "status": "missing",
+  "remake_files": []
+ },
+ {
+  "old": "image/endlist/cieltrue.jpg",
+  "old_file": "tsukihime-2000/assets/image/endlist/cieltrue.jpg",
+  "status": "mapped",
+  "remake_files": [
+   "TsukiREbuild/web/assets/ui/GALLERY_PARTS_JA/ending_icon_Ciel_2.webp"
+  ]
+ },
+ {
+  "old": "image/endlist/endlist.jpg",
+  "old_file": "tsukihime-2000/assets/image/endlist/endlist.jpg",
+  "status": "approximate",
+  "remake_files": [
+   "TsukiREbuild/web/assets/ui/GALLERY_PARTS_JA/config_innerbg.webp",
+   "TsukiREbuild/web/assets/zh/ui/GALLERY_PARTS_JA/ending_title.webp"
+  ]
+ },
+ {
+  "old": "image/endlist/hisuigood.jpg",
+  "old_file": "tsukihime-2000/assets/image/endlist/hisuigood.jpg",
+  "status": "missing",
+  "remake_files": []
+ },
+ {
+  "old": "image/endlist/hisuitrue.jpg",
+  "old_file": "tsukihime-2000/assets/image/endlist/hisuitrue.jpg",
+  "status": "missing",
+  "remake_files": []
+ },
+ {
+  "old": "image/endlist/kohakutrue.jpg",
+  "old_file": "tsukihime-2000/assets/image/endlist/kohakutrue.jpg",
+  "status": "missing",
+  "remake_files": []
+ },
+ {
+  "old": "image/endlist/return.jpg",
+  "old_file": "tsukihime-2000/assets/image/endlist/return.jpg",
+  "status": "approximate",
+  "remake_files": [
+   "TsukiREbuild/web/assets/ui/DISP_PARTS_JA/back_btn.webp"
+  ]
+ },
+ {
+  "old": "image/event/aki_e01.jpg",
+  "old_file": "tsukihime-2000/assets/image/event/aki_e01.jpg",
+  "status": "missing",
+  "remake_files": []
+ },
+ {
+  "old": "image/event/aki_e01b.jpg",
+  "old_file": "tsukihime-2000/assets/image/event/aki_e01b.jpg",
+  "status": "missing",
+  "remake_files": []
+ },
+ {
+  "old": "image/event/aki_e02.jpg",
+  "old_file": "tsukihime-2000/assets/image/event/aki_e02.jpg",
+  "status": "missing",
+  "remake_files": []
+ },
+ {
+  "old": "image/event/aki_e03.jpg",
+  "old_file": "tsukihime-2000/assets/image/event/aki_e03.jpg",
+  "status": "missing",
+  "remake_files": []
+ },
+ {
+  "old": "image/event/aki_e04.jpg",
+  "old_file": "tsukihime-2000/assets/image/event/aki_e04.jpg",
+  "status": "missing",
+  "remake_files": []
+ },
+ {
+  "old": "image/event/aki_e04b.jpg",
+  "old_file": "tsukihime-2000/assets/image/event/aki_e04b.jpg",
+  "status": "missing",
+  "remake_files": []
+ },
+ {
+  "old": "image/event/aki_e05a.jpg",
+  "old_file": "tsukihime-2000/assets/image/event/aki_e05a.jpg",
+  "status": "missing",
+  "remake_files": []
+ },
+ {
+  "old": "image/event/aki_e05b.jpg",
+  "old_file": "tsukihime-2000/assets/image/event/aki_e05b.jpg",
+  "status": "missing",
+  "remake_files": []
+ },
+ {
+  "old": "image/event/aki_e06.jpg",
+  "old_file": "tsukihime-2000/assets/image/event/aki_e06.jpg",
+  "status": "missing",
+  "remake_files": []
+ },
+ {
+  "old": "image/event/aki_e07a.jpg",
+  "old_file": "tsukihime-2000/assets/image/event/aki_e07a.jpg",
+  "status": "missing",
+  "remake_files": []
+ },
+ {
+  "old": "image/event/aki_e07b.jpg",
+  "old_file": "tsukihime-2000/assets/image/event/aki_e07b.jpg",
+  "status": "missing",
+  "remake_files": []
+ },
+ {
+  "old": "image/event/aki_e08.jpg",
+  "old_file": "tsukihime-2000/assets/image/event/aki_e08.jpg",
+  "status": "approximate",
+  "remake_files": [
+   "TsukiREbuild/web/assets/img/IMG3741.avif"
+  ]
+ },
+ {
+  "old": "image/event/aki_e09.jpg",
+  "old_file": "tsukihime-2000/assets/image/event/aki_e09.jpg",
+  "status": "missing",
+  "remake_files": []
+ },
+ {
+  "old": "image/event/aki_f01.jpg",
+  "old_file": "tsukihime-2000/assets/image/event/aki_f01.jpg",
+  "status": "missing",
+  "remake_files": []
+ },
+ {
+  "old": "image/event/aki_f02.jpg",
+  "old_file": "tsukihime-2000/assets/image/event/aki_f02.jpg",
+  "status": "missing",
+  "remake_files": []
+ },
+ {
+  "old": "image/event/aki_h01.jpg",
+  "old_file": "tsukihime-2000/assets/image/event/aki_h01.jpg",
+  "status": "missing",
+  "remake_files": []
+ },
+ {
+  "old": "image/event/aki_h02.jpg",
+  "old_file": "tsukihime-2000/assets/image/event/aki_h02.jpg",
+  "status": "missing",
+  "remake_files": []
+ },
+ {
+  "old": "image/event/aki_h03.jpg",
+  "old_file": "tsukihime-2000/assets/image/event/aki_h03.jpg",
+  "status": "missing",
+  "remake_files": []
+ },
+ {
+  "old": "image/event/aki_h04.jpg",
+  "old_file": "tsukihime-2000/assets/image/event/aki_h04.jpg",
+  "status": "missing",
+  "remake_files": []
+ },
+ {
+  "old": "image/event/aki_h05.jpg",
+  "old_file": "tsukihime-2000/assets/image/event/aki_h05.jpg",
+  "status": "missing",
+  "remake_files": []
+ },
+ {
+  "old": "image/event/aki_h06.jpg",
+  "old_file": "tsukihime-2000/assets/image/event/aki_h06.jpg",
+  "status": "missing",
+  "remake_files": []
+ },
+ {
+  "old": "image/event/aki_h07.jpg",
+  "old_file": "tsukihime-2000/assets/image/event/aki_h07.jpg",
+  "status": "missing",
+  "remake_files": []
+ },
+ {
+  "old": "image/event/aki_h08.jpg",
+  "old_file": "tsukihime-2000/assets/image/event/aki_h08.jpg",
+  "status": "missing",
+  "remake_files": []
+ },
+ {
+  "old": "image/event/aki_h09.jpg",
+  "old_file": "tsukihime-2000/assets/image/event/aki_h09.jpg",
+  "status": "missing",
+  "remake_files": []
+ },
+ {
+  "old": "image/event/aki_h10.jpg",
+  "old_file": "tsukihime-2000/assets/image/event/aki_h10.jpg",
+  "status": "missing",
+  "remake_files": []
+ },
+ {
+  "old": "image/event/aki_h11.jpg",
+  "old_file": "tsukihime-2000/assets/image/event/aki_h11.jpg",
+  "status": "missing",
+  "remake_files": []
+ },
+ {
+  "old": "image/event/aki_h12.jpg",
+  "old_file": "tsukihime-2000/assets/image/event/aki_h12.jpg",
+  "status": "missing",
+  "remake_files": []
+ },
+ {
+  "old": "image/event/aki_h13.jpg",
+  "old_file": "tsukihime-2000/assets/image/event/aki_h13.jpg",
+  "status": "missing",
+  "remake_files": []
+ },
+ {
+  "old": "image/event/aki_h14.jpg",
+  "old_file": "tsukihime-2000/assets/image/event/aki_h14.jpg",
+  "status": "missing",
+  "remake_files": []
+ },
+ {
+  "old": "image/event/aki_h15.jpg",
+  "old_file": "tsukihime-2000/assets/image/event/aki_h15.jpg",
+  "status": "missing",
+  "remake_files": []
+ },
+ {
+  "old": "image/event/ao_01.jpg",
+  "old_file": "tsukihime-2000/assets/image/event/ao_01.jpg",
+  "status": "approximate",
+  "remake_files": [
+   "TsukiREbuild/web/assets/img/IMG1507.avif"
+  ]
+ },
+ {
+  "old": "image/event/ao_02.jpg",
+  "old_file": "tsukihime-2000/assets/image/event/ao_02.jpg",
+  "status": "approximate",
+  "remake_files": [
+   "TsukiREbuild/web/assets/img/IMG1518.avif"
+  ]
+ },
+ {
+  "old": "image/event/ark_e01.jpg",
+  "old_file": "tsukihime-2000/assets/image/event/ark_e01.jpg",
+  "status": "mapped",
+  "remake_files": [
+   "TsukiREbuild/web/assets/img/IMG0826.avif"
+  ]
+ },
+ {
+  "old": "image/event/ark_e02.jpg",
+  "old_file": "tsukihime-2000/assets/image/event/ark_e02.jpg",
+  "status": "mapped",
+  "remake_files": [
+   "TsukiREbuild/web/assets/img/IMG0847.avif"
+  ]
+ },
+ {
+  "old": "image/event/ark_e03.jpg",
+  "old_file": "tsukihime-2000/assets/image/event/ark_e03.jpg",
+  "status": "missing",
+  "remake_files": []
+ },
+ {
+  "old": "image/event/ark_e04.jpg",
+  "old_file": "tsukihime-2000/assets/image/event/ark_e04.jpg",
+  "status": "mapped",
+  "remake_files": [
+   "TsukiREbuild/web/assets/img/IMG0978.avif"
+  ]
+ },
+ {
+  "old": "image/event/ark_e04b.jpg",
+  "old_file": "tsukihime-2000/assets/image/event/ark_e04b.jpg",
+  "status": "mapped",
+  "remake_files": [
+   "TsukiREbuild/web/assets/img/IMG1188.avif"
+  ]
+ },
+ {
+  "old": "image/event/ark_e05a.jpg",
+  "old_file": "tsukihime-2000/assets/image/event/ark_e05a.jpg",
+  "status": "mapped",
+  "remake_files": [
+   "TsukiREbuild/web/assets/img/IMG0986.avif"
+  ]
+ },
+ {
+  "old": "image/event/ark_e05b.jpg",
+  "old_file": "tsukihime-2000/assets/image/event/ark_e05b.jpg",
+  "status": "mapped",
+  "remake_files": [
+   "TsukiREbuild/web/assets/img/IMG0989.avif"
+  ]
+ },
+ {
+  "old": "image/event/ark_e06a.jpg",
+  "old_file": "tsukihime-2000/assets/image/event/ark_e06a.jpg",
+  "status": "mapped",
+  "remake_files": [
+   "TsukiREbuild/web/assets/img/IMG1007.avif"
+  ]
+ },
+ {
+  "old": "image/event/ark_e06b.jpg",
+  "old_file": "tsukihime-2000/assets/image/event/ark_e06b.jpg",
+  "status": "mapped",
+  "remake_files": [
+   "TsukiREbuild/web/assets/img/IMG1007.avif"
+  ]
+ },
+ {
+  "old": "image/event/ark_e07.jpg",
+  "old_file": "tsukihime-2000/assets/image/event/ark_e07.jpg",
+  "status": "mapped",
+  "remake_files": [
+   "TsukiREbuild/web/assets/img/IMG1035.avif"
+  ]
+ },
+ {
+  "old": "image/event/ark_e08.jpg",
+  "old_file": "tsukihime-2000/assets/image/event/ark_e08.jpg",
+  "status": "missing",
+  "remake_files": []
+ },
+ {
+  "old": "image/event/ark_e09.jpg",
+  "old_file": "tsukihime-2000/assets/image/event/ark_e09.jpg",
+  "status": "missing",
+  "remake_files": []
+ },
+ {
+  "old": "image/event/ark_e10.jpg",
+  "old_file": "tsukihime-2000/assets/image/event/ark_e10.jpg",
+  "status": "missing",
+  "remake_files": []
+ },
+ {
+  "old": "image/event/ark_f01.jpg",
+  "old_file": "tsukihime-2000/assets/image/event/ark_f01.jpg",
+  "status": "mapped",
+  "remake_files": [
+   "TsukiREbuild/web/assets/img/IMG1074.avif"
+  ]
+ },
+ {
+  "old": "image/event/ark_f02.jpg",
+  "old_file": "tsukihime-2000/assets/image/event/ark_f02.jpg",
+  "status": "mapped",
+  "remake_files": [
+   "TsukiREbuild/web/assets/img/IMG1086.avif"
+  ]
+ },
+ {
+  "old": "image/event/ark_f03.jpg",
+  "old_file": "tsukihime-2000/assets/image/event/ark_f03.jpg",
+  "status": "missing",
+  "remake_files": []
+ },
+ {
+  "old": "image/event/ark_h01.jpg",
+  "old_file": "tsukihime-2000/assets/image/event/ark_h01.jpg",
+  "status": "missing",
+  "remake_files": []
+ },
+ {
+  "old": "image/event/ark_h02.jpg",
+  "old_file": "tsukihime-2000/assets/image/event/ark_h02.jpg",
+  "status": "missing",
+  "remake_files": []
+ },
+ {
+  "old": "image/event/ark_h03.jpg",
+  "old_file": "tsukihime-2000/assets/image/event/ark_h03.jpg",
+  "status": "approximate",
+  "remake_files": [
+   "TsukiREbuild/web/assets/img/IMG0997.avif"
+  ]
+ },
+ {
+  "old": "image/event/ark_h04.jpg",
+  "old_file": "tsukihime-2000/assets/image/event/ark_h04.jpg",
+  "status": "missing",
+  "remake_files": []
+ },
+ {
+  "old": "image/event/ark_h05.jpg",
+  "old_file": "tsukihime-2000/assets/image/event/ark_h05.jpg",
+  "status": "mapped",
+  "remake_files": [
+   "TsukiREbuild/web/assets/img/IMG1013.avif"
+  ]
+ },
+ {
+  "old": "image/event/ark_h06.jpg",
+  "old_file": "tsukihime-2000/assets/image/event/ark_h06.jpg",
+  "status": "approximate",
+  "remake_files": [
+   "TsukiREbuild/web/assets/img/IMG1013.avif"
+  ]
+ },
+ {
+  "old": "image/event/ark_h07.jpg",
+  "old_file": "tsukihime-2000/assets/image/event/ark_h07.jpg",
+  "status": "missing",
+  "remake_files": []
+ },
+ {
+  "old": "image/event/ark_h08.jpg",
+  "old_file": "tsukihime-2000/assets/image/event/ark_h08.jpg",
+  "status": "missing",
+  "remake_files": []
+ },
+ {
+  "old": "image/event/ark_h09.jpg",
+  "old_file": "tsukihime-2000/assets/image/event/ark_h09.jpg",
+  "status": "missing",
+  "remake_files": []
+ },
+ {
+  "old": "image/event/ark_h10.jpg",
+  "old_file": "tsukihime-2000/assets/image/event/ark_h10.jpg",
+  "status": "missing",
+  "remake_files": []
+ },
+ {
+  "old": "image/event/ark_h10b.jpg",
+  "old_file": "tsukihime-2000/assets/image/event/ark_h10b.jpg",
+  "status": "missing",
+  "remake_files": []
+ },
+ {
+  "old": "image/event/ark_h11.jpg",
+  "old_file": "tsukihime-2000/assets/image/event/ark_h11.jpg",
+  "status": "missing",
+  "remake_files": []
+ },
+ {
+  "old": "image/event/ark_h12.jpg",
+  "old_file": "tsukihime-2000/assets/image/event/ark_h12.jpg",
+  "status": "missing",
+  "remake_files": []
+ },
+ {
+  "old": "image/event/ark_h13.jpg",
+  "old_file": "tsukihime-2000/assets/image/event/ark_h13.jpg",
+  "status": "missing",
+  "remake_files": []
+ },
+ {
+  "old": "image/event/cel_e01.jpg",
+  "old_file": "tsukihime-2000/assets/image/event/cel_e01.jpg",
+  "status": "missing",
+  "remake_files": []
+ },
+ {
+  "old": "image/event/cel_e02a.jpg",
+  "old_file": "tsukihime-2000/assets/image/event/cel_e02a.jpg",
+  "status": "mapped",
+  "remake_files": [
+   "TsukiREbuild/web/assets/img/IMG1102.avif"
+  ]
+ },
+ {
+  "old": "image/event/cel_e02b.jpg",
+  "old_file": "tsukihime-2000/assets/image/event/cel_e02b.jpg",
+  "status": "mapped",
+  "remake_files": [
+   "TsukiREbuild/web/assets/img/IMG1118.avif"
+  ]
+ },
+ {
+  "old": "image/event/cel_e03a.jpg",
+  "old_file": "tsukihime-2000/assets/image/event/cel_e03a.jpg",
+  "status": "missing",
+  "remake_files": []
+ },
+ {
+  "old": "image/event/cel_e03b.jpg",
+  "old_file": "tsukihime-2000/assets/image/event/cel_e03b.jpg",
+  "status": "missing",
+  "remake_files": []
+ },
+ {
+  "old": "image/event/cel_e04.jpg",
+  "old_file": "tsukihime-2000/assets/image/event/cel_e04.jpg",
+  "status": "mapped",
+  "remake_files": [
+   "TsukiREbuild/web/assets/img/IMG0977.avif"
+  ]
+ },
+ {
+  "old": "image/event/cel_e05a.jpg",
+  "old_file": "tsukihime-2000/assets/image/event/cel_e05a.jpg",
+  "status": "missing",
+  "remake_files": []
+ },
+ {
+  "old": "image/event/cel_e05b.jpg",
+  "old_file": "tsukihime-2000/assets/image/event/cel_e05b.jpg",
+  "status": "missing",
+  "remake_files": []
+ },
+ {
+  "old": "image/event/cel_e06a.jpg",
+  "old_file": "tsukihime-2000/assets/image/event/cel_e06a.jpg",
+  "status": "mapped",
+  "remake_files": [
+   "TsukiREbuild/web/assets/img/IMG1145.avif"
+  ]
+ },
+ {
+  "old": "image/event/cel_e06b.jpg",
+  "old_file": "tsukihime-2000/assets/image/event/cel_e06b.jpg",
+  "status": "mapped",
+  "remake_files": [
+   "TsukiREbuild/web/assets/img/IMG1145.avif"
+  ]
+ },
+ {
+  "old": "image/event/cel_e07a.jpg",
+  "old_file": "tsukihime-2000/assets/image/event/cel_e07a.jpg",
+  "status": "mapped",
+  "remake_files": [
+   "TsukiREbuild/web/assets/img/IMG1148.avif"
+  ]
+ },
+ {
+  "old": "image/event/cel_e07b.jpg",
+  "old_file": "tsukihime-2000/assets/image/event/cel_e07b.jpg",
+  "status": "mapped",
+  "remake_files": [
+   "TsukiREbuild/web/assets/img/IMG1149.avif"
+  ]
+ },
+ {
+  "old": "image/event/cel_e07c.jpg",
+  "old_file": "tsukihime-2000/assets/image/event/cel_e07c.jpg",
+  "status": "mapped",
+  "remake_files": [
+   "TsukiREbuild/web/assets/img/IMG1150.avif"
+  ]
+ },
+ {
+  "old": "image/event/cel_e08.jpg",
+  "old_file": "tsukihime-2000/assets/image/event/cel_e08.jpg",
+  "status": "approximate",
+  "remake_files": [
+   "TsukiREbuild/web/assets/img/IMG1362.avif"
+  ]
+ },
+ {
+  "old": "image/event/cel_e09.jpg",
+  "old_file": "tsukihime-2000/assets/image/event/cel_e09.jpg",
+  "status": "missing",
+  "remake_files": []
+ },
+ {
+  "old": "image/event/cel_f01.jpg",
+  "old_file": "tsukihime-2000/assets/image/event/cel_f01.jpg",
+  "status": "mapped",
+  "remake_files": [
+   "TsukiREbuild/web/assets/img/IMG1279.avif"
+  ]
+ },
+ {
+  "old": "image/event/cel_f01b.jpg",
+  "old_file": "tsukihime-2000/assets/image/event/cel_f01b.jpg",
+  "status": "mapped",
+  "remake_files": [
+   "TsukiREbuild/web/assets/img/IMG1281.avif"
+  ]
+ },
+ {
+  "old": "image/event/cel_f02.jpg",
+  "old_file": "tsukihime-2000/assets/image/event/cel_f02.jpg",
+  "status": "mapped",
+  "remake_files": [
+   "TsukiREbuild/web/assets/img/IMG3692.avif"
+  ]
+ },
+ {
+  "old": "image/event/cel_h01.jpg",
+  "old_file": "tsukihime-2000/assets/image/event/cel_h01.jpg",
+  "status": "missing",
+  "remake_files": []
+ },
+ {
+  "old": "image/event/cel_h02.jpg",
+  "old_file": "tsukihime-2000/assets/image/event/cel_h02.jpg",
+  "status": "missing",
+  "remake_files": []
+ },
+ {
+  "old": "image/event/cel_h03a.jpg",
+  "old_file": "tsukihime-2000/assets/image/event/cel_h03a.jpg",
+  "status": "missing",
+  "remake_files": []
+ },
+ {
+  "old": "image/event/cel_h03b.jpg",
+  "old_file": "tsukihime-2000/assets/image/event/cel_h03b.jpg",
+  "status": "missing",
+  "remake_files": []
+ },
+ {
+  "old": "image/event/cel_h04a.jpg",
+  "old_file": "tsukihime-2000/assets/image/event/cel_h04a.jpg",
+  "status": "missing",
+  "remake_files": []
+ },
+ {
+  "old": "image/event/cel_h04b.jpg",
+  "old_file": "tsukihime-2000/assets/image/event/cel_h04b.jpg",
+  "status": "missing",
+  "remake_files": []
+ },
+ {
+  "old": "image/event/cel_h05a.jpg",
+  "old_file": "tsukihime-2000/assets/image/event/cel_h05a.jpg",
+  "status": "missing",
+  "remake_files": []
+ },
+ {
+  "old": "image/event/cel_h05b.jpg",
+  "old_file": "tsukihime-2000/assets/image/event/cel_h05b.jpg",
+  "status": "missing",
+  "remake_files": []
+ },
+ {
+  "old": "image/event/cel_h06a.jpg",
+  "old_file": "tsukihime-2000/assets/image/event/cel_h06a.jpg",
+  "status": "missing",
+  "remake_files": []
+ },
+ {
+  "old": "image/event/cel_h06b.jpg",
+  "old_file": "tsukihime-2000/assets/image/event/cel_h06b.jpg",
+  "status": "missing",
+  "remake_files": []
+ },
+ {
+  "old": "image/event/cel_h07a.jpg",
+  "old_file": "tsukihime-2000/assets/image/event/cel_h07a.jpg",
+  "status": "missing",
+  "remake_files": []
+ },
+ {
+  "old": "image/event/cel_h07b.jpg",
+  "old_file": "tsukihime-2000/assets/image/event/cel_h07b.jpg",
+  "status": "missing",
+  "remake_files": []
+ },
+ {
+  "old": "image/event/cel_h08a.jpg",
+  "old_file": "tsukihime-2000/assets/image/event/cel_h08a.jpg",
+  "status": "missing",
+  "remake_files": []
+ },
+ {
+  "old": "image/event/cel_h08b.jpg",
+  "old_file": "tsukihime-2000/assets/image/event/cel_h08b.jpg",
+  "status": "missing",
+  "remake_files": []
+ },
+ {
+  "old": "image/event/cel_h09a.jpg",
+  "old_file": "tsukihime-2000/assets/image/event/cel_h09a.jpg",
+  "status": "missing",
+  "remake_files": []
+ },
+ {
+  "old": "image/event/cel_h09b.jpg",
+  "old_file": "tsukihime-2000/assets/image/event/cel_h09b.jpg",
+  "status": "missing",
+  "remake_files": []
+ },
+ {
+  "old": "image/event/cel_h10.jpg",
+  "old_file": "tsukihime-2000/assets/image/event/cel_h10.jpg",
+  "status": "missing",
+  "remake_files": []
+ },
+ {
+  "old": "image/event/cel_h11a.jpg",
+  "old_file": "tsukihime-2000/assets/image/event/cel_h11a.jpg",
+  "status": "missing",
+  "remake_files": []
+ },
+ {
+  "old": "image/event/cel_h11b.jpg",
+  "old_file": "tsukihime-2000/assets/image/event/cel_h11b.jpg",
+  "status": "missing",
+  "remake_files": []
+ },
+ {
+  "old": "image/event/hal_e01.jpg",
+  "old_file": "tsukihime-2000/assets/image/event/hal_e01.jpg",
+  "status": "approximate",
+  "remake_files": [
+   "TsukiREbuild/web/assets/img/IMG1015.avif"
+  ]
+ },
+ {
+  "old": "image/event/his_e01.jpg",
+  "old_file": "tsukihime-2000/assets/image/event/his_e01.jpg",
+  "status": "missing",
+  "remake_files": []
+ },
+ {
+  "old": "image/event/his_e01b.jpg",
+  "old_file": "tsukihime-2000/assets/image/event/his_e01b.jpg",
+  "status": "missing",
+  "remake_files": []
+ },
+ {
+  "old": "image/event/his_e02.jpg",
+  "old_file": "tsukihime-2000/assets/image/event/his_e02.jpg",
+  "status": "missing",
+  "remake_files": []
+ },
+ {
+  "old": "image/event/his_e02b.jpg",
+  "old_file": "tsukihime-2000/assets/image/event/his_e02b.jpg",
+  "status": "missing",
+  "remake_files": []
+ },
+ {
+  "old": "image/event/his_e02b2.jpg",
+  "old_file": "tsukihime-2000/assets/image/event/his_e02b2.jpg",
+  "status": "not_needed",
+  "remake_files": []
+ },
+ {
+  "old": "image/event/his_e03.jpg",
+  "old_file": "tsukihime-2000/assets/image/event/his_e03.jpg",
+  "status": "missing",
+  "remake_files": []
+ },
+ {
+  "old": "image/event/his_e04.jpg",
+  "old_file": "tsukihime-2000/assets/image/event/his_e04.jpg",
+  "status": "approximate",
+  "remake_files": [
+   "TsukiREbuild/web/assets/img/IMG3739.avif"
+  ]
+ },
+ {
+  "old": "image/event/his_e05.jpg",
+  "old_file": "tsukihime-2000/assets/image/event/his_e05.jpg",
+  "status": "missing",
+  "remake_files": []
+ },
+ {
+  "old": "image/event/his_e06.jpg",
+  "old_file": "tsukihime-2000/assets/image/event/his_e06.jpg",
+  "status": "missing",
+  "remake_files": []
+ },
+ {
+  "old": "image/event/his_e07a.jpg",
+  "old_file": "tsukihime-2000/assets/image/event/his_e07a.jpg",
+  "status": "missing",
+  "remake_files": []
+ },
+ {
+  "old": "image/event/his_e07b.jpg",
+  "old_file": "tsukihime-2000/assets/image/event/his_e07b.jpg",
+  "status": "missing",
+  "remake_files": []
+ },
+ {
+  "old": "image/event/his_e08.jpg",
+  "old_file": "tsukihime-2000/assets/image/event/his_e08.jpg",
+  "status": "approximate",
+  "remake_files": [
+   "TsukiREbuild/web/assets/img/IMG3739.avif"
+  ]
+ },
+ {
+  "old": "image/event/his_e09.jpg",
+  "old_file": "tsukihime-2000/assets/image/event/his_e09.jpg",
+  "status": "missing",
+  "remake_files": []
+ },
+ {
+  "old": "image/event/his_f01.jpg",
+  "old_file": "tsukihime-2000/assets/image/event/his_f01.jpg",
+  "status": "missing",
+  "remake_files": []
+ },
+ {
+  "old": "image/event/his_f02.jpg",
+  "old_file": "tsukihime-2000/assets/image/event/his_f02.jpg",
+  "status": "missing",
+  "remake_files": []
+ },
+ {
+  "old": "image/event/his_f03.jpg",
+  "old_file": "tsukihime-2000/assets/image/event/his_f03.jpg",
+  "status": "missing",
+  "remake_files": []
+ },
+ {
+  "old": "image/event/his_h01.jpg",
+  "old_file": "tsukihime-2000/assets/image/event/his_h01.jpg",
+  "status": "missing",
+  "remake_files": []
+ },
+ {
+  "old": "image/event/his_h02.jpg",
+  "old_file": "tsukihime-2000/assets/image/event/his_h02.jpg",
+  "status": "missing",
+  "remake_files": []
+ },
+ {
+  "old": "image/event/his_h03.jpg",
+  "old_file": "tsukihime-2000/assets/image/event/his_h03.jpg",
+  "status": "missing",
+  "remake_files": []
+ },
+ {
+  "old": "image/event/his_h04a.jpg",
+  "old_file": "tsukihime-2000/assets/image/event/his_h04a.jpg",
+  "status": "missing",
+  "remake_files": []
+ },
+ {
+  "old": "image/event/his_h04b.jpg",
+  "old_file": "tsukihime-2000/assets/image/event/his_h04b.jpg",
+  "status": "missing",
+  "remake_files": []
+ },
+ {
+  "old": "image/event/his_h05.jpg",
+  "old_file": "tsukihime-2000/assets/image/event/his_h05.jpg",
+  "status": "missing",
+  "remake_files": []
+ },
+ {
+  "old": "image/event/his_h06.jpg",
+  "old_file": "tsukihime-2000/assets/image/event/his_h06.jpg",
+  "status": "missing",
+  "remake_files": []
+ },
+ {
+  "old": "image/event/his_h06b.jpg",
+  "old_file": "tsukihime-2000/assets/image/event/his_h06b.jpg",
+  "status": "missing",
+  "remake_files": []
+ },
+ {
+  "old": "image/event/his_h07.jpg",
+  "old_file": "tsukihime-2000/assets/image/event/his_h07.jpg",
+  "status": "missing",
+  "remake_files": []
+ },
+ {
+  "old": "image/event/his_h08.jpg",
+  "old_file": "tsukihime-2000/assets/image/event/his_h08.jpg",
+  "status": "missing",
+  "remake_files": []
+ },
+ {
+  "old": "image/event/his_h09.jpg",
+  "old_file": "tsukihime-2000/assets/image/event/his_h09.jpg",
+  "status": "missing",
+  "remake_files": []
+ },
+ {
+  "old": "image/event/his_h10.jpg",
+  "old_file": "tsukihime-2000/assets/image/event/his_h10.jpg",
+  "status": "missing",
+  "remake_files": []
+ },
+ {
+  "old": "image/event/his_h11.jpg",
+  "old_file": "tsukihime-2000/assets/image/event/his_h11.jpg",
+  "status": "missing",
+  "remake_files": []
+ },
+ {
+  "old": "image/event/his_h12.jpg",
+  "old_file": "tsukihime-2000/assets/image/event/his_h12.jpg",
+  "status": "missing",
+  "remake_files": []
+ },
+ {
+  "old": "image/event/his_h13.jpg",
+  "old_file": "tsukihime-2000/assets/image/event/his_h13.jpg",
+  "status": "missing",
+  "remake_files": []
+ },
+ {
+  "old": "image/event/his_h14.jpg",
+  "old_file": "tsukihime-2000/assets/image/event/his_h14.jpg",
+  "status": "approximate",
+  "remake_files": [
+   "TsukiREbuild/web/assets/img/IMG3224.avif"
+  ]
+ },
+ {
+  "old": "image/event/his_h15.jpg",
+  "old_file": "tsukihime-2000/assets/image/event/his_h15.jpg",
+  "status": "missing",
+  "remake_files": []
+ },
+ {
+  "old": "image/event/his_h16.jpg",
+  "old_file": "tsukihime-2000/assets/image/event/his_h16.jpg",
+  "status": "missing",
+  "remake_files": []
+ },
+ {
+  "old": "image/event/koha_e01a.jpg",
+  "old_file": "tsukihime-2000/assets/image/event/koha_e01a.jpg",
+  "status": "approximate",
+  "remake_files": [
+   "TsukiREbuild/web/assets/img/IMG3740.avif"
+  ]
+ },
+ {
+  "old": "image/event/koha_e01b.jpg",
+  "old_file": "tsukihime-2000/assets/image/event/koha_e01b.jpg",
+  "status": "approximate",
+  "remake_files": [
+   "TsukiREbuild/web/assets/img/IMG3740.avif"
+  ]
+ },
+ {
+  "old": "image/event/koha_e02.jpg",
+  "old_file": "tsukihime-2000/assets/image/event/koha_e02.jpg",
+  "status": "missing",
+  "remake_files": []
+ },
+ {
+  "old": "image/event/koha_e03.jpg",
+  "old_file": "tsukihime-2000/assets/image/event/koha_e03.jpg",
+  "status": "missing",
+  "remake_files": []
+ },
+ {
+  "old": "image/event/koha_e04.jpg",
+  "old_file": "tsukihime-2000/assets/image/event/koha_e04.jpg",
+  "status": "missing",
+  "remake_files": []
+ },
+ {
+  "old": "image/event/koha_e05.jpg",
+  "old_file": "tsukihime-2000/assets/image/event/koha_e05.jpg",
+  "status": "missing",
+  "remake_files": []
+ },
+ {
+  "old": "image/event/koha_e06.jpg",
+  "old_file": "tsukihime-2000/assets/image/event/koha_e06.jpg",
+  "status": "missing",
+  "remake_files": []
+ },
+ {
+  "old": "image/event/koha_e07.jpg",
+  "old_file": "tsukihime-2000/assets/image/event/koha_e07.jpg",
+  "status": "missing",
+  "remake_files": []
+ },
+ {
+  "old": "image/event/koha_e08.jpg",
+  "old_file": "tsukihime-2000/assets/image/event/koha_e08.jpg",
+  "status": "missing",
+  "remake_files": []
+ },
+ {
+  "old": "image/event/koha_f01.jpg",
+  "old_file": "tsukihime-2000/assets/image/event/koha_f01.jpg",
+  "status": "missing",
+  "remake_files": []
+ },
+ {
+  "old": "image/event/koha_f01b.jpg",
+  "old_file": "tsukihime-2000/assets/image/event/koha_f01b.jpg",
+  "status": "missing",
+  "remake_files": []
+ },
+ {
+  "old": "image/event/koha_f02.jpg",
+  "old_file": "tsukihime-2000/assets/image/event/koha_f02.jpg",
+  "status": "approximate",
+  "remake_files": [
+   "TsukiREbuild/web/assets/img/IMG3002.avif"
+  ]
+ },
+ {
+  "old": "image/event/koha_f03.jpg",
+  "old_file": "tsukihime-2000/assets/image/event/koha_f03.jpg",
+  "status": "approximate",
+  "remake_files": [
+   "TsukiREbuild/web/assets/img/IMG1513.avif"
+  ]
+ },
+ {
+  "old": "image/event/koha_h01.jpg",
+  "old_file": "tsukihime-2000/assets/image/event/koha_h01.jpg",
+  "status": "missing",
+  "remake_files": []
+ },
+ {
+  "old": "image/event/koha_h02.jpg",
+  "old_file": "tsukihime-2000/assets/image/event/koha_h02.jpg",
+  "status": "missing",
+  "remake_files": []
+ },
+ {
+  "old": "image/event/koha_h03.jpg",
+  "old_file": "tsukihime-2000/assets/image/event/koha_h03.jpg",
+  "status": "missing",
+  "remake_files": []
+ },
+ {
+  "old": "image/event/koha_h04.jpg",
+  "old_file": "tsukihime-2000/assets/image/event/koha_h04.jpg",
+  "status": "missing",
+  "remake_files": []
+ },
+ {
+  "old": "image/event/koha_h05.jpg",
+  "old_file": "tsukihime-2000/assets/image/event/koha_h05.jpg",
+  "status": "missing",
+  "remake_files": []
+ },
+ {
+  "old": "image/event/koha_h06a.jpg",
+  "old_file": "tsukihime-2000/assets/image/event/koha_h06a.jpg",
+  "status": "missing",
+  "remake_files": []
+ },
+ {
+  "old": "image/event/koha_h06b.jpg",
+  "old_file": "tsukihime-2000/assets/image/event/koha_h06b.jpg",
+  "status": "missing",
+  "remake_files": []
+ },
+ {
+  "old": "image/event/koha_h07.jpg",
+  "old_file": "tsukihime-2000/assets/image/event/koha_h07.jpg",
+  "status": "missing",
+  "remake_files": []
+ },
+ {
+  "old": "image/event/koha_h08.jpg",
+  "old_file": "tsukihime-2000/assets/image/event/koha_h08.jpg",
+  "status": "missing",
+  "remake_files": []
+ },
+ {
+  "old": "image/event/koha_h10.jpg",
+  "old_file": "tsukihime-2000/assets/image/event/koha_h10.jpg",
+  "status": "missing",
+  "remake_files": []
+ },
+ {
+  "old": "image/event/koha_h10b.jpg",
+  "old_file": "tsukihime-2000/assets/image/event/koha_h10b.jpg",
+  "status": "missing",
+  "remake_files": []
+ },
+ {
+  "old": "image/event/koha_h11.jpg",
+  "old_file": "tsukihime-2000/assets/image/event/koha_h11.jpg",
+  "status": "missing",
+  "remake_files": []
+ },
+ {
+  "old": "image/event/nero_e04.jpg",
+  "old_file": "tsukihime-2000/assets/image/event/nero_e04.jpg",
+  "status": "approximate",
+  "remake_files": [
+   "TsukiREbuild/web/assets/img/IMG1707.avif"
+  ]
+ },
+ {
+  "old": "image/event/stk_e01a.jpg",
+  "old_file": "tsukihime-2000/assets/image/event/stk_e01a.jpg",
+  "status": "missing",
+  "remake_files": []
+ },
+ {
+  "old": "image/event/stk_e01b.jpg",
+  "old_file": "tsukihime-2000/assets/image/event/stk_e01b.jpg",
+  "status": "missing",
+  "remake_files": []
+ },
+ {
+  "old": "image/event/stk_e01c.jpg",
+  "old_file": "tsukihime-2000/assets/image/event/stk_e01c.jpg",
+  "status": "missing",
+  "remake_files": []
+ },
+ {
+  "old": "image/event/stk_e01d.jpg",
+  "old_file": "tsukihime-2000/assets/image/event/stk_e01d.jpg",
+  "status": "missing",
+  "remake_files": []
+ },
+ {
+  "old": "image/event/stk_e02.jpg",
+  "old_file": "tsukihime-2000/assets/image/event/stk_e02.jpg",
+  "status": "missing",
+  "remake_files": []
+ },
+ {
+  "old": "image/event/stk_e03.jpg",
+  "old_file": "tsukihime-2000/assets/image/event/stk_e03.jpg",
+  "status": "approximate",
+  "remake_files": [
+   "TsukiREbuild/web/assets/img/IMG3742.avif"
+  ]
+ },
+ {
+  "old": "image/gallery/1-4p.jpg",
+  "old_file": "tsukihime-2000/assets/image/gallery/1-4p.jpg",
+  "status": "approximate",
+  "remake_files": [
+   "TsukiREbuild/web/assets/ui/SAVE_PARTS_JA/savedate_number.webp"
+  ]
+ },
+ {
+  "old": "image/gallery/2-4p.jpg",
+  "old_file": "tsukihime-2000/assets/image/gallery/2-4p.jpg",
+  "status": "approximate",
+  "remake_files": [
+   "TsukiREbuild/web/assets/ui/SAVE_PARTS_JA/savedate_number.webp"
+  ]
+ },
+ {
+  "old": "image/gallery/3-4p.jpg",
+  "old_file": "tsukihime-2000/assets/image/gallery/3-4p.jpg",
+  "status": "approximate",
+  "remake_files": [
+   "TsukiREbuild/web/assets/ui/SAVE_PARTS_JA/savedate_number.webp"
+  ]
+ },
+ {
+  "old": "image/gallery/4-4p.jpg",
+  "old_file": "tsukihime-2000/assets/image/gallery/4-4p.jpg",
+  "status": "approximate",
+  "remake_files": [
+   "TsukiREbuild/web/assets/ui/SAVE_PARTS_JA/savedate_number.webp"
+  ]
+ },
+ {
+  "old": "image/gallery/aki/aki1.jpg",
+  "old_file": "tsukihime-2000/assets/image/gallery/aki/aki1.jpg",
+  "status": "missing",
+  "remake_files": []
+ },
+ {
+  "old": "image/gallery/aki/aki1btn.jpg",
+  "old_file": "tsukihime-2000/assets/image/gallery/aki/aki1btn.jpg",
+  "status": "missing",
+  "remake_files": []
+ },
+ {
+  "old": "image/gallery/aki/aki2.jpg",
+  "old_file": "tsukihime-2000/assets/image/gallery/aki/aki2.jpg",
+  "status": "missing",
+  "remake_files": []
+ },
+ {
+  "old": "image/gallery/aki/aki2btn.jpg",
+  "old_file": "tsukihime-2000/assets/image/gallery/aki/aki2btn.jpg",
+  "status": "missing",
+  "remake_files": []
+ },
+ {
+  "old": "image/gallery/aki/aki3.jpg",
+  "old_file": "tsukihime-2000/assets/image/gallery/aki/aki3.jpg",
+  "status": "missing",
+  "remake_files": []
+ },
+ {
+  "old": "image/gallery/aki/aki3btn.jpg",
+  "old_file": "tsukihime-2000/assets/image/gallery/aki/aki3btn.jpg",
+  "status": "missing",
+  "remake_files": []
+ },
+ {
+  "old": "image/gallery/aki/aki4.jpg",
+  "old_file": "tsukihime-2000/assets/image/gallery/aki/aki4.jpg",
+  "status": "missing",
+  "remake_files": []
+ },
+ {
+  "old": "image/gallery/aki/aki4btn.jpg",
+  "old_file": "tsukihime-2000/assets/image/gallery/aki/aki4btn.jpg",
+  "status": "missing",
+  "remake_files": []
+ },
+ {
+  "old": "image/gallery/ark/ark1.jpg",
+  "old_file": "tsukihime-2000/assets/image/gallery/ark/ark1.jpg",
+  "status": "approximate",
+  "remake_files": [
+   "TsukiREbuild/web/assets/ui/GALLERY_PARTS_JA/config_innerbg.webp",
+   "TsukiREbuild/web/assets/ui/CG_THUMB_PARTS_JA/cg_thumb_all.webp"
+  ]
+ },
+ {
+  "old": "image/gallery/ark/ark1btn.jpg",
+  "old_file": "tsukihime-2000/assets/image/gallery/ark/ark1btn.jpg",
+  "status": "approximate",
+  "remake_files": [
+   "TsukiREbuild/web/assets/ui/GALLERY_PARTS_JA/config_innerbg.webp",
+   "TsukiREbuild/web/assets/ui/CG_THUMB_PARTS_JA/cg_thumb_all.webp"
+  ]
+ },
+ {
+  "old": "image/gallery/ark/ark2.jpg",
+  "old_file": "tsukihime-2000/assets/image/gallery/ark/ark2.jpg",
+  "status": "approximate",
+  "remake_files": [
+   "TsukiREbuild/web/assets/ui/GALLERY_PARTS_JA/config_innerbg.webp",
+   "TsukiREbuild/web/assets/ui/CG_THUMB_PARTS_JA/cg_thumb_all.webp"
+  ]
+ },
+ {
+  "old": "image/gallery/ark/ark2btn.jpg",
+  "old_file": "tsukihime-2000/assets/image/gallery/ark/ark2btn.jpg",
+  "status": "approximate",
+  "remake_files": [
+   "TsukiREbuild/web/assets/ui/GALLERY_PARTS_JA/config_innerbg.webp",
+   "TsukiREbuild/web/assets/ui/CG_THUMB_PARTS_JA/cg_thumb_all.webp"
+  ]
+ },
+ {
+  "old": "image/gallery/ark/ark3.jpg",
+  "old_file": "tsukihime-2000/assets/image/gallery/ark/ark3.jpg",
+  "status": "missing",
+  "remake_files": []
+ },
+ {
+  "old": "image/gallery/ark/ark3btn.jpg",
+  "old_file": "tsukihime-2000/assets/image/gallery/ark/ark3btn.jpg",
+  "status": "missing",
+  "remake_files": []
+ },
+ {
+  "old": "image/gallery/ark/ark4.jpg",
+  "old_file": "tsukihime-2000/assets/image/gallery/ark/ark4.jpg",
+  "status": "missing",
+  "remake_files": []
+ },
+ {
+  "old": "image/gallery/ark/ark4btn.jpg",
+  "old_file": "tsukihime-2000/assets/image/gallery/ark/ark4btn.jpg",
+  "status": "missing",
+  "remake_files": []
+ },
+ {
+  "old": "image/gallery/ciel/ciel1.jpg",
+  "old_file": "tsukihime-2000/assets/image/gallery/ciel/ciel1.jpg",
+  "status": "approximate",
+  "remake_files": [
+   "TsukiREbuild/web/assets/ui/GALLERY_PARTS_JA/config_innerbg.webp",
+   "TsukiREbuild/web/assets/ui/CG_THUMB_PARTS_JA/cg_thumb_all.webp"
+  ]
+ },
+ {
+  "old": "image/gallery/ciel/ciel1btn.jpg",
+  "old_file": "tsukihime-2000/assets/image/gallery/ciel/ciel1btn.jpg",
+  "status": "approximate",
+  "remake_files": [
+   "TsukiREbuild/web/assets/ui/GALLERY_PARTS_JA/config_innerbg.webp",
+   "TsukiREbuild/web/assets/ui/CG_THUMB_PARTS_JA/cg_thumb_all.webp"
+  ]
+ },
+ {
+  "old": "image/gallery/ciel/ciel2.jpg",
+  "old_file": "tsukihime-2000/assets/image/gallery/ciel/ciel2.jpg",
+  "status": "approximate",
+  "remake_files": [
+   "TsukiREbuild/web/assets/ui/GALLERY_PARTS_JA/config_innerbg.webp",
+   "TsukiREbuild/web/assets/ui/CG_THUMB_PARTS_JA/cg_thumb_all.webp"
+  ]
+ },
+ {
+  "old": "image/gallery/ciel/ciel2btn.jpg",
+  "old_file": "tsukihime-2000/assets/image/gallery/ciel/ciel2btn.jpg",
+  "status": "approximate",
+  "remake_files": [
+   "TsukiREbuild/web/assets/ui/GALLERY_PARTS_JA/config_innerbg.webp",
+   "TsukiREbuild/web/assets/ui/CG_THUMB_PARTS_JA/cg_thumb_all.webp"
+  ]
+ },
+ {
+  "old": "image/gallery/ciel/ciel3.jpg",
+  "old_file": "tsukihime-2000/assets/image/gallery/ciel/ciel3.jpg",
+  "status": "missing",
+  "remake_files": []
+ },
+ {
+  "old": "image/gallery/ciel/ciel3btn.jpg",
+  "old_file": "tsukihime-2000/assets/image/gallery/ciel/ciel3btn.jpg",
+  "status": "missing",
+  "remake_files": []
+ },
+ {
+  "old": "image/gallery/ciel/ciel4.jpg",
+  "old_file": "tsukihime-2000/assets/image/gallery/ciel/ciel4.jpg",
+  "status": "missing",
+  "remake_files": []
+ },
+ {
+  "old": "image/gallery/ciel/ciel4btn.jpg",
+  "old_file": "tsukihime-2000/assets/image/gallery/ciel/ciel4btn.jpg",
+  "status": "missing",
+  "remake_files": []
+ },
+ {
+  "old": "image/gallery/gallery1.jpg",
+  "old_file": "tsukihime-2000/assets/image/gallery/gallery1.jpg",
+  "status": "approximate",
+  "remake_files": [
+   "TsukiREbuild/web/assets/ui/GALLERY_PARTS_JA/config_innerbg.webp",
+   "TsukiREbuild/web/assets/zh/ui/GALLERY_PARTS_JA/cg_title.webp"
+  ]
+ },
+ {
+  "old": "image/gallery/gallery2.jpg",
+  "old_file": "tsukihime-2000/assets/image/gallery/gallery2.jpg",
+  "status": "approximate",
+  "remake_files": [
+   "TsukiREbuild/web/assets/ui/GALLERY_PARTS_JA/config_innerbg.webp",
+   "TsukiREbuild/web/assets/zh/ui/GALLERY_PARTS_JA/cg_title.webp"
+  ]
+ },
+ {
+  "old": "image/gallery/gallerybtn1.jpg",
+  "old_file": "tsukihime-2000/assets/image/gallery/gallerybtn1.jpg",
+  "status": "approximate",
+  "remake_files": [
+   "TsukiREbuild/web/assets/zh/ui/SAVE_PARTS_JA/saveinfobg_arc.webp",
+   "TsukiREbuild/web/assets/zh/ui/SAVE_PARTS_JA/saveinfobg_ciel.webp"
+  ]
+ },
+ {
+  "old": "image/gallery/gallerybtn2.jpg",
+  "old_file": "tsukihime-2000/assets/image/gallery/gallerybtn2.jpg",
+  "status": "approximate",
+  "remake_files": [
+   "TsukiREbuild/web/assets/zh/ui/SAVE_PARTS_JA/saveinfobg_arc.webp",
+   "TsukiREbuild/web/assets/zh/ui/SAVE_PARTS_JA/saveinfobg_ciel.webp"
+  ]
+ },
+ {
+  "old": "image/gallery/his/his1.jpg",
+  "old_file": "tsukihime-2000/assets/image/gallery/his/his1.jpg",
+  "status": "missing",
+  "remake_files": []
+ },
+ {
+  "old": "image/gallery/his/his1btn.jpg",
+  "old_file": "tsukihime-2000/assets/image/gallery/his/his1btn.jpg",
+  "status": "missing",
+  "remake_files": []
+ },
+ {
+  "old": "image/gallery/his/his2.jpg",
+  "old_file": "tsukihime-2000/assets/image/gallery/his/his2.jpg",
+  "status": "missing",
+  "remake_files": []
+ },
+ {
+  "old": "image/gallery/his/his2btn.jpg",
+  "old_file": "tsukihime-2000/assets/image/gallery/his/his2btn.jpg",
+  "status": "missing",
+  "remake_files": []
+ },
+ {
+  "old": "image/gallery/his/his3.jpg",
+  "old_file": "tsukihime-2000/assets/image/gallery/his/his3.jpg",
+  "status": "missing",
+  "remake_files": []
+ },
+ {
+  "old": "image/gallery/his/his3btn.jpg",
+  "old_file": "tsukihime-2000/assets/image/gallery/his/his3btn.jpg",
+  "status": "missing",
+  "remake_files": []
+ },
+ {
+  "old": "image/gallery/his/his4.jpg",
+  "old_file": "tsukihime-2000/assets/image/gallery/his/his4.jpg",
+  "status": "missing",
+  "remake_files": []
+ },
+ {
+  "old": "image/gallery/his/his4btn.jpg",
+  "old_file": "tsukihime-2000/assets/image/gallery/his/his4btn.jpg",
+  "status": "missing",
+  "remake_files": []
+ },
+ {
+  "old": "image/gallery/koha/koha1.jpg",
+  "old_file": "tsukihime-2000/assets/image/gallery/koha/koha1.jpg",
+  "status": "missing",
+  "remake_files": []
+ },
+ {
+  "old": "image/gallery/koha/koha1btn.jpg",
+  "old_file": "tsukihime-2000/assets/image/gallery/koha/koha1btn.jpg",
+  "status": "missing",
+  "remake_files": []
+ },
+ {
+  "old": "image/gallery/koha/koha2.jpg",
+  "old_file": "tsukihime-2000/assets/image/gallery/koha/koha2.jpg",
+  "status": "missing",
+  "remake_files": []
+ },
+ {
+  "old": "image/gallery/koha/koha2btn.jpg",
+  "old_file": "tsukihime-2000/assets/image/gallery/koha/koha2btn.jpg",
+  "status": "missing",
+  "remake_files": []
+ },
+ {
+  "old": "image/gallery/koha/koha3.jpg",
+  "old_file": "tsukihime-2000/assets/image/gallery/koha/koha3.jpg",
+  "status": "missing",
+  "remake_files": []
+ },
+ {
+  "old": "image/gallery/koha/koha3btn.jpg",
+  "old_file": "tsukihime-2000/assets/image/gallery/koha/koha3btn.jpg",
+  "status": "missing",
+  "remake_files": []
+ },
+ {
+  "old": "image/gallery/koha/koha4.jpg",
+  "old_file": "tsukihime-2000/assets/image/gallery/koha/koha4.jpg",
+  "status": "missing",
+  "remake_files": []
+ },
+ {
+  "old": "image/gallery/koha/koha4btn.jpg",
+  "old_file": "tsukihime-2000/assets/image/gallery/koha/koha4btn.jpg",
+  "status": "missing",
+  "remake_files": []
+ },
+ {
+  "old": "image/gallery/notreg.jpg",
+  "old_file": "tsukihime-2000/assets/image/gallery/notreg.jpg",
+  "status": "approximate",
+  "remake_files": [
+   "TsukiREbuild/web/assets/ui/MENU_PARTS_JA/flow_sam_non.webp"
+  ]
+ },
+ {
+  "old": "image/gameopt/effectok.jpg",
+  "old_file": "tsukihime-2000/assets/image/gameopt/effectok.jpg",
+  "status": "mapped",
+  "remake_files": [
+   "TsukiREbuild/web/assets/zh/ui/CONF_PARTS_JA/btn_base1.webp"
+  ]
+ },
+ {
+  "old": "image/gameopt/gameopt.jpg",
+  "old_file": "tsukihime-2000/assets/image/gameopt/gameopt.jpg",
+  "status": "approximate",
+  "remake_files": [
+   "TsukiREbuild/web/assets/zh/ui/CONF_PARTS_JA/system_bg.webp"
+  ]
+ },
+ {
+  "old": "image/gameopt/gameoptbtn.jpg",
+  "old_file": "tsukihime-2000/assets/image/gameopt/gameoptbtn.jpg",
+  "status": "approximate",
+  "remake_files": [
+   "TsukiREbuild/web/assets/zh/ui/CONF_PARTS_JA/btn_base1.webp"
+  ]
+ },
+ {
+  "old": "image/gameopt/sceneok.jpg",
+  "old_file": "tsukihime-2000/assets/image/gameopt/sceneok.jpg",
+  "status": "mapped",
+  "remake_files": [
+   "TsukiREbuild/web/assets/zh/ui/CONF_PARTS_JA/btn_base1.webp"
+  ]
+ },
+ {
+  "old": "image/gamestart/gamestart.jpg",
+  "old_file": "tsukihime-2000/assets/image/gamestart/gamestart.jpg",
+  "status": "approximate",
+  "remake_files": [
+   "TsukiREbuild/web/assets/ui/TITLE_PARTS_JA/title_bg2.webp"
+  ]
+ },
+ {
+  "old": "image/gamestart/gamestartbtn.jpg",
+  "old_file": "tsukihime-2000/assets/image/gamestart/gamestartbtn.jpg",
+  "status": "approximate",
+  "remake_files": [
+   "TsukiREbuild/web/assets/zh/ui/TITLE_PARTS_JA/titlemenu.webp"
+  ]
+ },
+ {
+  "old": "image/gamestart/load.jpg",
+  "old_file": "tsukihime-2000/assets/image/gamestart/load.jpg",
+  "status": "approximate",
+  "remake_files": [
+   "TsukiREbuild/web/assets/ui/SAVE_PARTS_JA/config_innerbg.webp"
+  ]
+ },
+ {
+  "old": "image/lfade.jpg",
+  "old_file": "tsukihime-2000/assets/image/lfade.jpg",
+  "status": "mapped",
+  "remake_files": [
+   "TsukiREbuild/web/assets/img/RULE_19.avif"
+  ]
+ },
+ {
+  "old": "image/option/option.jpg",
+  "old_file": "tsukihime-2000/assets/image/option/option.jpg",
+  "status": "approximate",
+  "remake_files": [
+   "TsukiREbuild/web/assets/ui/GALLERY_PARTS_JA/config_innerbg.webp",
+   "TsukiREbuild/web/assets/ui/GALLERY_PARTS_JA/gallerymenu_window.webp"
+  ]
+ },
+ {
+  "old": "image/option/optionbtn.jpg",
+  "old_file": "tsukihime-2000/assets/image/option/optionbtn.jpg",
+  "status": "approximate",
+  "remake_files": [
+   "TsukiREbuild/web/assets/zh/ui/GALLERY_PARTS_JA/gallerymenu_btn.webp"
+  ]
+ },
+ {
+  "old": "image/rfade.jpg",
+  "old_file": "tsukihime-2000/assets/image/rfade.jpg",
+  "status": "mapped",
+  "remake_files": [
+   "TsukiREbuild/web/assets/img/RULE_13.avif"
+  ]
+ },
+ {
+  "old": "image/tachi/aki_t01a.jpg",
+  "old_file": "tsukihime-2000/assets/image/tachi/aki_t01a.jpg",
+  "status": "mapped",
+  "remake_files": [
+   "TsukiREbuild/web/assets/img/AKI_A_21_00_N00.avif"
+  ]
+ },
+ {
+  "old": "image/tachi/aki_t01b.jpg",
+  "old_file": "tsukihime-2000/assets/image/tachi/aki_t01b.jpg",
+  "status": "mapped",
+  "remake_files": [
+   "TsukiREbuild/web/assets/img/AKI_A_20_00_N00.avif"
+  ]
+ },
+ {
+  "old": "image/tachi/aki_t01c.jpg",
+  "old_file": "tsukihime-2000/assets/image/tachi/aki_t01c.jpg",
+  "status": "generated",
+  "remake_files": [
+   "asset-mapping/generated/tachi/aki_t01c.png"
+  ]
+ },
+ {
+  "old": "image/tachi/aki_t02.jpg",
+  "old_file": "tsukihime-2000/assets/image/tachi/aki_t02.jpg",
+  "status": "mapped",
+  "remake_files": [
+   "TsukiREbuild/web/assets/img/AKI_A_21_06_N01.avif"
+  ]
+ },
+ {
+  "old": "image/tachi/aki_t02b.jpg",
+  "old_file": "tsukihime-2000/assets/image/tachi/aki_t02b.jpg",
+  "status": "mapped",
+  "remake_files": [
+   "TsukiREbuild/web/assets/img/AKI_A_20_06_N01.avif"
+  ]
+ },
+ {
+  "old": "image/tachi/aki_t03a.jpg",
+  "old_file": "tsukihime-2000/assets/image/tachi/aki_t03a.jpg",
+  "status": "mapped",
+  "remake_files": [
+   "TsukiREbuild/web/assets/img/AKI_A_21_06_N01.avif"
+  ]
+ },
+ {
+  "old": "image/tachi/aki_t03b.jpg",
+  "old_file": "tsukihime-2000/assets/image/tachi/aki_t03b.jpg",
+  "status": "mapped",
+  "remake_files": [
+   "TsukiREbuild/web/assets/img/AKI_A_20_06_N08.avif"
+  ]
+ },
+ {
+  "old": "image/tachi/aki_t03c.jpg",
+  "old_file": "tsukihime-2000/assets/image/tachi/aki_t03c.jpg",
+  "status": "generated",
+  "remake_files": [
+   "asset-mapping/generated/tachi/aki_t03c.png"
+  ]
+ },
+ {
+  "old": "image/tachi/aki_t04a.jpg",
+  "old_file": "tsukihime-2000/assets/image/tachi/aki_t04a.jpg",
+  "status": "mapped",
+  "remake_files": [
+   "TsukiREbuild/web/assets/img/AKI_A_21_00_N07.avif"
+  ]
+ },
+ {
+  "old": "image/tachi/aki_t04b.jpg",
+  "old_file": "tsukihime-2000/assets/image/tachi/aki_t04b.jpg",
+  "status": "mapped",
+  "remake_files": [
+   "TsukiREbuild/web/assets/img/AKI_A_20_01_N01.avif"
+  ]
+ },
+ {
+  "old": "image/tachi/aki_t05a.jpg",
+  "old_file": "tsukihime-2000/assets/image/tachi/aki_t05a.jpg",
+  "status": "mapped",
+  "remake_files": [
+   "TsukiREbuild/web/assets/img/AKI_A_01_06_N05.avif"
+  ]
+ },
+ {
+  "old": "image/tachi/aki_t05b.jpg",
+  "old_file": "tsukihime-2000/assets/image/tachi/aki_t05b.jpg",
+  "status": "mapped",
+  "remake_files": [
+   "TsukiREbuild/web/assets/img/AKI_A_00_06_N05.avif"
+  ]
+ },
+ {
+  "old": "image/tachi/aki_t06.jpg",
+  "old_file": "tsukihime-2000/assets/image/tachi/aki_t06.jpg",
+  "status": "mapped",
+  "remake_files": [
+   "TsukiREbuild/web/assets/img/AKI_A_01_04_N01.avif"
+  ]
+ },
+ {
+  "old": "image/tachi/aki_t06b.jpg",
+  "old_file": "tsukihime-2000/assets/image/tachi/aki_t06b.jpg",
+  "status": "mapped",
+  "remake_files": [
+   "TsukiREbuild/web/assets/img/AKI_A_00_04_N01.avif"
+  ]
+ },
+ {
+  "old": "image/tachi/aki_t07.jpg",
+  "old_file": "tsukihime-2000/assets/image/tachi/aki_t07.jpg",
+  "status": "mapped",
+  "remake_files": [
+   "TsukiREbuild/web/assets/img/AKI_A_21_03_N00.avif"
+  ]
+ },
+ {
+  "old": "image/tachi/aki_t07b.jpg",
+  "old_file": "tsukihime-2000/assets/image/tachi/aki_t07b.jpg",
+  "status": "mapped",
+  "remake_files": [
+   "TsukiREbuild/web/assets/img/AKI_A_20_03_N00.avif"
+  ]
+ },
+ {
+  "old": "image/tachi/aki_t08a.jpg",
+  "old_file": "tsukihime-2000/assets/image/tachi/aki_t08a.jpg",
+  "status": "mapped",
+  "remake_files": [
+   "TsukiREbuild/web/assets/img/AKI_A_01_06_N00.avif"
+  ]
+ },
+ {
+  "old": "image/tachi/aki_t08b.jpg",
+  "old_file": "tsukihime-2000/assets/image/tachi/aki_t08b.jpg",
+  "status": "mapped",
+  "remake_files": [
+   "TsukiREbuild/web/assets/img/AKI_A_00_06_N00.avif"
+  ]
+ },
+ {
+  "old": "image/tachi/aki_t09.jpg",
+  "old_file": "tsukihime-2000/assets/image/tachi/aki_t09.jpg",
+  "status": "mapped",
+  "remake_files": [
+   "TsukiREbuild/web/assets/img/AKI_A_21_01_N00.avif"
+  ]
+ },
+ {
+  "old": "image/tachi/aki_t09b.jpg",
+  "old_file": "tsukihime-2000/assets/image/tachi/aki_t09b.jpg",
+  "status": "mapped",
+  "remake_files": [
+   "TsukiREbuild/web/assets/img/AKI_A_00_03_N04.avif"
+  ]
+ },
+ {
+  "old": "image/tachi/aki_t10.jpg",
+  "old_file": "tsukihime-2000/assets/image/tachi/aki_t10.jpg",
+  "status": "mapped",
+  "remake_files": [
+   "TsukiREbuild/web/assets/img/AKI_A_21_00_N01.avif"
+  ]
+ },
+ {
+  "old": "image/tachi/aki_t10b.jpg",
+  "old_file": "tsukihime-2000/assets/image/tachi/aki_t10b.jpg",
+  "status": "mapped",
+  "remake_files": [
+   "TsukiREbuild/web/assets/img/AKI_A_20_00_N02.avif"
+  ]
+ },
+ {
+  "old": "image/tachi/aki_t11a.jpg",
+  "old_file": "tsukihime-2000/assets/image/tachi/aki_t11a.jpg",
+  "status": "mapped",
+  "remake_files": [
+   "TsukiREbuild/web/assets/img/AKI_A_21_01_N11.avif"
+  ]
+ },
+ {
+  "old": "image/tachi/aki_t11b.jpg",
+  "old_file": "tsukihime-2000/assets/image/tachi/aki_t11b.jpg",
+  "status": "mapped",
+  "remake_files": [
+   "TsukiREbuild/web/assets/img/AKI_A_20_00_N16.avif"
+  ]
+ },
+ {
+  "old": "image/tachi/aki_t11c.jpg",
+  "old_file": "tsukihime-2000/assets/image/tachi/aki_t11c.jpg",
+  "status": "generated",
+  "remake_files": [
+   "asset-mapping/generated/tachi/aki_t11c.png"
+  ]
+ },
+ {
+  "old": "image/tachi/aki_t12a.jpg",
+  "old_file": "tsukihime-2000/assets/image/tachi/aki_t12a.jpg",
+  "status": "mapped",
+  "remake_files": [
+   "TsukiREbuild/web/assets/img/AKI_A_21_02_N01.avif"
+  ]
+ },
+ {
+  "old": "image/tachi/aki_t12b.jpg",
+  "old_file": "tsukihime-2000/assets/image/tachi/aki_t12b.jpg",
+  "status": "mapped",
+  "remake_files": [
+   "TsukiREbuild/web/assets/img/AKI_A_20_02_N03.avif"
+  ]
+ },
+ {
+  "old": "image/tachi/aki_t12c.jpg",
+  "old_file": "tsukihime-2000/assets/image/tachi/aki_t12c.jpg",
+  "status": "generated",
+  "remake_files": [
+   "asset-mapping/generated/tachi/aki_t12c.png"
+  ]
+ },
+ {
+  "old": "image/tachi/aki_t13a.jpg",
+  "old_file": "tsukihime-2000/assets/image/tachi/aki_t13a.jpg",
+  "status": "mapped",
+  "remake_files": [
+   "TsukiREbuild/web/assets/img/AKI_A_21_06_N00.avif"
+  ]
+ },
+ {
+  "old": "image/tachi/aki_t13b.jpg",
+  "old_file": "tsukihime-2000/assets/image/tachi/aki_t13b.jpg",
+  "status": "mapped",
+  "remake_files": [
+   "TsukiREbuild/web/assets/img/AKI_A_20_06_N00.avif"
+  ]
+ },
+ {
+  "old": "image/tachi/aki_t13c.jpg",
+  "old_file": "tsukihime-2000/assets/image/tachi/aki_t13c.jpg",
+  "status": "generated",
+  "remake_files": [
+   "asset-mapping/generated/tachi/aki_t13c.png"
+  ]
+ },
+ {
+  "old": "image/tachi/aki_t14.jpg",
+  "old_file": "tsukihime-2000/assets/image/tachi/aki_t14.jpg",
+  "status": "mapped",
+  "remake_files": [
+   "TsukiREbuild/web/assets/img/AKI_A_01_00_N06.avif"
+  ]
+ },
+ {
+  "old": "image/tachi/aki_t14b.jpg",
+  "old_file": "tsukihime-2000/assets/image/tachi/aki_t14b.jpg",
+  "status": "mapped",
+  "remake_files": [
+   "TsukiREbuild/web/assets/img/AKI_A_00_00_N08.avif"
+  ]
+ },
+ {
+  "old": "image/tachi/aki_t15a.jpg",
+  "old_file": "tsukihime-2000/assets/image/tachi/aki_t15a.jpg",
+  "status": "mapped",
+  "remake_files": [
+   "TsukiREbuild/web/assets/img/AKI_A_21_01_N07.avif"
+  ]
+ },
+ {
+  "old": "image/tachi/aki_t15b.jpg",
+  "old_file": "tsukihime-2000/assets/image/tachi/aki_t15b.jpg",
+  "status": "mapped",
+  "remake_files": [
+   "TsukiREbuild/web/assets/img/AKI_A_20_05_N02.avif"
+  ]
+ },
+ {
+  "old": "image/tachi/aki_t15c.jpg",
+  "old_file": "tsukihime-2000/assets/image/tachi/aki_t15c.jpg",
+  "status": "generated",
+  "remake_files": [
+   "asset-mapping/generated/tachi/aki_t15c.png"
+  ]
+ },
+ {
+  "old": "image/tachi/aki_t16a.jpg",
+  "old_file": "tsukihime-2000/assets/image/tachi/aki_t16a.jpg",
+  "status": "mapped",
+  "remake_files": [
+   "TsukiREbuild/web/assets/img/AKI_A_11_01_N01.avif"
+  ]
+ },
+ {
+  "old": "image/tachi/aki_t16b.jpg",
+  "old_file": "tsukihime-2000/assets/image/tachi/aki_t16b.jpg",
+  "status": "mapped",
+  "remake_files": [
+   "TsukiREbuild/web/assets/img/AKI_A_10_01_N04.avif"
+  ]
+ },
+ {
+  "old": "image/tachi/aki_t16c.jpg",
+  "old_file": "tsukihime-2000/assets/image/tachi/aki_t16c.jpg",
+  "status": "generated",
+  "remake_files": [
+   "asset-mapping/generated/tachi/aki_t16c.png"
+  ]
+ },
+ {
+  "old": "image/tachi/aki_t17a.jpg",
+  "old_file": "tsukihime-2000/assets/image/tachi/aki_t17a.jpg",
+  "status": "mapped",
+  "remake_files": [
+   "TsukiREbuild/web/assets/img/AKI_A_01_02_N02.avif"
+  ]
+ },
+ {
+  "old": "image/tachi/aki_t17b.jpg",
+  "old_file": "tsukihime-2000/assets/image/tachi/aki_t17b.jpg",
+  "status": "mapped",
+  "remake_files": [
+   "TsukiREbuild/web/assets/img/AKI_A_20_04_N01.avif"
+  ]
+ },
+ {
+  "old": "image/tachi/aki_t18a.jpg",
+  "old_file": "tsukihime-2000/assets/image/tachi/aki_t18a.jpg",
+  "status": "mapped",
+  "remake_files": [
+   "TsukiREbuild/web/assets/img/AKI_A_01_05_N01.avif"
+  ]
+ },
+ {
+  "old": "image/tachi/aki_t18b.jpg",
+  "old_file": "tsukihime-2000/assets/image/tachi/aki_t18b.jpg",
+  "status": "mapped",
+  "remake_files": [
+   "TsukiREbuild/web/assets/img/AKI_A_00_05_N02.avif"
+  ]
+ },
+ {
+  "old": "image/tachi/aki_t18c.jpg",
+  "old_file": "tsukihime-2000/assets/image/tachi/aki_t18c.jpg",
+  "status": "generated",
+  "remake_files": [
+   "asset-mapping/generated/tachi/aki_t18c.png"
+  ]
+ },
+ {
+  "old": "image/tachi/aki_t19.jpg",
+  "old_file": "tsukihime-2000/assets/image/tachi/aki_t19.jpg",
+  "status": "mapped",
+  "remake_files": [
+   "TsukiREbuild/web/assets/img/AKI_A_31_04_N00.avif"
+  ]
+ },
+ {
+  "old": "image/tachi/aki_t19b.jpg",
+  "old_file": "tsukihime-2000/assets/image/tachi/aki_t19b.jpg",
+  "status": "mapped",
+  "remake_files": [
+   "TsukiREbuild/web/assets/img/AKI_A_30_04_N00.avif"
+  ]
+ },
+ {
+  "old": "image/tachi/aki_t19c.jpg",
+  "old_file": "tsukihime-2000/assets/image/tachi/aki_t19c.jpg",
+  "status": "mapped",
+  "remake_files": [
+   "TsukiREbuild/web/assets/img/AKI_A_30_04_N02.avif"
+  ]
+ },
+ {
+  "old": "image/tachi/aki_t20.jpg",
+  "old_file": "tsukihime-2000/assets/image/tachi/aki_t20.jpg",
+  "status": "not_needed",
+  "remake_files": []
+ },
+ {
+  "old": "image/tachi/aki_t20b.jpg",
+  "old_file": "tsukihime-2000/assets/image/tachi/aki_t20b.jpg",
+  "status": "approximate",
+  "remake_files": [
+   "TsukiREbuild/web/assets/img/AKI_A_30_03_N00.avif"
+  ]
+ },
+ {
+  "old": "image/tachi/aki_t21.jpg",
+  "old_file": "tsukihime-2000/assets/image/tachi/aki_t21.jpg",
+  "status": "mapped",
+  "remake_files": [
+   "TsukiREbuild/web/assets/img/AKI_A_01_05_N02.avif"
+  ]
+ },
+ {
+  "old": "image/tachi/aki_t21b.jpg",
+  "old_file": "tsukihime-2000/assets/image/tachi/aki_t21b.jpg",
+  "status": "mapped",
+  "remake_files": [
+   "TsukiREbuild/web/assets/img/AKI_A_20_00_N17.avif"
+  ]
+ },
+ {
+  "old": "image/tachi/aki_t21c.jpg",
+  "old_file": "tsukihime-2000/assets/image/tachi/aki_t21c.jpg",
+  "status": "generated",
+  "remake_files": [
+   "asset-mapping/generated/tachi/aki_t21c.png"
+  ]
+ },
+ {
+  "old": "image/tachi/aki_t22.jpg",
+  "old_file": "tsukihime-2000/assets/image/tachi/aki_t22.jpg",
+  "status": "generated",
+  "remake_files": [
+   "asset-mapping/generated/tachi/aki_t22.png"
+  ]
+ },
+ {
+  "old": "image/tachi/aki_t23.jpg",
+  "old_file": "tsukihime-2000/assets/image/tachi/aki_t23.jpg",
+  "status": "mapped",
+  "remake_files": [
+   "TsukiREbuild/web/assets/img/AKI_A_21_00_N06.avif"
+  ]
+ },
+ {
+  "old": "image/tachi/aki_t23b.jpg",
+  "old_file": "tsukihime-2000/assets/image/tachi/aki_t23b.jpg",
+  "status": "mapped",
+  "remake_files": [
+   "TsukiREbuild/web/assets/img/AKI_A_20_00_N07.avif"
+  ]
+ },
+ {
+  "old": "image/tachi/aki_t24.jpg",
+  "old_file": "tsukihime-2000/assets/image/tachi/aki_t24.jpg",
+  "status": "mapped",
+  "remake_files": [
+   "TsukiREbuild/web/assets/img/AKI_A_10_01_N04.avif"
+  ]
+ },
+ {
+  "old": "image/tachi/aki_t24c.jpg",
+  "old_file": "tsukihime-2000/assets/image/tachi/aki_t24c.jpg",
+  "status": "generated",
+  "remake_files": [
+   "asset-mapping/generated/tachi/aki_t24c.png"
+  ]
+ },
+ {
+  "old": "image/tachi/aki_t25.jpg",
+  "old_file": "tsukihime-2000/assets/image/tachi/aki_t25.jpg",
+  "status": "mapped",
+  "remake_files": [
+   "TsukiREbuild/web/assets/img/AKI_A_20_05_N03.avif"
+  ]
+ },
+ {
+  "old": "image/tachi/aki_t26.jpg",
+  "old_file": "tsukihime-2000/assets/image/tachi/aki_t26.jpg",
+  "status": "approximate",
+  "remake_files": [
+   "TsukiREbuild/web/assets/img/AKI_A_10_01_N04.avif"
+  ]
+ },
+ {
+  "old": "image/tachi/aki_t27.jpg",
+  "old_file": "tsukihime-2000/assets/image/tachi/aki_t27.jpg",
+  "status": "generated",
+  "remake_files": [
+   "asset-mapping/generated/tachi/aki_t27.png"
+  ]
+ },
+ {
+  "old": "image/tachi/aki_t28.jpg",
+  "old_file": "tsukihime-2000/assets/image/tachi/aki_t28.jpg",
+  "status": "generated",
+  "remake_files": [
+   "asset-mapping/generated/tachi/aki_t28.png"
+  ]
+ },
+ {
+  "old": "image/tachi/aki_t29.jpg",
+  "old_file": "tsukihime-2000/assets/image/tachi/aki_t29.jpg",
+  "status": "generated",
+  "remake_files": [
+   "asset-mapping/generated/tachi/aki_t29.png"
+  ]
+ },
+ {
+  "old": "image/tachi/aki_t30.jpg",
+  "old_file": "tsukihime-2000/assets/image/tachi/aki_t30.jpg",
+  "status": "generated",
+  "remake_files": [
+   "asset-mapping/generated/tachi/aki_t30.png"
+  ]
+ },
+ {
+  "old": "image/tachi/aki_t31.jpg",
+  "old_file": "tsukihime-2000/assets/image/tachi/aki_t31.jpg",
+  "status": "generated",
+  "remake_files": [
+   "asset-mapping/generated/tachi/aki_t31.png"
+  ]
+ },
+ {
+  "old": "image/tachi/ari_t01.jpg",
+  "old_file": "tsukihime-2000/assets/image/tachi/ari_t01.jpg",
+  "status": "mapped",
+  "remake_files": [
+   "TsukiREbuild/web/assets/img/ARI_A_00_02_N00.avif"
+  ]
+ },
+ {
+  "old": "image/tachi/ari_t02.jpg",
+  "old_file": "tsukihime-2000/assets/image/tachi/ari_t02.jpg",
+  "status": "mapped",
+  "remake_files": [
+   "TsukiREbuild/web/assets/img/ARI_A_00_01_N03.avif"
+  ]
+ },
+ {
+  "old": "image/tachi/ari_t03.jpg",
+  "old_file": "tsukihime-2000/assets/image/tachi/ari_t03.jpg",
+  "status": "mapped",
+  "remake_files": [
+   "TsukiREbuild/web/assets/img/ARI_A_00_02_N01.avif"
+  ]
+ },
+ {
+  "old": "image/tachi/ari_t04.jpg",
+  "old_file": "tsukihime-2000/assets/image/tachi/ari_t04.jpg",
+  "status": "mapped",
+  "remake_files": [
+   "TsukiREbuild/web/assets/img/ARI_A_00_00_N01.avif"
+  ]
+ },
+ {
+  "old": "image/tachi/ari_t05.jpg",
+  "old_file": "tsukihime-2000/assets/image/tachi/ari_t05.jpg",
+  "status": "mapped",
+  "remake_files": [
+   "TsukiREbuild/web/assets/img/ARI_A_00_01_N02.avif"
+  ]
+ },
+ {
+  "old": "image/tachi/ark_t01.jpg",
+  "old_file": "tsukihime-2000/assets/image/tachi/ark_t01.jpg",
+  "status": "mapped",
+  "remake_files": [
+   "TsukiREbuild/web/assets/img/ARU_A_00_01_N01.avif"
+  ]
+ },
+ {
+  "old": "image/tachi/ark_t01a.jpg",
+  "old_file": "tsukihime-2000/assets/image/tachi/ark_t01a.jpg",
+  "status": "mapped",
+  "remake_files": [
+   "TsukiREbuild/web/assets/img/ARU_A_07_00_N01.avif"
+  ]
+ },
+ {
+  "old": "image/tachi/ark_t01b.jpg",
+  "old_file": "tsukihime-2000/assets/image/tachi/ark_t01b.jpg",
+  "status": "mapped",
+  "remake_files": [
+   "TsukiREbuild/web/assets/img/ARU_A_07_00_N00.avif"
+  ]
+ },
+ {
+  "old": "image/tachi/ark_t02.jpg",
+  "old_file": "tsukihime-2000/assets/image/tachi/ark_t02.jpg",
+  "status": "mapped",
+  "remake_files": [
+   "TsukiREbuild/web/assets/img/ARU_A_00_05_N02.avif"
+  ]
+ },
+ {
+  "old": "image/tachi/ark_t03.jpg",
+  "old_file": "tsukihime-2000/assets/image/tachi/ark_t03.jpg",
+  "status": "mapped",
+  "remake_files": [
+   "TsukiREbuild/web/assets/img/ARU_A_11_03_N00.avif"
+  ]
+ },
+ {
+  "old": "image/tachi/ark_t04.jpg",
+  "old_file": "tsukihime-2000/assets/image/tachi/ark_t04.jpg",
+  "status": "mapped",
+  "remake_files": [
+   "TsukiREbuild/web/assets/img/ARU_A_00_05_N00.avif"
+  ]
+ },
+ {
+  "old": "image/tachi/ark_t05a.jpg",
+  "old_file": "tsukihime-2000/assets/image/tachi/ark_t05a.jpg",
+  "status": "mapped",
+  "remake_files": [
+   "TsukiREbuild/web/assets/img/ARU_A_00_05_N03.avif"
+  ]
+ },
+ {
+  "old": "image/tachi/ark_t05b.jpg",
+  "old_file": "tsukihime-2000/assets/image/tachi/ark_t05b.jpg",
+  "status": "mapped",
+  "remake_files": [
+   "TsukiREbuild/web/assets/img/ARU_A_03_06_N04.avif"
+  ]
+ },
+ {
+  "old": "image/tachi/ark_t05c.jpg",
+  "old_file": "tsukihime-2000/assets/image/tachi/ark_t05c.jpg",
+  "status": "mapped",
+  "remake_files": [
+   "TsukiREbuild/web/assets/img/ARU_A_03_05_N03.avif"
+  ]
+ },
+ {
+  "old": "image/tachi/ark_t05d.jpg",
+  "old_file": "tsukihime-2000/assets/image/tachi/ark_t05d.jpg",
+  "status": "mapped",
+  "remake_files": [
+   "TsukiREbuild/web/assets/img/ARU_A_00_05_N01.avif"
+  ]
+ },
+ {
+  "old": "image/tachi/ark_t06.jpg",
+  "old_file": "tsukihime-2000/assets/image/tachi/ark_t06.jpg",
+  "status": "mapped",
+  "remake_files": [
+   "TsukiREbuild/web/assets/img/ARU_A_00_00_N04.avif"
+  ]
+ },
+ {
+  "old": "image/tachi/ark_t07.jpg",
+  "old_file": "tsukihime-2000/assets/image/tachi/ark_t07.jpg",
+  "status": "mapped",
+  "remake_files": [
+   "TsukiREbuild/web/assets/img/ARU_A_00_00_N03.avif"
+  ]
+ },
+ {
+  "old": "image/tachi/ark_t08.jpg",
+  "old_file": "tsukihime-2000/assets/image/tachi/ark_t08.jpg",
+  "status": "mapped",
+  "remake_files": [
+   "TsukiREbuild/web/assets/img/ARU_A_00_00_N02.avif"
+  ]
+ },
+ {
+  "old": "image/tachi/ark_t09.jpg",
+  "old_file": "tsukihime-2000/assets/image/tachi/ark_t09.jpg",
+  "status": "mapped",
+  "remake_files": [
+   "TsukiREbuild/web/assets/img/ARU_A_03_00_N04.avif"
+  ]
+ },
+ {
+  "old": "image/tachi/ark_t10.jpg",
+  "old_file": "tsukihime-2000/assets/image/tachi/ark_t10.jpg",
+  "status": "mapped",
+  "remake_files": [
+   "TsukiREbuild/web/assets/img/ARU_A_07_02_N00.avif"
+  ]
+ },
+ {
+  "old": "image/tachi/ark_t11.jpg",
+  "old_file": "tsukihime-2000/assets/image/tachi/ark_t11.jpg",
+  "status": "mapped",
+  "remake_files": [
+   "TsukiREbuild/web/assets/img/ARU_A_10_01_N02.avif"
+  ]
+ },
+ {
+  "old": "image/tachi/ark_t12.jpg",
+  "old_file": "tsukihime-2000/assets/image/tachi/ark_t12.jpg",
+  "status": "mapped",
+  "remake_files": [
+   "TsukiREbuild/web/assets/img/ARU_A_07_02_N10.avif"
+  ]
+ },
+ {
+  "old": "image/tachi/ark_t13.jpg",
+  "old_file": "tsukihime-2000/assets/image/tachi/ark_t13.jpg",
+  "status": "mapped",
+  "remake_files": [
+   "TsukiREbuild/web/assets/img/ARU_A_00_07_N02.avif"
+  ]
+ },
+ {
+  "old": "image/tachi/ark_t14.jpg",
+  "old_file": "tsukihime-2000/assets/image/tachi/ark_t14.jpg",
+  "status": "mapped",
+  "remake_files": [
+   "TsukiREbuild/web/assets/img/ARU_A_00_06_N00.avif"
+  ]
+ },
+ {
+  "old": "image/tachi/ark_t15.jpg",
+  "old_file": "tsukihime-2000/assets/image/tachi/ark_t15.jpg",
+  "status": "approximate",
+  "remake_files": [
+   "TsukiREbuild/web/assets/img/ARU_A_10_00_N00.avif"
+  ]
+ },
+ {
+  "old": "image/tachi/ark_t16.jpg",
+  "old_file": "tsukihime-2000/assets/image/tachi/ark_t16.jpg",
+  "status": "mapped",
+  "remake_files": [
+   "TsukiREbuild/web/assets/img/ARU_A_07_04_N01.avif"
+  ]
+ },
+ {
+  "old": "image/tachi/ark_t17.jpg",
+  "old_file": "tsukihime-2000/assets/image/tachi/ark_t17.jpg",
+  "status": "mapped",
+  "remake_files": [
+   "TsukiREbuild/web/assets/img/ARU_A_10_01_N04.avif"
+  ]
+ },
+ {
+  "old": "image/tachi/ark_t18.jpg",
+  "old_file": "tsukihime-2000/assets/image/tachi/ark_t18.jpg",
+  "status": "approximate",
+  "remake_files": [
+   "TsukiREbuild/web/assets/img/ARU_A_18_05_N00.avif"
+  ]
+ },
+ {
+  "old": "image/tachi/ark_t20.jpg",
+  "old_file": "tsukihime-2000/assets/image/tachi/ark_t20.jpg",
+  "status": "approximate",
+  "remake_files": [
+   "TsukiREbuild/web/assets/img/ARU_A_18_06_N01.avif"
+  ]
+ },
+ {
+  "old": "image/tachi/ark_t20b.jpg",
+  "old_file": "tsukihime-2000/assets/image/tachi/ark_t20b.jpg",
+  "status": "mapped",
+  "remake_files": [
+   "TsukiREbuild/web/assets/img/ARU_A_18_06_N01.avif"
+  ]
+ },
+ {
+  "old": "image/tachi/ark_t21.jpg",
+  "old_file": "tsukihime-2000/assets/image/tachi/ark_t21.jpg",
+  "status": "mapped",
+  "remake_files": [
+   "TsukiREbuild/web/assets/img/ARU_A_00_08_N00.avif"
+  ]
+ },
+ {
+  "old": "image/tachi/ark_t22.jpg",
+  "old_file": "tsukihime-2000/assets/image/tachi/ark_t22.jpg",
+  "status": "mapped",
+  "remake_files": [
+   "TsukiREbuild/web/assets/img/ARU_A_30_00_N00.avif"
+  ]
+ },
+ {
+  "old": "image/tachi/ark_t23.jpg",
+  "old_file": "tsukihime-2000/assets/image/tachi/ark_t23.jpg",
+  "status": "approximate",
+  "remake_files": [
+   "TsukiREbuild/web/assets/img/ARU_A_18_06_N01.avif"
+  ]
+ },
+ {
+  "old": "image/tachi/ark_t23b.jpg",
+  "old_file": "tsukihime-2000/assets/image/tachi/ark_t23b.jpg",
+  "status": "mapped",
+  "remake_files": [
+   "TsukiREbuild/web/assets/img/ARU_A_18_06_N01.avif"
+  ]
+ },
+ {
+  "old": "image/tachi/ark_t30.jpg",
+  "old_file": "tsukihime-2000/assets/image/tachi/ark_t30.jpg",
+  "status": "mapped",
+  "remake_files": [
+   "TsukiREbuild/web/assets/img/ARU_A_80_04_N01.avif"
+  ]
+ },
+ {
+  "old": "image/tachi/ark_t31a.jpg",
+  "old_file": "tsukihime-2000/assets/image/tachi/ark_t31a.jpg",
+  "status": "approximate",
+  "remake_files": [
+   "TsukiREbuild/web/assets/img/ARU_A_82_01_N04.avif"
+  ]
+ },
+ {
+  "old": "image/tachi/ark_t31b.jpg",
+  "old_file": "tsukihime-2000/assets/image/tachi/ark_t31b.jpg",
+  "status": "approximate",
+  "remake_files": [
+   "TsukiREbuild/web/assets/img/ARU_A_82_01_N04.avif"
+  ]
+ },
+ {
+  "old": "image/tachi/cel_t01a.jpg",
+  "old_file": "tsukihime-2000/assets/image/tachi/cel_t01a.jpg",
+  "status": "mapped",
+  "remake_files": [
+   "TsukiREbuild/web/assets/img/SIE_A_00_00_N00.avif"
+  ]
+ },
+ {
+  "old": "image/tachi/cel_t01b.jpg",
+  "old_file": "tsukihime-2000/assets/image/tachi/cel_t01b.jpg",
+  "status": "mapped",
+  "remake_files": [
+   "TsukiREbuild/web/assets/img/SIE_A_16_00_N01.avif"
+  ]
+ },
+ {
+  "old": "image/tachi/cel_t01c.jpg",
+  "old_file": "tsukihime-2000/assets/image/tachi/cel_t01c.jpg",
+  "status": "generated",
+  "remake_files": [
+   "asset-mapping/generated/tachi/cel_t01c.png"
+  ]
+ },
+ {
+  "old": "image/tachi/cel_t02.jpg",
+  "old_file": "tsukihime-2000/assets/image/tachi/cel_t02.jpg",
+  "status": "mapped",
+  "remake_files": [
+   "TsukiREbuild/web/assets/img/SIE_A_00_01_N03.avif"
+  ]
+ },
+ {
+  "old": "image/tachi/cel_t03.jpg",
+  "old_file": "tsukihime-2000/assets/image/tachi/cel_t03.jpg",
+  "status": "mapped",
+  "remake_files": [
+   "TsukiREbuild/web/assets/img/SIE_A_00_00_N04.avif"
+  ]
+ },
+ {
+  "old": "image/tachi/cel_t04.jpg",
+  "old_file": "tsukihime-2000/assets/image/tachi/cel_t04.jpg",
+  "status": "mapped",
+  "remake_files": [
+   "TsukiREbuild/web/assets/img/SIE_A_00_01_N05.avif"
+  ]
+ },
+ {
+  "old": "image/tachi/cel_t05.jpg",
+  "old_file": "tsukihime-2000/assets/image/tachi/cel_t05.jpg",
+  "status": "mapped",
+  "remake_files": [
+   "TsukiREbuild/web/assets/img/SIE_A_00_00_N09.avif"
+  ]
+ },
+ {
+  "old": "image/tachi/cel_t06a.jpg",
+  "old_file": "tsukihime-2000/assets/image/tachi/cel_t06a.jpg",
+  "status": "mapped",
+  "remake_files": [
+   "TsukiREbuild/web/assets/img/SIE_A_12_02_N23.avif"
+  ]
+ },
+ {
+  "old": "image/tachi/cel_t06b.jpg",
+  "old_file": "tsukihime-2000/assets/image/tachi/cel_t06b.jpg",
+  "status": "mapped",
+  "remake_files": [
+   "TsukiREbuild/web/assets/img/SIE_A_16_02_N12.avif"
+  ]
+ },
+ {
+  "old": "image/tachi/cel_t06c.jpg",
+  "old_file": "tsukihime-2000/assets/image/tachi/cel_t06c.jpg",
+  "status": "mapped",
+  "remake_files": [
+   "TsukiREbuild/web/assets/img/SIE_A_54_00_N03.avif"
+  ]
+ },
+ {
+  "old": "image/tachi/cel_t07a.jpg",
+  "old_file": "tsukihime-2000/assets/image/tachi/cel_t07a.jpg",
+  "status": "mapped",
+  "remake_files": [
+   "TsukiREbuild/web/assets/img/SIE_A_12_02_N03.avif"
+  ]
+ },
+ {
+  "old": "image/tachi/cel_t07b.jpg",
+  "old_file": "tsukihime-2000/assets/image/tachi/cel_t07b.jpg",
+  "status": "mapped",
+  "remake_files": [
+   "TsukiREbuild/web/assets/img/SIE_A_16_02_N03.avif"
+  ]
+ },
+ {
+  "old": "image/tachi/cel_t07c.jpg",
+  "old_file": "tsukihime-2000/assets/image/tachi/cel_t07c.jpg",
+  "status": "mapped",
+  "remake_files": [
+   "TsukiREbuild/web/assets/img/SIE_A_54_00_N01.avif"
+  ]
+ },
+ {
+  "old": "image/tachi/cel_t07d.jpg",
+  "old_file": "tsukihime-2000/assets/image/tachi/cel_t07d.jpg",
+  "status": "mapped",
+  "remake_files": [
+   "TsukiREbuild/web/assets/img/SIE_A_54_00_N09.avif"
+  ]
+ },
+ {
+  "old": "image/tachi/cel_t08.jpg",
+  "old_file": "tsukihime-2000/assets/image/tachi/cel_t08.jpg",
+  "status": "mapped",
+  "remake_files": [
+   "TsukiREbuild/web/assets/img/SIE_A_12_08_N06.avif"
+  ]
+ },
+ {
+  "old": "image/tachi/cel_t08b.jpg",
+  "old_file": "tsukihime-2000/assets/image/tachi/cel_t08b.jpg",
+  "status": "mapped",
+  "remake_files": [
+   "TsukiREbuild/web/assets/img/SIE_A_12_08_N07.avif"
+  ]
+ },
+ {
+  "old": "image/tachi/cel_t09.jpg",
+  "old_file": "tsukihime-2000/assets/image/tachi/cel_t09.jpg",
+  "status": "mapped",
+  "remake_files": [
+   "TsukiREbuild/web/assets/img/SIE_A_00_06_N00.avif"
+  ]
+ },
+ {
+  "old": "image/tachi/cel_t09b.jpg",
+  "old_file": "tsukihime-2000/assets/image/tachi/cel_t09b.jpg",
+  "status": "mapped",
+  "remake_files": [
+   "TsukiREbuild/web/assets/img/SIE_A_00_06_N04.avif"
+  ]
+ },
+ {
+  "old": "image/tachi/cel_t10.jpg",
+  "old_file": "tsukihime-2000/assets/image/tachi/cel_t10.jpg",
+  "status": "mapped",
+  "remake_files": [
+   "TsukiREbuild/web/assets/img/SIE_A_12_06_N05.avif"
+  ]
+ },
+ {
+  "old": "image/tachi/cel_t10a.jpg",
+  "old_file": "tsukihime-2000/assets/image/tachi/cel_t10a.jpg",
+  "status": "mapped",
+  "remake_files": [
+   "TsukiREbuild/web/assets/img/SIE_A_12_06_N04.avif"
+  ]
+ },
+ {
+  "old": "image/tachi/cel_t10b.jpg",
+  "old_file": "tsukihime-2000/assets/image/tachi/cel_t10b.jpg",
+  "status": "mapped",
+  "remake_files": [
+   "TsukiREbuild/web/assets/img/SIE_A_16_04_N03.avif"
+  ]
+ },
+ {
+  "old": "image/tachi/cel_t10d.jpg",
+  "old_file": "tsukihime-2000/assets/image/tachi/cel_t10d.jpg",
+  "status": "mapped",
+  "remake_files": [
+   "TsukiREbuild/web/assets/img/SIE_A_12_06_N04.avif"
+  ]
+ },
+ {
+  "old": "image/tachi/cel_t11.jpg",
+  "old_file": "tsukihime-2000/assets/image/tachi/cel_t11.jpg",
+  "status": "mapped",
+  "remake_files": [
+   "TsukiREbuild/web/assets/img/SIE_A_12_05_N01.avif"
+  ]
+ },
+ {
+  "old": "image/tachi/cel_t12.jpg",
+  "old_file": "tsukihime-2000/assets/image/tachi/cel_t12.jpg",
+  "status": "mapped",
+  "remake_files": [
+   "TsukiREbuild/web/assets/img/SIE_A_12_09_N05.avif"
+  ]
+ },
+ {
+  "old": "image/tachi/cel_t13.jpg",
+  "old_file": "tsukihime-2000/assets/image/tachi/cel_t13.jpg",
+  "status": "mapped",
+  "remake_files": [
+   "TsukiREbuild/web/assets/img/SIE_L_14_00_N01.avif"
+  ]
+ },
+ {
+  "old": "image/tachi/cel_t14.jpg",
+  "old_file": "tsukihime-2000/assets/image/tachi/cel_t14.jpg",
+  "status": "mapped",
+  "remake_files": [
+   "TsukiREbuild/web/assets/img/SIE_A_54_00_N07.avif"
+  ]
+ },
+ {
+  "old": "image/tachi/cel_t14b.jpg",
+  "old_file": "tsukihime-2000/assets/image/tachi/cel_t14b.jpg",
+  "status": "mapped",
+  "remake_files": [
+   "TsukiREbuild/web/assets/img/SIE_A_54_00_N12.avif"
+  ]
+ },
+ {
+  "old": "image/tachi/cel_t15.jpg",
+  "old_file": "tsukihime-2000/assets/image/tachi/cel_t15.jpg",
+  "status": "approximate",
+  "remake_files": [
+   "TsukiREbuild/web/assets/img/SIE_A_15_00_N00.avif"
+  ]
+ },
+ {
+  "old": "image/tachi/cel_t16.jpg",
+  "old_file": "tsukihime-2000/assets/image/tachi/cel_t16.jpg",
+  "status": "generated",
+  "remake_files": [
+   "asset-mapping/generated/tachi/cel_t16.png"
+  ]
+ },
+ {
+  "old": "image/tachi/cel_t20.jpg",
+  "old_file": "tsukihime-2000/assets/image/tachi/cel_t20.jpg",
+  "status": "mapped",
+  "remake_files": [
+   "TsukiREbuild/web/assets/img/SIE_A_90_00_N04.avif"
+  ]
+ },
+ {
+  "old": "image/tachi/hal_t01.jpg",
+  "old_file": "tsukihime-2000/assets/image/tachi/hal_t01.jpg",
+  "status": "generated",
+  "remake_files": [
+   "asset-mapping/generated/tachi/hal_t01.png"
+  ]
+ },
+ {
+  "old": "image/tachi/hal_t02.jpg",
+  "old_file": "tsukihime-2000/assets/image/tachi/hal_t02.jpg",
+  "status": "generated",
+  "remake_files": [
+   "asset-mapping/generated/tachi/hal_t02.png"
+  ]
+ },
+ {
+  "old": "image/tachi/hal_t03.jpg",
+  "old_file": "tsukihime-2000/assets/image/tachi/hal_t03.jpg",
+  "status": "generated",
+  "remake_files": [
+   "asset-mapping/generated/tachi/hal_t03.png"
+  ]
+ },
+ {
+  "old": "image/tachi/hal_t04.jpg",
+  "old_file": "tsukihime-2000/assets/image/tachi/hal_t04.jpg",
+  "status": "generated",
+  "remake_files": [
+   "asset-mapping/generated/tachi/hal_t04.png"
+  ]
+ },
+ {
+  "old": "image/tachi/hal_t05.jpg",
+  "old_file": "tsukihime-2000/assets/image/tachi/hal_t05.jpg",
+  "status": "generated",
+  "remake_files": [
+   "asset-mapping/generated/tachi/hal_t05.png"
+  ]
+ },
+ {
+  "old": "image/tachi/his_t01.jpg",
+  "old_file": "tsukihime-2000/assets/image/tachi/his_t01.jpg",
+  "status": "mapped",
+  "remake_files": [
+   "TsukiREbuild/web/assets/img/HIS_A_20_00_N00.avif"
+  ]
+ },
+ {
+  "old": "image/tachi/his_t01b.jpg",
+  "old_file": "tsukihime-2000/assets/image/tachi/his_t01b.jpg",
+  "status": "mapped",
+  "remake_files": [
+   "TsukiREbuild/web/assets/img/HIS_A_20_04_N05.avif"
+  ]
+ },
+ {
+  "old": "image/tachi/his_t01c.jpg",
+  "old_file": "tsukihime-2000/assets/image/tachi/his_t01c.jpg",
+  "status": "approximate",
+  "remake_files": [
+   "TsukiREbuild/web/assets/img/HIS_A_20_00_N00.avif"
+  ]
+ },
+ {
+  "old": "image/tachi/his_t02.jpg",
+  "old_file": "tsukihime-2000/assets/image/tachi/his_t02.jpg",
+  "status": "mapped",
+  "remake_files": [
+   "TsukiREbuild/web/assets/img/HIS_L_20_00_N14.avif"
+  ]
+ },
+ {
+  "old": "image/tachi/his_t03.jpg",
+  "old_file": "tsukihime-2000/assets/image/tachi/his_t03.jpg",
+  "status": "mapped",
+  "remake_files": [
+   "TsukiREbuild/web/assets/img/HIS_L_20_00_N14.avif"
+  ]
+ },
+ {
+  "old": "image/tachi/his_t04.jpg",
+  "old_file": "tsukihime-2000/assets/image/tachi/his_t04.jpg",
+  "status": "mapped",
+  "remake_files": [
+   "TsukiREbuild/web/assets/img/HIS_L_10_05_N01.avif"
+  ]
+ },
+ {
+  "old": "image/tachi/his_t05.jpg",
+  "old_file": "tsukihime-2000/assets/image/tachi/his_t05.jpg",
+  "status": "mapped",
+  "remake_files": [
+   "TsukiREbuild/web/assets/img/HIS_A_00_01_N01.avif"
+  ]
+ },
+ {
+  "old": "image/tachi/his_t07.jpg",
+  "old_file": "tsukihime-2000/assets/image/tachi/his_t07.jpg",
+  "status": "mapped",
+  "remake_files": [
+   "TsukiREbuild/web/assets/img/HIS_A_00_02_N01.avif"
+  ]
+ },
+ {
+  "old": "image/tachi/his_t08.jpg",
+  "old_file": "tsukihime-2000/assets/image/tachi/his_t08.jpg",
+  "status": "mapped",
+  "remake_files": [
+   "TsukiREbuild/web/assets/img/HIS_A_00_00_N00.avif"
+  ]
+ },
+ {
+  "old": "image/tachi/his_t09.jpg",
+  "old_file": "tsukihime-2000/assets/image/tachi/his_t09.jpg",
+  "status": "approximate",
+  "remake_files": [
+   "TsukiREbuild/web/assets/img/HIS_L_20_00_N13.avif"
+  ]
+ },
+ {
+  "old": "image/tachi/his_t10.jpg",
+  "old_file": "tsukihime-2000/assets/image/tachi/his_t10.jpg",
+  "status": "mapped",
+  "remake_files": [
+   "TsukiREbuild/web/assets/img/HIS_A_00_02_N00.avif"
+  ]
+ },
+ {
+  "old": "image/tachi/his_t11.jpg",
+  "old_file": "tsukihime-2000/assets/image/tachi/his_t11.jpg",
+  "status": "generated",
+  "remake_files": [
+   "asset-mapping/generated/tachi/his_t11.png"
+  ]
+ },
+ {
+  "old": "image/tachi/his_t12.jpg",
+  "old_file": "tsukihime-2000/assets/image/tachi/his_t12.jpg",
+  "status": "mapped",
+  "remake_files": [
+   "TsukiREbuild/web/assets/img/HIS_L_20_00_N12.avif"
+  ]
+ },
+ {
+  "old": "image/tachi/his_t13.jpg",
+  "old_file": "tsukihime-2000/assets/image/tachi/his_t13.jpg",
+  "status": "mapped",
+  "remake_files": [
+   "TsukiREbuild/web/assets/img/HIS_A_20_00_N05.avif"
+  ]
+ },
+ {
+  "old": "image/tachi/his_t14.jpg",
+  "old_file": "tsukihime-2000/assets/image/tachi/his_t14.jpg",
+  "status": "approximate",
+  "remake_files": [
+   "TsukiREbuild/web/assets/img/HIS_L_10_05_N01.avif"
+  ]
+ },
+ {
+  "old": "image/tachi/his_t15.jpg",
+  "old_file": "tsukihime-2000/assets/image/tachi/his_t15.jpg",
+  "status": "mapped",
+  "remake_files": [
+   "TsukiREbuild/web/assets/img/HIS_A_00_06_N00.avif"
+  ]
+ },
+ {
+  "old": "image/tachi/his_t16.jpg",
+  "old_file": "tsukihime-2000/assets/image/tachi/his_t16.jpg",
+  "status": "mapped",
+  "remake_files": [
+   "TsukiREbuild/web/assets/img/HIS_A_20_04_N00.avif"
+  ]
+ },
+ {
+  "old": "image/tachi/his_t16b.jpg",
+  "old_file": "tsukihime-2000/assets/image/tachi/his_t16b.jpg",
+  "status": "mapped",
+  "remake_files": [
+   "TsukiREbuild/web/assets/img/HIS_L_20_04_N02.avif"
+  ]
+ },
+ {
+  "old": "image/tachi/his_t17.jpg",
+  "old_file": "tsukihime-2000/assets/image/tachi/his_t17.jpg",
+  "status": "mapped",
+  "remake_files": [
+   "TsukiREbuild/web/assets/img/HIS_A_20_00_N09.avif"
+  ]
+ },
+ {
+  "old": "image/tachi/his_t18.jpg",
+  "old_file": "tsukihime-2000/assets/image/tachi/his_t18.jpg",
+  "status": "mapped",
+  "remake_files": [
+   "TsukiREbuild/web/assets/img/HIS_A_20_00_N07.avif"
+  ]
+ },
+ {
+  "old": "image/tachi/his_t19.jpg",
+  "old_file": "tsukihime-2000/assets/image/tachi/his_t19.jpg",
+  "status": "approximate",
+  "remake_files": [
+   "TsukiREbuild/web/assets/img/HIS_A_00_05_N00.avif"
+  ]
+ },
+ {
+  "old": "image/tachi/his_t20.jpg",
+  "old_file": "tsukihime-2000/assets/image/tachi/his_t20.jpg",
+  "status": "mapped",
+  "remake_files": [
+   "TsukiREbuild/web/assets/img/HIS_A_20_07_N00.avif"
+  ]
+ },
+ {
+  "old": "image/tachi/his_t21.jpg",
+  "old_file": "tsukihime-2000/assets/image/tachi/his_t21.jpg",
+  "status": "mapped",
+  "remake_files": [
+   "TsukiREbuild/web/assets/img/HIS_A_20_07_N00.avif"
+  ]
+ },
+ {
+  "old": "image/tachi/his_t21b.jpg",
+  "old_file": "tsukihime-2000/assets/image/tachi/his_t21b.jpg",
+  "status": "mapped",
+  "remake_files": [
+   "TsukiREbuild/web/assets/img/HIS_A_20_07_N00.avif"
+  ]
+ },
+ {
+  "old": "image/tachi/his_t22.jpg",
+  "old_file": "tsukihime-2000/assets/image/tachi/his_t22.jpg",
+  "status": "mapped",
+  "remake_files": [
+   "TsukiREbuild/web/assets/img/HIS_A_20_00_N15.avif"
+  ]
+ },
+ {
+  "old": "image/tachi/his_t23.jpg",
+  "old_file": "tsukihime-2000/assets/image/tachi/his_t23.jpg",
+  "status": "mapped",
+  "remake_files": [
+   "TsukiREbuild/web/assets/img/HIS_A_00_04_N00.avif"
+  ]
+ },
+ {
+  "old": "image/tachi/his_t24.jpg",
+  "old_file": "tsukihime-2000/assets/image/tachi/his_t24.jpg",
+  "status": "mapped",
+  "remake_files": [
+   "TsukiREbuild/web/assets/img/HIS_L_20_03_N00.avif"
+  ]
+ },
+ {
+  "old": "image/tachi/his_t25.jpg",
+  "old_file": "tsukihime-2000/assets/image/tachi/his_t25.jpg",
+  "status": "mapped",
+  "remake_files": [
+   "TsukiREbuild/web/assets/img/HIS_A_20_03_N01.avif"
+  ]
+ },
+ {
+  "old": "image/tachi/his_t26.jpg",
+  "old_file": "tsukihime-2000/assets/image/tachi/his_t26.jpg",
+  "status": "mapped",
+  "remake_files": [
+   "TsukiREbuild/web/assets/img/HIS_L_10_05_N01.avif"
+  ]
+ },
+ {
+  "old": "image/tachi/his_t28.jpg",
+  "old_file": "tsukihime-2000/assets/image/tachi/his_t28.jpg",
+  "status": "mapped",
+  "remake_files": [
+   "TsukiREbuild/web/assets/img/HIS_L_20_03_N04.avif"
+  ]
+ },
+ {
+  "old": "image/tachi/his_t29.jpg",
+  "old_file": "tsukihime-2000/assets/image/tachi/his_t29.jpg",
+  "status": "approximate",
+  "remake_files": [
+   "TsukiREbuild/web/assets/img/HIS_L_00_04_N01.avif"
+  ]
+ },
+ {
+  "old": "image/tachi/kemo_t01.jpg",
+  "old_file": "tsukihime-2000/assets/image/tachi/kemo_t01.jpg",
+  "status": "approximate",
+  "remake_files": [
+   "TsukiREbuild/web/assets/img/KRO_A_00_05_N00.avif"
+  ]
+ },
+ {
+  "old": "image/tachi/kemo_t02.jpg",
+  "old_file": "tsukihime-2000/assets/image/tachi/kemo_t02.jpg",
+  "status": "approximate",
+  "remake_files": [
+   "TsukiREbuild/web/assets/img/KRO_L_31_03_N00.avif"
+  ]
+ },
+ {
+  "old": "image/tachi/kemo_t03.jpg",
+  "old_file": "tsukihime-2000/assets/image/tachi/kemo_t03.jpg",
+  "status": "approximate",
+  "remake_files": [
+   "TsukiREbuild/web/assets/img/KRO_A_01_10_N00.avif"
+  ]
+ },
+ {
+  "old": "image/tachi/kemo_t04.jpg",
+  "old_file": "tsukihime-2000/assets/image/tachi/kemo_t04.jpg",
+  "status": "approximate",
+  "remake_files": [
+   "TsukiREbuild/web/assets/img/KRO_A_01_07_N00.avif"
+  ]
+ },
+ {
+  "old": "image/tachi/kemo_t05.jpg",
+  "old_file": "tsukihime-2000/assets/image/tachi/kemo_t05.jpg",
+  "status": "generated",
+  "remake_files": [
+   "asset-mapping/generated/tachi/kemo_t05.png"
+  ]
+ },
+ {
+  "old": "image/tachi/koha_t01a.jpg",
+  "old_file": "tsukihime-2000/assets/image/tachi/koha_t01a.jpg",
+  "status": "mapped",
+  "remake_files": [
+   "TsukiREbuild/web/assets/img/KOH_A_00_30_N00.avif"
+  ]
+ },
+ {
+  "old": "image/tachi/koha_t01b.jpg",
+  "old_file": "tsukihime-2000/assets/image/tachi/koha_t01b.jpg",
+  "status": "generated",
+  "remake_files": [
+   "asset-mapping/generated/tachi/koha_t01b.png"
+  ]
+ },
+ {
+  "old": "image/tachi/koha_t01c.jpg",
+  "old_file": "tsukihime-2000/assets/image/tachi/koha_t01c.jpg",
+  "status": "generated",
+  "remake_files": [
+   "asset-mapping/generated/tachi/koha_t01c.png"
+  ]
+ },
+ {
+  "old": "image/tachi/koha_t02.jpg",
+  "old_file": "tsukihime-2000/assets/image/tachi/koha_t02.jpg",
+  "status": "mapped",
+  "remake_files": [
+   "TsukiREbuild/web/assets/img/KOH_L_00_30_N02.avif"
+  ]
+ },
+ {
+  "old": "image/tachi/koha_t02b.jpg",
+  "old_file": "tsukihime-2000/assets/image/tachi/koha_t02b.jpg",
+  "status": "mapped",
+  "remake_files": [
+   "TsukiREbuild/web/assets/img/KOH_L_00_00_N01.avif"
+  ]
+ },
+ {
+  "old": "image/tachi/koha_t03.jpg",
+  "old_file": "tsukihime-2000/assets/image/tachi/koha_t03.jpg",
+  "status": "mapped",
+  "remake_files": [
+   "TsukiREbuild/web/assets/img/KOH_L_10_30_N01.avif"
+  ]
+ },
+ {
+  "old": "image/tachi/koha_t03b.jpg",
+  "old_file": "tsukihime-2000/assets/image/tachi/koha_t03b.jpg",
+  "status": "mapped",
+  "remake_files": [
+   "TsukiREbuild/web/assets/img/KOH_L_00_01_N02.avif"
+  ]
+ },
+ {
+  "old": "image/tachi/koha_t04.jpg",
+  "old_file": "tsukihime-2000/assets/image/tachi/koha_t04.jpg",
+  "status": "mapped",
+  "remake_files": [
+   "TsukiREbuild/web/assets/img/KOH_A_10_35_N00.avif"
+  ]
+ },
+ {
+  "old": "image/tachi/koha_t04b.jpg",
+  "old_file": "tsukihime-2000/assets/image/tachi/koha_t04b.jpg",
+  "status": "approximate",
+  "remake_files": [
+   "TsukiREbuild/web/assets/img/KOH_A_10_35_N00.avif"
+  ]
+ },
+ {
+  "old": "image/tachi/koha_t05.jpg",
+  "old_file": "tsukihime-2000/assets/image/tachi/koha_t05.jpg",
+  "status": "mapped",
+  "remake_files": [
+   "TsukiREbuild/web/assets/img/KOH_A_00_32_N03.avif"
+  ]
+ },
+ {
+  "old": "image/tachi/koha_t05b.jpg",
+  "old_file": "tsukihime-2000/assets/image/tachi/koha_t05b.jpg",
+  "status": "mapped",
+  "remake_files": [
+   "TsukiREbuild/web/assets/img/KOH_L_05_02_N00.avif"
+  ]
+ },
+ {
+  "old": "image/tachi/koha_t06.jpg",
+  "old_file": "tsukihime-2000/assets/image/tachi/koha_t06.jpg",
+  "status": "approximate",
+  "remake_files": [
+   "TsukiREbuild/web/assets/img/KOH_A_00_30_N00.avif"
+  ]
+ },
+ {
+  "old": "image/tachi/koha_t07.jpg",
+  "old_file": "tsukihime-2000/assets/image/tachi/koha_t07.jpg",
+  "status": "approximate",
+  "remake_files": [
+   "TsukiREbuild/web/assets/img/KOH_A_00_33_N00.avif"
+  ]
+ },
+ {
+  "old": "image/tachi/koha_t08.jpg",
+  "old_file": "tsukihime-2000/assets/image/tachi/koha_t08.jpg",
+  "status": "mapped",
+  "remake_files": [
+   "TsukiREbuild/web/assets/img/KOH_L_10_08_N01.avif"
+  ]
+ },
+ {
+  "old": "image/tachi/koha_t09.jpg",
+  "old_file": "tsukihime-2000/assets/image/tachi/koha_t09.jpg",
+  "status": "mapped",
+  "remake_files": [
+   "TsukiREbuild/web/assets/img/KOH_L_10_30_N00.avif"
+  ]
+ },
+ {
+  "old": "image/tachi/koha_t09b.jpg",
+  "old_file": "tsukihime-2000/assets/image/tachi/koha_t09b.jpg",
+  "status": "mapped",
+  "remake_files": [
+   "TsukiREbuild/web/assets/img/KOH_L_05_00_N01.avif"
+  ]
+ },
+ {
+  "old": "image/tachi/koha_t10.jpg",
+  "old_file": "tsukihime-2000/assets/image/tachi/koha_t10.jpg",
+  "status": "mapped",
+  "remake_files": [
+   "TsukiREbuild/web/assets/img/KOH_L_05_00_N01.avif"
+  ]
+ },
+ {
+  "old": "image/tachi/koha_t11.jpg",
+  "old_file": "tsukihime-2000/assets/image/tachi/koha_t11.jpg",
+  "status": "approximate",
+  "remake_files": [
+   "TsukiREbuild/web/assets/img/KOH_L_05_01_N01.avif"
+  ]
+ },
+ {
+  "old": "image/tachi/koha_t12.jpg",
+  "old_file": "tsukihime-2000/assets/image/tachi/koha_t12.jpg",
+  "status": "mapped",
+  "remake_files": [
+   "TsukiREbuild/web/assets/img/KOH_L_10_07_N01.avif"
+  ]
+ },
+ {
+  "old": "image/tachi/koha_t13.jpg",
+  "old_file": "tsukihime-2000/assets/image/tachi/koha_t13.jpg",
+  "status": "approximate",
+  "remake_files": [
+   "TsukiREbuild/web/assets/img/KOH_L_00_01_N02.avif"
+  ]
+ },
+ {
+  "old": "image/tachi/koha_t14.jpg",
+  "old_file": "tsukihime-2000/assets/image/tachi/koha_t14.jpg",
+  "status": "approximate",
+  "remake_files": [
+   "TsukiREbuild/web/assets/img/KOH_L_10_04_N01.avif"
+  ]
+ },
+ {
+  "old": "image/tachi/koha_t15.jpg",
+  "old_file": "tsukihime-2000/assets/image/tachi/koha_t15.jpg",
+  "status": "mapped",
+  "remake_files": [
+   "TsukiREbuild/web/assets/img/KOH_L_10_02_N01.avif"
+  ]
+ },
+ {
+  "old": "image/tachi/koha_t16.jpg",
+  "old_file": "tsukihime-2000/assets/image/tachi/koha_t16.jpg",
+  "status": "approximate",
+  "remake_files": [
+   "TsukiREbuild/web/assets/img/KOH_L_10_08_N01.avif"
+  ]
+ },
+ {
+  "old": "image/tachi/koha_t17.jpg",
+  "old_file": "tsukihime-2000/assets/image/tachi/koha_t17.jpg",
+  "status": "approximate",
+  "remake_files": [
+   "TsukiREbuild/web/assets/img/KOH_L_10_08_N01.avif"
+  ]
+ },
+ {
+  "old": "image/tachi/koha_t17b.jpg",
+  "old_file": "tsukihime-2000/assets/image/tachi/koha_t17b.jpg",
+  "status": "approximate",
+  "remake_files": [
+   "TsukiREbuild/web/assets/img/KOH_L_10_08_N01.avif"
+  ]
+ },
+ {
+  "old": "image/tachi/koha_t18.jpg",
+  "old_file": "tsukihime-2000/assets/image/tachi/koha_t18.jpg",
+  "status": "mapped",
+  "remake_files": [
+   "TsukiREbuild/web/assets/img/KOH_A_00_30_N07.avif"
+  ]
+ },
+ {
+  "old": "image/tachi/koha_t19.jpg",
+  "old_file": "tsukihime-2000/assets/image/tachi/koha_t19.jpg",
+  "status": "approximate",
+  "remake_files": [
+   "TsukiREbuild/web/assets/img/KOH_L_10_07_N01.avif"
+  ]
+ },
+ {
+  "old": "image/tachi/man_t01.jpg",
+  "old_file": "tsukihime-2000/assets/image/tachi/man_t01.jpg",
+  "status": "approximate",
+  "remake_files": [
+   "TsukiREbuild/web/assets/img/Z01_A_00_31_N00.avif"
+  ]
+ },
+ {
+  "old": "image/tachi/man_t03.jpg",
+  "old_file": "tsukihime-2000/assets/image/tachi/man_t03.jpg",
+  "status": "mapped",
+  "remake_files": [
+   "TsukiREbuild/web/assets/img/Z01_A_00_00_A00.avif"
+  ]
+ },
+ {
+  "old": "image/tachi/nero_t01a.jpg",
+  "old_file": "tsukihime-2000/assets/image/tachi/nero_t01a.jpg",
+  "status": "generated",
+  "remake_files": [
+   "asset-mapping/generated/tachi/nero_t01a.png"
+  ]
+ },
+ {
+  "old": "image/tachi/nero_t01b.jpg",
+  "old_file": "tsukihime-2000/assets/image/tachi/nero_t01b.jpg",
+  "status": "generated",
+  "remake_files": [
+   "asset-mapping/generated/tachi/nero_t01b.png"
+  ]
+ },
+ {
+  "old": "image/tachi/nero_t02a.jpg",
+  "old_file": "tsukihime-2000/assets/image/tachi/nero_t02a.jpg",
+  "status": "generated",
+  "remake_files": [
+   "asset-mapping/generated/tachi/nero_t02a.png"
+  ]
+ },
+ {
+  "old": "image/tachi/nero_t02b.jpg",
+  "old_file": "tsukihime-2000/assets/image/tachi/nero_t02b.jpg",
+  "status": "generated",
+  "remake_files": [
+   "asset-mapping/generated/tachi/nero_t02b.png"
+  ]
+ },
+ {
+  "old": "image/tachi/nero_t02c.jpg",
+  "old_file": "tsukihime-2000/assets/image/tachi/nero_t02c.jpg",
+  "status": "generated",
+  "remake_files": [
+   "asset-mapping/generated/tachi/nero_t02c.png"
+  ]
+ },
+ {
+  "old": "image/tachi/nero_t02d.jpg",
+  "old_file": "tsukihime-2000/assets/image/tachi/nero_t02d.jpg",
+  "status": "generated",
+  "remake_files": [
+   "asset-mapping/generated/tachi/nero_t02d.png"
+  ]
+ },
+ {
+  "old": "image/tachi/nero_t02e.jpg",
+  "old_file": "tsukihime-2000/assets/image/tachi/nero_t02e.jpg",
+  "status": "generated",
+  "remake_files": [
+   "asset-mapping/generated/tachi/nero_t02e.png"
+  ]
+ },
+ {
+  "old": "image/tachi/nero_t02f.jpg",
+  "old_file": "tsukihime-2000/assets/image/tachi/nero_t02f.jpg",
+  "status": "generated",
+  "remake_files": [
+   "asset-mapping/generated/tachi/nero_t02f.png"
+  ]
+ },
+ {
+  "old": "image/tachi/nero_t03.jpg",
+  "old_file": "tsukihime-2000/assets/image/tachi/nero_t03.jpg",
+  "status": "generated",
+  "remake_files": [
+   "asset-mapping/generated/tachi/nero_t03.png"
+  ]
+ },
+ {
+  "old": "image/tachi/nero_t04.jpg",
+  "old_file": "tsukihime-2000/assets/image/tachi/nero_t04.jpg",
+  "status": "generated",
+  "remake_files": [
+   "asset-mapping/generated/tachi/nero_t04.png"
+  ]
+ },
+ {
+  "old": "image/tachi/nero_t04b.jpg",
+  "old_file": "tsukihime-2000/assets/image/tachi/nero_t04b.jpg",
+  "status": "generated",
+  "remake_files": [
+   "asset-mapping/generated/tachi/nero_t04b.png"
+  ]
+ },
+ {
+  "old": "image/tachi/osiete.jpg",
+  "old_file": "tsukihime-2000/assets/image/tachi/osiete.jpg",
+  "status": "mapped",
+  "remake_files": [
+   "TsukiREbuild/web/assets/zh/img/IMG2578.avif"
+  ]
+ },
+ {
+  "old": "image/tachi/roa_t01a.jpg",
+  "old_file": "tsukihime-2000/assets/image/tachi/roa_t01a.jpg",
+  "status": "mapped",
+  "remake_files": [
+   "TsukiREbuild/web/assets/img/ROA_L_00_00_N01.avif"
+  ]
+ },
+ {
+  "old": "image/tachi/roa_t02a.jpg",
+  "old_file": "tsukihime-2000/assets/image/tachi/roa_t02a.jpg",
+  "status": "mapped",
+  "remake_files": [
+   "TsukiREbuild/web/assets/img/ROA_A_02_04_N02.avif"
+  ]
+ },
+ {
+  "old": "image/tachi/roa_t03a.jpg",
+  "old_file": "tsukihime-2000/assets/image/tachi/roa_t03a.jpg",
+  "status": "mapped",
+  "remake_files": [
+   "TsukiREbuild/web/assets/img/ROA_A_00_03_N00.avif"
+  ]
+ },
+ {
+  "old": "image/tachi/roa_t03c.jpg",
+  "old_file": "tsukihime-2000/assets/image/tachi/roa_t03c.jpg",
+  "status": "mapped",
+  "remake_files": [
+   "TsukiREbuild/web/assets/img/ROA_A_00_03_A01.avif"
+  ]
+ },
+ {
+  "old": "image/tachi/roa_t04a.jpg",
+  "old_file": "tsukihime-2000/assets/image/tachi/roa_t04a.jpg",
+  "status": "mapped",
+  "remake_files": [
+   "TsukiREbuild/web/assets/img/ROA_A_41_01_N02.avif"
+  ]
+ },
+ {
+  "old": "image/tachi/roa_t04c.jpg",
+  "old_file": "tsukihime-2000/assets/image/tachi/roa_t04c.jpg",
+  "status": "mapped",
+  "remake_files": [
+   "TsukiREbuild/web/assets/img/ROA_A_41_01_N01.avif"
+  ]
+ },
+ {
+  "old": "image/tachi/roa_t05a.jpg",
+  "old_file": "tsukihime-2000/assets/image/tachi/roa_t05a.jpg",
+  "status": "mapped",
+  "remake_files": [
+   "TsukiREbuild/web/assets/img/ROA_A_41_01_N00.avif"
+  ]
+ },
+ {
+  "old": "image/tachi/roa_t05c.jpg",
+  "old_file": "tsukihime-2000/assets/image/tachi/roa_t05c.jpg",
+  "status": "not_needed",
+  "remake_files": []
+ },
+ {
+  "old": "image/tachi/roa_t07a.jpg",
+  "old_file": "tsukihime-2000/assets/image/tachi/roa_t07a.jpg",
+  "status": "approximate",
+  "remake_files": [
+   "TsukiREbuild/web/assets/img/ROA_A_31_02_N00.avif"
+  ]
+ },
+ {
+  "old": "image/tachi/roa_t07b.jpg",
+  "old_file": "tsukihime-2000/assets/image/tachi/roa_t07b.jpg",
+  "status": "approximate",
+  "remake_files": [
+   "TsukiREbuild/web/assets/img/ROA_A_31_02_N00.avif"
+  ]
+ },
+ {
+  "old": "image/tachi/roa_t07c.jpg",
+  "old_file": "tsukihime-2000/assets/image/tachi/roa_t07c.jpg",
+  "status": "approximate",
+  "remake_files": [
+   "TsukiREbuild/web/assets/img/ROA_A_31_03_A00.avif"
+  ]
+ },
+ {
+  "old": "image/tachi/siki_t01.jpg",
+  "old_file": "tsukihime-2000/assets/image/tachi/siki_t01.jpg",
+  "status": "mapped",
+  "remake_files": [
+   "TsukiREbuild/web/assets/img/BOY_A_50_00_N00.avif"
+  ]
+ },
+ {
+  "old": "image/tachi/stk_t01.jpg",
+  "old_file": "tsukihime-2000/assets/image/tachi/stk_t01.jpg",
+  "status": "mapped",
+  "remake_files": [
+   "TsukiREbuild/web/assets/img/SAT_A_00_03_N01.avif"
+  ]
+ },
+ {
+  "old": "image/tachi/stk_t02.jpg",
+  "old_file": "tsukihime-2000/assets/image/tachi/stk_t02.jpg",
+  "status": "approximate",
+  "remake_files": [
+   "TsukiREbuild/web/assets/img/SAT_A_00_02_N00.avif"
+  ]
+ },
+ {
+  "old": "image/tachi/stk_t03.jpg",
+  "old_file": "tsukihime-2000/assets/image/tachi/stk_t03.jpg",
+  "status": "mapped",
+  "remake_files": [
+   "TsukiREbuild/web/assets/img/SAT_A_10_01_N02.avif"
+  ]
+ },
+ {
+  "old": "image/tachi/stk_t04.jpg",
+  "old_file": "tsukihime-2000/assets/image/tachi/stk_t04.jpg",
+  "status": "approximate",
+  "remake_files": [
+   "TsukiREbuild/web/assets/img/SAT_A_40_02_N00.avif"
+  ]
+ },
+ {
+  "old": "image/tachi/stk_t06.jpg",
+  "old_file": "tsukihime-2000/assets/image/tachi/stk_t06.jpg",
+  "status": "generated",
+  "remake_files": [
+   "asset-mapping/generated/tachi/stk_t06.png"
+  ]
+ },
+ {
+  "old": "image/tachi/stk_t07.jpg",
+  "old_file": "tsukihime-2000/assets/image/tachi/stk_t07.jpg",
+  "status": "mapped",
+  "remake_files": [
+   "TsukiREbuild/web/assets/img/SAT_A_00_08_N01.avif"
+  ]
+ },
+ {
+  "old": "image/tachi/stk_t08.jpg",
+  "old_file": "tsukihime-2000/assets/image/tachi/stk_t08.jpg",
+  "status": "approximate",
+  "remake_files": [
+   "TsukiREbuild/web/assets/img/SAT_A_10_00_N09.avif"
+  ]
+ },
+ {
+  "old": "image/tachi/stk_t09.jpg",
+  "old_file": "tsukihime-2000/assets/image/tachi/stk_t09.jpg",
+  "status": "approximate",
+  "remake_files": [
+   "TsukiREbuild/web/assets/img/SAT_A_10_00_N08.avif"
+  ]
+ },
+ {
+  "old": "image/tachi/stk_t10.jpg",
+  "old_file": "tsukihime-2000/assets/image/tachi/stk_t10.jpg",
+  "status": "approximate",
+  "remake_files": [
+   "TsukiREbuild/web/assets/img/SAT_A_00_03_N00.avif"
+  ]
+ },
+ {
+  "old": "image/tachi/stk_t11.jpg",
+  "old_file": "tsukihime-2000/assets/image/tachi/stk_t11.jpg",
+  "status": "approximate",
+  "remake_files": [
+   "TsukiREbuild/web/assets/img/SAT_A_00_03_N03.avif"
+  ]
+ },
+ {
+  "old": "image/tachi/stk_t12.jpg",
+  "old_file": "tsukihime-2000/assets/image/tachi/stk_t12.jpg",
+  "status": "generated",
+  "remake_files": [
+   "asset-mapping/generated/tachi/stk_t12.png"
+  ]
+ },
+ {
+  "old": "image/tachi/stk_t13.jpg",
+  "old_file": "tsukihime-2000/assets/image/tachi/stk_t13.jpg",
+  "status": "mapped",
+  "remake_files": [
+   "TsukiREbuild/web/assets/img/SAT_A_00_07_N00.avif"
+  ]
+ },
+ {
+  "old": "image/title/title1.jpg",
+  "old_file": "tsukihime-2000/assets/image/title/title1.jpg",
+  "status": "approximate",
+  "remake_files": [
+   "TsukiREbuild/web/assets/ui/TITLE_PARTS_JA/title_bg2.webp",
+   "TsukiREbuild/web/assets/ui/TITLE_PARTS_JA/title_titlelog.webp"
+  ]
+ },
+ {
+  "old": "image/title/title2.jpg",
+  "old_file": "tsukihime-2000/assets/image/title/title2.jpg",
+  "status": "approximate",
+  "remake_files": [
+   "TsukiREbuild/web/assets/ui/TITLE_PARTS_JA/title_bg4.webp",
+   "TsukiREbuild/web/assets/ui/TITLE_PARTS_JA/title_titlelog.webp"
+  ]
+ },
+ {
+  "old": "image/title/titlebtn1.jpg",
+  "old_file": "tsukihime-2000/assets/image/title/titlebtn1.jpg",
+  "status": "approximate",
+  "remake_files": [
+   "TsukiREbuild/web/assets/zh/ui/TITLE_PARTS_JA/titlemenu.webp"
+  ]
+ },
+ {
+  "old": "image/title/titlebtn2.jpg",
+  "old_file": "tsukihime-2000/assets/image/title/titlebtn2.jpg",
+  "status": "approximate",
+  "remake_files": [
+   "TsukiREbuild/web/assets/zh/ui/TITLE_PARTS_JA/titlemenu.webp"
+  ]
+ },
+ {
+  "old": "image/word/day_01.jpg",
+  "old_file": "tsukihime-2000/assets/image/word/day_01.jpg",
+  "status": "generated",
+  "remake_files": [
+   "asset-mapping/generated/word/day_01.png"
+  ]
+ },
+ {
+  "old": "image/word/day_02.jpg",
+  "old_file": "tsukihime-2000/assets/image/word/day_02.jpg",
+  "status": "generated",
+  "remake_files": [
+   "asset-mapping/generated/word/day_02.png"
+  ]
+ },
+ {
+  "old": "image/word/day_03.jpg",
+  "old_file": "tsukihime-2000/assets/image/word/day_03.jpg",
+  "status": "generated",
+  "remake_files": [
+   "asset-mapping/generated/word/day_03.png"
+  ]
+ },
+ {
+  "old": "image/word/day_04.jpg",
+  "old_file": "tsukihime-2000/assets/image/word/day_04.jpg",
+  "status": "generated",
+  "remake_files": [
+   "asset-mapping/generated/word/day_04.png"
+  ]
+ },
+ {
+  "old": "image/word/day_05.jpg",
+  "old_file": "tsukihime-2000/assets/image/word/day_05.jpg",
+  "status": "generated",
+  "remake_files": [
+   "asset-mapping/generated/word/day_05.png"
+  ]
+ },
+ {
+  "old": "image/word/day_06.jpg",
+  "old_file": "tsukihime-2000/assets/image/word/day_06.jpg",
+  "status": "generated",
+  "remake_files": [
+   "asset-mapping/generated/word/day_06.png"
+  ]
+ },
+ {
+  "old": "image/word/day_07.jpg",
+  "old_file": "tsukihime-2000/assets/image/word/day_07.jpg",
+  "status": "generated",
+  "remake_files": [
+   "asset-mapping/generated/word/day_07.png"
+  ]
+ },
+ {
+  "old": "image/word/day_08.jpg",
+  "old_file": "tsukihime-2000/assets/image/word/day_08.jpg",
+  "status": "generated",
+  "remake_files": [
+   "asset-mapping/generated/word/day_08.png"
+  ]
+ },
+ {
+  "old": "image/word/day_09.jpg",
+  "old_file": "tsukihime-2000/assets/image/word/day_09.jpg",
+  "status": "generated",
+  "remake_files": [
+   "asset-mapping/generated/word/day_09.png"
+  ]
+ },
+ {
+  "old": "image/word/day_10.jpg",
+  "old_file": "tsukihime-2000/assets/image/word/day_10.jpg",
+  "status": "generated",
+  "remake_files": [
+   "asset-mapping/generated/word/day_10.png"
+  ]
+ },
+ {
+  "old": "image/word/day_11.jpg",
+  "old_file": "tsukihime-2000/assets/image/word/day_11.jpg",
+  "status": "generated",
+  "remake_files": [
+   "asset-mapping/generated/word/day_11.png"
+  ]
+ },
+ {
+  "old": "image/word/day_12.jpg",
+  "old_file": "tsukihime-2000/assets/image/word/day_12.jpg",
+  "status": "generated",
+  "remake_files": [
+   "asset-mapping/generated/word/day_12.png"
+  ]
+ },
+ {
+  "old": "image/word/day_13.jpg",
+  "old_file": "tsukihime-2000/assets/image/word/day_13.jpg",
+  "status": "generated",
+  "remake_files": [
+   "asset-mapping/generated/word/day_13.png"
+  ]
+ },
+ {
+  "old": "image/word/ed_01.jpg",
+  "old_file": "tsukihime-2000/assets/image/word/ed_01.jpg",
+  "status": "generated",
+  "remake_files": [
+   "asset-mapping/generated/word/ed_01.png"
+  ]
+ },
+ {
+  "old": "image/word/ed_02.jpg",
+  "old_file": "tsukihime-2000/assets/image/word/ed_02.jpg",
+  "status": "generated",
+  "remake_files": [
+   "asset-mapping/generated/word/ed_02.png"
+  ]
+ },
+ {
+  "old": "image/word/ed_03.jpg",
+  "old_file": "tsukihime-2000/assets/image/word/ed_03.jpg",
+  "status": "generated",
+  "remake_files": [
+   "asset-mapping/generated/word/ed_03.png"
+  ]
+ },
+ {
+  "old": "image/word/ed_04.jpg",
+  "old_file": "tsukihime-2000/assets/image/word/ed_04.jpg",
+  "status": "generated",
+  "remake_files": [
+   "asset-mapping/generated/word/ed_04.png"
+  ]
+ },
+ {
+  "old": "image/word/ed_05.jpg",
+  "old_file": "tsukihime-2000/assets/image/word/ed_05.jpg",
+  "status": "generated",
+  "remake_files": [
+   "asset-mapping/generated/word/ed_05.png"
+  ]
+ },
+ {
+  "old": "image/word/ed_06.jpg",
+  "old_file": "tsukihime-2000/assets/image/word/ed_06.jpg",
+  "status": "generated",
+  "remake_files": [
+   "asset-mapping/generated/word/ed_06.png"
+  ]
+ },
+ {
+  "old": "image/word/ed_07.jpg",
+  "old_file": "tsukihime-2000/assets/image/word/ed_07.jpg",
+  "status": "generated",
+  "remake_files": [
+   "asset-mapping/generated/word/ed_07.png"
+  ]
+ },
+ {
+  "old": "image/word/ed_08.jpg",
+  "old_file": "tsukihime-2000/assets/image/word/ed_08.jpg",
+  "status": "generated",
+  "remake_files": [
+   "asset-mapping/generated/word/ed_08.png"
+  ]
+ },
+ {
+  "old": "image/word/ed_09.jpg",
+  "old_file": "tsukihime-2000/assets/image/word/ed_09.jpg",
+  "status": "generated",
+  "remake_files": [
+   "asset-mapping/generated/word/ed_09.png"
+  ]
+ },
+ {
+  "old": "image/word/ed_10.jpg",
+  "old_file": "tsukihime-2000/assets/image/word/ed_10.jpg",
+  "status": "generated",
+  "remake_files": [
+   "asset-mapping/generated/word/ed_10.png"
+  ]
+ },
+ {
+  "old": "image/word/ed_11.jpg",
+  "old_file": "tsukihime-2000/assets/image/word/ed_11.jpg",
+  "status": "generated",
+  "remake_files": [
+   "asset-mapping/generated/word/ed_11.png"
+  ]
+ },
+ {
+  "old": "image/word/ed_12.jpg",
+  "old_file": "tsukihime-2000/assets/image/word/ed_12.jpg",
+  "status": "generated",
+  "remake_files": [
+   "asset-mapping/generated/word/ed_12.png"
+  ]
+ },
+ {
+  "old": "image/word/ed_13.jpg",
+  "old_file": "tsukihime-2000/assets/image/word/ed_13.jpg",
+  "status": "generated",
+  "remake_files": [
+   "asset-mapping/generated/word/ed_13.png"
+  ]
+ },
+ {
+  "old": "image/word/ed_14.jpg",
+  "old_file": "tsukihime-2000/assets/image/word/ed_14.jpg",
+  "status": "generated",
+  "remake_files": [
+   "asset-mapping/generated/word/ed_14.png"
+  ]
+ },
+ {
+  "old": "image/word/ed_15.jpg",
+  "old_file": "tsukihime-2000/assets/image/word/ed_15.jpg",
+  "status": "generated",
+  "remake_files": [
+   "asset-mapping/generated/word/ed_15.png"
+  ]
+ },
+ {
+  "old": "image/word/ed_16.jpg",
+  "old_file": "tsukihime-2000/assets/image/word/ed_16.jpg",
+  "status": "generated",
+  "remake_files": [
+   "asset-mapping/generated/word/ed_16.png"
+  ]
+ },
+ {
+  "old": "image/word/ed_17.jpg",
+  "old_file": "tsukihime-2000/assets/image/word/ed_17.jpg",
+  "status": "approximate",
+  "remake_files": [
+   "TsukiREbuild/web/assets/ui/TITLE_PARTS_JA/titlemenu__c_type-moon.webp"
+  ]
+ },
+ {
+  "old": "image/word/end.jpg",
+  "old_file": "tsukihime-2000/assets/image/word/end.jpg",
+  "status": "approximate",
+  "remake_files": [
+   "TsukiREbuild/web/assets/img/IMG2524.avif"
+  ]
+ },
+ {
+  "old": "image/word/epi.jpg",
+  "old_file": "tsukihime-2000/assets/image/word/epi.jpg",
+  "status": "approximate",
+  "remake_files": [
+   "TsukiREbuild/web/assets/zh/ui/MENU_PARTS_JA/system_phasetitle_ja.webp"
+  ]
+ },
+ {
+  "old": "image/word/fin.jpg",
+  "old_file": "tsukihime-2000/assets/image/word/fin.jpg",
+  "status": "generated",
+  "remake_files": [
+   "asset-mapping/generated/word/fin.png"
+  ]
+ },
+ {
+  "old": "image/word/paki_03a.jpg",
+  "old_file": "tsukihime-2000/assets/image/word/paki_03a.jpg",
+  "status": "approximate",
+  "remake_files": [
+   "TsukiREbuild/web/assets/zh/ui/MENU_PARTS_JA/system_phasetitle_ja.webp"
+  ]
+ },
+ {
+  "old": "image/word/paki_03b.jpg",
+  "old_file": "tsukihime-2000/assets/image/word/paki_03b.jpg",
+  "status": "missing",
+  "remake_files": []
+ },
+ {
+  "old": "image/word/paki_04a.jpg",
+  "old_file": "tsukihime-2000/assets/image/word/paki_04a.jpg",
+  "status": "missing",
+  "remake_files": []
+ },
+ {
+  "old": "image/word/paki_05a.jpg",
+  "old_file": "tsukihime-2000/assets/image/word/paki_05a.jpg",
+  "status": "missing",
+  "remake_files": []
+ },
+ {
+  "old": "image/word/paki_06a.jpg",
+  "old_file": "tsukihime-2000/assets/image/word/paki_06a.jpg",
+  "status": "missing",
+  "remake_files": []
+ },
+ {
+  "old": "image/word/paki_07a.jpg",
+  "old_file": "tsukihime-2000/assets/image/word/paki_07a.jpg",
+  "status": "missing",
+  "remake_files": []
+ },
+ {
+  "old": "image/word/paki_08a.jpg",
+  "old_file": "tsukihime-2000/assets/image/word/paki_08a.jpg",
+  "status": "missing",
+  "remake_files": []
+ },
+ {
+  "old": "image/word/paki_09a.jpg",
+  "old_file": "tsukihime-2000/assets/image/word/paki_09a.jpg",
+  "status": "missing",
+  "remake_files": []
+ },
+ {
+  "old": "image/word/paki_10a.jpg",
+  "old_file": "tsukihime-2000/assets/image/word/paki_10a.jpg",
+  "status": "missing",
+  "remake_files": []
+ },
+ {
+  "old": "image/word/paki_11a.jpg",
+  "old_file": "tsukihime-2000/assets/image/word/paki_11a.jpg",
+  "status": "missing",
+  "remake_files": []
+ },
+ {
+  "old": "image/word/paki_12a.jpg",
+  "old_file": "tsukihime-2000/assets/image/word/paki_12a.jpg",
+  "status": "missing",
+  "remake_files": []
+ },
+ {
+  "old": "image/word/paki_13a.jpg",
+  "old_file": "tsukihime-2000/assets/image/word/paki_13a.jpg",
+  "status": "missing",
+  "remake_files": []
+ },
+ {
+  "old": "image/word/paki_13b.jpg",
+  "old_file": "tsukihime-2000/assets/image/word/paki_13b.jpg",
+  "status": "missing",
+  "remake_files": []
+ },
+ {
+  "old": "image/word/park_01a.jpg",
+  "old_file": "tsukihime-2000/assets/image/word/park_01a.jpg",
+  "status": "approximate",
+  "remake_files": [
+   "TsukiREbuild/web/assets/zh/ui/MENU_PARTS_JA/system_phasetitle_ja.webp"
+  ]
+ },
+ {
+  "old": "image/word/park_02a.jpg",
+  "old_file": "tsukihime-2000/assets/image/word/park_02a.jpg",
+  "status": "approximate",
+  "remake_files": [
+   "TsukiREbuild/web/assets/zh/ui/MENU_PARTS_JA/system_phasetitle_ja.webp"
+  ]
+ },
+ {
+  "old": "image/word/park_03a.jpg",
+  "old_file": "tsukihime-2000/assets/image/word/park_03a.jpg",
+  "status": "missing",
+  "remake_files": []
+ },
+ {
+  "old": "image/word/park_04a.jpg",
+  "old_file": "tsukihime-2000/assets/image/word/park_04a.jpg",
+  "status": "missing",
+  "remake_files": []
+ },
+ {
+  "old": "image/word/park_05a.jpg",
+  "old_file": "tsukihime-2000/assets/image/word/park_05a.jpg",
+  "status": "approximate",
+  "remake_files": [
+   "TsukiREbuild/web/assets/zh/ui/MENU_PARTS_JA/system_phasetitle_ja.webp"
+  ]
+ },
+ {
+  "old": "image/word/park_06a.jpg",
+  "old_file": "tsukihime-2000/assets/image/word/park_06a.jpg",
+  "status": "approximate",
+  "remake_files": [
+   "TsukiREbuild/web/assets/zh/ui/MENU_PARTS_JA/system_phasetitle_ja.webp"
+  ]
+ },
+ {
+  "old": "image/word/park_07a.jpg",
+  "old_file": "tsukihime-2000/assets/image/word/park_07a.jpg",
+  "status": "approximate",
+  "remake_files": [
+   "TsukiREbuild/web/assets/zh/ui/MENU_PARTS_JA/system_phasetitle_ja.webp"
+  ]
+ },
+ {
+  "old": "image/word/park_08a.jpg",
+  "old_file": "tsukihime-2000/assets/image/word/park_08a.jpg",
+  "status": "approximate",
+  "remake_files": [
+   "TsukiREbuild/web/assets/zh/ui/MENU_PARTS_JA/system_phasetitle_ja.webp"
+  ]
+ },
+ {
+  "old": "image/word/park_09a.jpg",
+  "old_file": "tsukihime-2000/assets/image/word/park_09a.jpg",
+  "status": "approximate",
+  "remake_files": [
+   "TsukiREbuild/web/assets/zh/ui/MENU_PARTS_JA/system_phasetitle_ja.webp"
+  ]
+ },
+ {
+  "old": "image/word/park_10a.jpg",
+  "old_file": "tsukihime-2000/assets/image/word/park_10a.jpg",
+  "status": "approximate",
+  "remake_files": [
+   "TsukiREbuild/web/assets/zh/ui/MENU_PARTS_JA/system_phasetitle_ja.webp"
+  ]
+ },
+ {
+  "old": "image/word/park_11a.jpg",
+  "old_file": "tsukihime-2000/assets/image/word/park_11a.jpg",
+  "status": "approximate",
+  "remake_files": [
+   "TsukiREbuild/web/assets/zh/ui/MENU_PARTS_JA/system_phasetitle_ja.webp"
+  ]
+ },
+ {
+  "old": "image/word/park_11b.jpg",
+  "old_file": "tsukihime-2000/assets/image/word/park_11b.jpg",
+  "status": "missing",
+  "remake_files": []
+ },
+ {
+  "old": "image/word/park_12a.jpg",
+  "old_file": "tsukihime-2000/assets/image/word/park_12a.jpg",
+  "status": "approximate",
+  "remake_files": [
+   "TsukiREbuild/web/assets/zh/ui/MENU_PARTS_JA/system_phasetitle_ja.webp"
+  ]
+ },
+ {
+  "old": "image/word/park_13a.jpg",
+  "old_file": "tsukihime-2000/assets/image/word/park_13a.jpg",
+  "status": "approximate",
+  "remake_files": [
+   "TsukiREbuild/web/assets/zh/ui/MENU_PARTS_JA/system_phasetitle_ja.webp"
+  ]
+ },
+ {
+  "old": "image/word/park_13b.jpg",
+  "old_file": "tsukihime-2000/assets/image/word/park_13b.jpg",
+  "status": "missing",
+  "remake_files": []
+ },
+ {
+  "old": "image/word/pcel_05a.jpg",
+  "old_file": "tsukihime-2000/assets/image/word/pcel_05a.jpg",
+  "status": "approximate",
+  "remake_files": [
+   "TsukiREbuild/web/assets/zh/ui/MENU_PARTS_JA/system_phasetitle_ja.webp"
+  ]
+ },
+ {
+  "old": "image/word/pcel_06a.jpg",
+  "old_file": "tsukihime-2000/assets/image/word/pcel_06a.jpg",
+  "status": "approximate",
+  "remake_files": [
+   "TsukiREbuild/web/assets/zh/ui/MENU_PARTS_JA/system_phasetitle_ja.webp"
+  ]
+ },
+ {
+  "old": "image/word/pcel_07a.jpg",
+  "old_file": "tsukihime-2000/assets/image/word/pcel_07a.jpg",
+  "status": "approximate",
+  "remake_files": [
+   "TsukiREbuild/web/assets/zh/ui/MENU_PARTS_JA/system_phasetitle_ja.webp"
+  ]
+ },
+ {
+  "old": "image/word/pcel_08a.jpg",
+  "old_file": "tsukihime-2000/assets/image/word/pcel_08a.jpg",
+  "status": "approximate",
+  "remake_files": [
+   "TsukiREbuild/web/assets/zh/ui/MENU_PARTS_JA/system_phasetitle_ja.webp"
+  ]
+ },
+ {
+  "old": "image/word/pcel_09a.jpg",
+  "old_file": "tsukihime-2000/assets/image/word/pcel_09a.jpg",
+  "status": "missing",
+  "remake_files": []
+ },
+ {
+  "old": "image/word/pcel_09b.jpg",
+  "old_file": "tsukihime-2000/assets/image/word/pcel_09b.jpg",
+  "status": "approximate",
+  "remake_files": [
+   "TsukiREbuild/web/assets/zh/ui/MENU_PARTS_JA/system_phasetitle_ja.webp"
+  ]
+ },
+ {
+  "old": "image/word/pcel_10a.jpg",
+  "old_file": "tsukihime-2000/assets/image/word/pcel_10a.jpg",
+  "status": "approximate",
+  "remake_files": [
+   "TsukiREbuild/web/assets/zh/ui/MENU_PARTS_JA/system_phasetitle_ja.webp"
+  ]
+ },
+ {
+  "old": "image/word/pcel_11a.jpg",
+  "old_file": "tsukihime-2000/assets/image/word/pcel_11a.jpg",
+  "status": "approximate",
+  "remake_files": [
+   "TsukiREbuild/web/assets/zh/ui/MENU_PARTS_JA/system_phasetitle_ja.webp"
+  ]
+ },
+ {
+  "old": "image/word/pcel_11b.jpg",
+  "old_file": "tsukihime-2000/assets/image/word/pcel_11b.jpg",
+  "status": "missing",
+  "remake_files": []
+ },
+ {
+  "old": "image/word/pcel_12a.jpg",
+  "old_file": "tsukihime-2000/assets/image/word/pcel_12a.jpg",
+  "status": "approximate",
+  "remake_files": [
+   "TsukiREbuild/web/assets/zh/ui/MENU_PARTS_JA/system_phasetitle_ja.webp"
+  ]
+ },
+ {
+  "old": "image/word/pcel_13a.jpg",
+  "old_file": "tsukihime-2000/assets/image/word/pcel_13a.jpg",
+  "status": "approximate",
+  "remake_files": [
+   "TsukiREbuild/web/assets/zh/ui/MENU_PARTS_JA/system_phasetitle_ja.webp"
+  ]
+ },
+ {
+  "old": "image/word/pcel_13b.jpg",
+  "old_file": "tsukihime-2000/assets/image/word/pcel_13b.jpg",
+  "status": "missing",
+  "remake_files": []
+ },
+ {
+  "old": "image/word/phis_04a.jpg",
+  "old_file": "tsukihime-2000/assets/image/word/phis_04a.jpg",
+  "status": "missing",
+  "remake_files": []
+ },
+ {
+  "old": "image/word/phis_05a.jpg",
+  "old_file": "tsukihime-2000/assets/image/word/phis_05a.jpg",
+  "status": "missing",
+  "remake_files": []
+ },
+ {
+  "old": "image/word/phis_06a.jpg",
+  "old_file": "tsukihime-2000/assets/image/word/phis_06a.jpg",
+  "status": "missing",
+  "remake_files": []
+ },
+ {
+  "old": "image/word/phis_07a.jpg",
+  "old_file": "tsukihime-2000/assets/image/word/phis_07a.jpg",
+  "status": "missing",
+  "remake_files": []
+ },
+ {
+  "old": "image/word/phis_07b.jpg",
+  "old_file": "tsukihime-2000/assets/image/word/phis_07b.jpg",
+  "status": "missing",
+  "remake_files": []
+ },
+ {
+  "old": "image/word/phis_08a.jpg",
+  "old_file": "tsukihime-2000/assets/image/word/phis_08a.jpg",
+  "status": "approximate",
+  "remake_files": [
+   "TsukiREbuild/web/assets/zh/ui/MENU_PARTS_JA/system_phasetitle_ja.webp"
+  ]
+ },
+ {
+  "old": "image/word/phis_09a.jpg",
+  "old_file": "tsukihime-2000/assets/image/word/phis_09a.jpg",
+  "status": "missing",
+  "remake_files": []
+ },
+ {
+  "old": "image/word/phis_10a.jpg",
+  "old_file": "tsukihime-2000/assets/image/word/phis_10a.jpg",
+  "status": "missing",
+  "remake_files": []
+ },
+ {
+  "old": "image/word/phis_11a.jpg",
+  "old_file": "tsukihime-2000/assets/image/word/phis_11a.jpg",
+  "status": "missing",
+  "remake_files": []
+ },
+ {
+  "old": "image/word/phis_12a.jpg",
+  "old_file": "tsukihime-2000/assets/image/word/phis_12a.jpg",
+  "status": "missing",
+  "remake_files": []
+ },
+ {
+  "old": "image/word/phis_13a.jpg",
+  "old_file": "tsukihime-2000/assets/image/word/phis_13a.jpg",
+  "status": "missing",
+  "remake_files": []
+ },
+ {
+  "old": "image/word/phis_14a.jpg",
+  "old_file": "tsukihime-2000/assets/image/word/phis_14a.jpg",
+  "status": "missing",
+  "remake_files": []
+ },
+ {
+  "old": "image/word/phis_14b.jpg",
+  "old_file": "tsukihime-2000/assets/image/word/phis_14b.jpg",
+  "status": "missing",
+  "remake_files": []
+ },
+ {
+  "old": "image/word/pkoha_05a.jpg",
+  "old_file": "tsukihime-2000/assets/image/word/pkoha_05a.jpg",
+  "status": "missing",
+  "remake_files": []
+ },
+ {
+  "old": "image/word/pkoha_06a.jpg",
+  "old_file": "tsukihime-2000/assets/image/word/pkoha_06a.jpg",
+  "status": "missing",
+  "remake_files": []
+ },
+ {
+  "old": "image/word/pkoha_06b.jpg",
+  "old_file": "tsukihime-2000/assets/image/word/pkoha_06b.jpg",
+  "status": "missing",
+  "remake_files": []
+ },
+ {
+  "old": "image/word/pkoha_07a.jpg",
+  "old_file": "tsukihime-2000/assets/image/word/pkoha_07a.jpg",
+  "status": "missing",
+  "remake_files": []
+ },
+ {
+  "old": "image/word/pkoha_08a.jpg",
+  "old_file": "tsukihime-2000/assets/image/word/pkoha_08a.jpg",
+  "status": "missing",
+  "remake_files": []
+ },
+ {
+  "old": "image/word/pkoha_09a.jpg",
+  "old_file": "tsukihime-2000/assets/image/word/pkoha_09a.jpg",
+  "status": "missing",
+  "remake_files": []
+ },
+ {
+  "old": "image/word/pkoha_10a.jpg",
+  "old_file": "tsukihime-2000/assets/image/word/pkoha_10a.jpg",
+  "status": "missing",
+  "remake_files": []
+ },
+ {
+  "old": "image/word/pkoha_11a.jpg",
+  "old_file": "tsukihime-2000/assets/image/word/pkoha_11a.jpg",
+  "status": "missing",
+  "remake_files": []
+ },
+ {
+  "old": "image/word/pkoha_12a.jpg",
+  "old_file": "tsukihime-2000/assets/image/word/pkoha_12a.jpg",
+  "status": "missing",
+  "remake_files": []
+ },
+ {
+  "old": "image/word/pro.jpg",
+  "old_file": "tsukihime-2000/assets/image/word/pro.jpg",
+  "status": "approximate",
+  "remake_files": [
+   "TsukiREbuild/web/assets/zh/ui/MENU_PARTS_JA/system_phasetitle_ja.webp"
+  ]
+ },
+ {
+  "old": "image/word/type_moon.jpg",
+  "old_file": "tsukihime-2000/assets/image/word/type_moon.jpg",
+  "status": "approximate",
+  "remake_files": [
+   "TsukiREbuild/web/assets/ui/PARTS/logo_fix_UpRGB__scale__x1_875000_.webp"
+  ]
+ }
+]

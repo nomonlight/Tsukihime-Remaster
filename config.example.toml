@@ -1,0 +1,9 @@
+[paths]
+# 多媒体素材包解压目录（默认即仓库根目录下的 assets/）
+inputs = "assets"
+# Ren'Py SDK 可执行文件（仅命令行运行 lint、test、images、shots 时需要）
+# macOS: "/path/to/renpy-8.6.1-sdk/renpy.app/Contents/MacOS/renpy"
+# Linux: "/path/to/renpy-8.6.1-sdk/renpy.sh"
+engine = "renpy-8.6.1-sdk/renpy.app/Contents/MacOS/renpy"
+# 可选：首次重建且需兼容旧存档时，指向上个版本的 game 目录以复用 .rpyc 语句编号
+# baseline_game = "/path/to/previous/game"

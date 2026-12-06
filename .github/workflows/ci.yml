@@ -1,0 +1,40 @@
+name: CI
+
+on:
+  push:
+    branches: [main]
+  pull_request:
+
+jobs:
+  verify:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: astral-sh/setup-uv@v5
+        with:
+          enable-cache: true
+
+      - name: Sync Python environment
+        run: uv sync --frozen
+
+      - name: Audit source tree and privacy rules
+        run: uv run python -I tools/release/source.py
+
+      - name: Check Python syntax
+        run: uv run python -B -m compileall -q tools tests
+
+      - name: Validate JSON data files
+        run: |
+          uv run python -I - <<'EOF'
+          import json
+          from pathlib import Path
+          files = sorted(Path("data").rglob("*.json"))
+          assert files, "No JSON files found in data/"
+          for path in files:
+              json.loads(path.read_text(encoding="utf-8"))
+          print(f"Validated {len(files)} JSON files.")
+          EOF
+
+      - name: Run voice tool unit tests
+        run: uv run python -B -m unittest discover -s tools/voice -p "test_*.py" -v

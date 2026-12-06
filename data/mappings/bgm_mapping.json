@@ -1,0 +1,154 @@
+[
+ {
+  "track": 1,
+  "old_title": "感情",
+  "remake_title": "感情：re",
+  "remake": [
+   "MOON01_BGM14"
+  ],
+  "status": "mapped",
+  "remake_files": [
+   "TsukiREbuild/web/assets/bgm/MOON01_BGM14.ogg"
+  ],
+  "loop": {
+   "start": 205929,
+   "end": 6130496,
+   "rate": 48000
+  }
+ },
+ {
+  "track": 2,
+  "old_title": "灯火",
+  "remake_title": "灯火：re",
+  "remake": [
+   "MOON01_BGM15A"
+  ],
+  "status": "mapped",
+  "remake_files": [
+   "TsukiREbuild/web/assets/bgm/MOON01_BGM15A.ogg"
+  ],
+  "loop": {
+   "start": 688535,
+   "end": 5697239,
+   "rate": 48000
+  }
+ },
+ {
+  "track": 3,
+  "old_title": "日向",
+  "remake_title": "日向：re",
+  "remake": [
+   "MOON01_BGM09A"
+  ],
+  "status": "mapped",
+  "remake_files": [
+   "TsukiREbuild/web/assets/bgm/MOON01_BGM09A.ogg"
+  ],
+  "loop": {
+   "start": 1721097,
+   "end": 4952317,
+   "rate": 48000
+  }
+ },
+ {
+  "track": 4,
+  "old_title": "幻舞",
+  "remake_title": "幻舞：re",
+  "remake": [
+   "MOON01_BGM16"
+  ],
+  "status": "mapped",
+  "remake_files": [
+   "TsukiREbuild/web/assets/bgm/MOON01_BGM16.ogg"
+  ],
+  "loop": {
+   "start": 508580,
+   "end": 5116580,
+   "rate": 48000
+  }
+ },
+ {
+  "track": 5,
+  "old_title": "訣別",
+  "remake_title": "",
+  "remake": [],
+  "status": "missing",
+  "remake_files": []
+ },
+ {
+  "track": 6,
+  "old_title": "妖夏",
+  "remake_title": "妖夏：re",
+  "remake": [
+   "MOON01_BGM26"
+  ],
+  "status": "mapped",
+  "remake_files": [
+   "TsukiREbuild/web/assets/bgm/MOON01_BGM26.ogg"
+  ],
+  "loop": {
+   "start": 998371,
+   "end": 6965566,
+   "rate": 48000
+  }
+ },
+ {
+  "track": 7,
+  "old_title": "望郷",
+  "remake_title": "望郷：re",
+  "remake": [
+   "MOON01_BGM03"
+  ],
+  "status": "mapped",
+  "remake_files": [
+   "TsukiREbuild/web/assets/bgm/MOON01_BGM03.ogg"
+  ],
+  "loop": {
+   "start": 1251529,
+   "end": 10194672,
+   "rate": 48000
+  }
+ },
+ {
+  "track": 8,
+  "old_title": "月姫",
+  "remake_title": "月姫：re",
+  "remake": [
+   "MOON01_BGM01"
+  ],
+  "status": "mapped",
+  "remake_files": [
+   "TsukiREbuild/web/assets/bgm/MOON01_BGM01.ogg"
+  ],
+  "loop": {
+   "start": 1340383,
+   "end": 10315267,
+   "rate": 48000
+  }
+ },
+ {
+  "track": 9,
+  "old_title": "月下",
+  "remake_title": "月下：re",
+  "remake": [
+   "MOON01_BGM02"
+  ],
+  "status": "mapped",
+  "remake_files": [
+   "TsukiREbuild/web/assets/bgm/MOON01_BGM02.ogg"
+  ],
+  "loop": {
+   "start": 0,
+   "end": 7328754,
+   "rate": 48000
+  }
+ },
+ {
+  "track": 10,
+  "old_title": "ever after",
+  "remake_title": "",
+  "remake": [],
+  "status": "missing",
+  "remake_files": []
+ }
+]
