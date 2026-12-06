@@ -1,6 +1,6 @@
 [project]
 name = "tsukihime-remaster"
-version = "1.1.0"
+version = "1.4.0"
 description = "Build, test, and packaging toolchain for Tsukihime-Remaster (Ren'Py)"
 readme = "README.md"
 requires-python = ">=3.11"
