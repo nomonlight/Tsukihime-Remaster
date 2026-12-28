@@ -18,14 +18,17 @@ import collections
 import csv
 import json
 import os
+import re
 import sys
 
 parser = argparse.ArgumentParser(description="从本地素材来源表重建详细映射")
 parser.add_argument("inputs", type=Path)
+parser.add_argument("--sync-repo", action="store_true", help="校验无误后同步裁剪表到 data/mappings/")
 args = parser.parse_args()
 ROOT = str(args.inputs.resolve())
 HERE = os.path.join(ROOT, "asset-mapping")
-OUTPUT = Path(__file__).resolve().parents[2] / "build/mappings"
+REPO_ROOT = Path(__file__).resolve().parents[2]
+OUTPUT = REPO_ROOT / "build/mappings"
 OUTPUT.mkdir(parents=True, exist_ok=True)
 OLD_ASSETS = os.path.join(ROOT, "tsukihime-2000", "assets")
 OLD_BGM = os.path.join(ROOT, "tsukihime-2000", "audio", "cd")
@@ -230,7 +233,31 @@ def main():
     print(f"问题 {len(problems)} 个")
     for p in problems[:60]:
         print(" -", p)
-    return 1 if problems else 0
+    if problems:
+        return 1
+    if args.sync_repo:
+        slim = []
+        for e in ordered:
+            item = {
+                "old": e["old"],
+                "old_file": e["old_file"],
+                "status": e["status"],
+                "remake_files": e.get("remake_files") or [],
+            }
+            if e["status"] == "not_needed":
+                m = re.search(r"Solid\('#[0-9a-fA-F]+'\)", e.get("why") or "")
+                if m:
+                    item["why"] = m.group(0)
+                elif "纯黑" in (e.get("content") or ""):
+                    item["content"] = "纯黑"
+            for k in ("xalign", "yalign"):
+                if k in e:
+                    item[k] = e[k]
+            slim.append(item)
+        target = REPO_ROOT / "data/mappings/mapping.json"
+        target.write_text(json.dumps(slim, ensure_ascii=False, indent=1) + "\n", encoding="utf-8")
+        print(f"已同步精简映射表：{target}（{len(slim)} 条）")
+    return 0
 
 
 if __name__ == "__main__":

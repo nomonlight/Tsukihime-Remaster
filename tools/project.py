@@ -96,7 +96,7 @@ def build(project, paths):
         out = stage / "tools/out"
         out.mkdir(parents=True)
         env = environment(stage, paths)
-        run("tools/convert/convert.py", env, "--endings", ENDINGS, "--keep-old", "event")
+        run("tools/convert/convert.py", env, "--endings", ENDINGS, "--keep-old", "r18")
         # The decoder cache can be several hundred MiB. It is only used during conversion.
         shutil.rmtree(out / "sprite_png", ignore_errors=True)
         report = json.loads((out / "report.json").read_text(encoding="utf-8"))

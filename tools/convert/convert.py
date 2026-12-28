@@ -55,7 +55,7 @@ CACHE = os.path.join(OUT, "sprite_png")
 
 ap = argparse.ArgumentParser()
 ap.add_argument("--endings", required=True)
-ap.add_argument("--keep-old", nargs="*", default=[], choices=["bg", "event", "tachi", "word"])
+ap.add_argument("--keep-old", nargs="*", default=[], choices=["bg", "event", "r18", "tachi", "word"])
 args = ap.parse_args()
 TARGET = args.endings.split(",")
 
@@ -301,12 +301,17 @@ def resolve(old):
         m = re.search(r"Solid\('(#[0-9a-fA-F]+)'\)", e.get("why") or "")
         solid = m.group(1) if m else ("#000" if "纯黑" in (e.get("content") or "") else None)
     usable = st in ("mapped", "generated") or (st == "approximate" and cat != "word")  # 文字图的 approximate 要裁精灵图，先用老图
+    is_r18 = cat == "event" and "_h" in stem
+    keep_old = (cat in args.keep_old and st != "generated") or ("r18" in args.keep_old and is_r18)
     if solid:
         a.update(source="纯色", file=solid)
-    elif usable and e.get("remake_files") and cat not in args.keep_old:
+    elif usable and e.get("remake_files") and not keep_old:
         a.update(source="generated" if st == "generated" else "remake", file=e["remake_files"][0])
     else:
         a.update(source="old", file=e["old_file"])
+    for k in ("xalign", "yalign"):
+        if k in e:
+            a[k] = e[k]
     if len(e.get("remake_files") or []) > 1 and a["source"] in ("remake", "generated"):
         a["note"] = "mapping 给了多张叠加图，只用了第一张"
     assets[old] = a
@@ -349,6 +354,11 @@ def materialize():
         elif a["category"] != "tachi":
             if a["source"] == "old" or a["category"] == "word":
                 lines.append(f'image {a["name"]} = fullscreen_old("{a["img"]}")  {label}')
+            elif "xalign" in a or "yalign" in a:
+                cw, ch = (w, min(h, round(w * 9 / 16))) if w * 9 <= h * 16 else (min(w, round(h * 16 / 9)), h)
+                cx = round((w - cw) * a.get("xalign", 0.5))
+                cy = round((h - ch) * a.get("yalign", 1.0))
+                lines.append(f'image {a["name"]} = Transform("{a["img"]}", crop=({cx}, {cy}, {cw}, {ch}), size=(1920, 1080))  {label}')
             else:
                 lines.append(f'image {a["name"]} = Transform("{a["img"]}", xysize=(1920, 1080), fit="cover")  {label}')
         else:

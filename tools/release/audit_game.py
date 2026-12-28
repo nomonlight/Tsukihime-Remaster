@@ -22,6 +22,16 @@ def script_chunks(raw):
         pos += 12
 
 
+def unpack_rpyb(raw):
+    for offset in (0, 16):
+        if len(raw) > offset:
+            try:
+                return zlib.decompress(raw[offset:])
+            except zlib.error:
+                pass
+    raise ValueError("不支持的 .rpyb 缓存格式")
+
+
 def png_has_forbidden_chunks(raw):
     if not raw.startswith(b"\x89PNG\r\n\x1a\n"):
         return False
@@ -47,7 +57,7 @@ def audit(archive):
             path = PurePosixPath(name)
             if path.is_absolute() or ".." in path.parts or find_private_hit(name.encode(), scanner):
                 raise ValueError(f"异常 ZIP 路径：{path.name}")
-            if set(path.parts) & {"saves", "persistent", ".git"} or path.name in {
+            if set(path.parts) & {"saves", "persistent", ".git", "__MACOSX"} or path.name.startswith("._") or path.name in {
                 "log.txt", "errors.txt", "traceback.txt", ".DS_Store", "zz_autotest.rpyc"
             }:
                 raise ValueError(f"发行包夹带开发文件：{name}")
@@ -64,6 +74,8 @@ def audit(archive):
                 raise ValueError(f"游戏文件可能含私人信息：{name}")
             if path.suffix.lower() == ".png" and png_has_forbidden_chunks(raw):
                 raise ValueError(f"PNG 含未清理的元数据或 C2PA 块：{name}")
+            if path.suffix == ".rpyb" and find_private_hit(unpack_rpyb(raw), scanner):
+                raise ValueError(f"编译缓存可能含私人信息：{name}")
             if path.suffix in (".rpyc", ".rpymc"):
                 if any(find_private_hit(chunk, scanner) for chunk in script_chunks(raw)):
                     raise ValueError(f"编译脚本可能含私人信息：{name}")

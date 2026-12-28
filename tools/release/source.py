@@ -95,11 +95,14 @@ def private_scanner():
             if val and len(val) >= 5:
                 terms.add(val)
     ssh_cfg = Path.home() / ".ssh/config"
-    if ssh_cfg.is_file():
-        for line in ssh_cfg.read_text(encoding="utf-8", errors="ignore").splitlines():
-            parts = line.split()
-            if len(parts) >= 2 and parts[0].lower() in ("host", "hostname", "user"):
-                terms |= {t for t in parts[1:] if len(t) >= 6 and "*" not in t and t.lower() not in _GENERIC_TERMS}
+    try:
+        if ssh_cfg.is_file():
+            for line in ssh_cfg.read_text(encoding="utf-8", errors="ignore").splitlines():
+                parts = line.split()
+                if len(parts) >= 2 and parts[0].lower() in ("host", "hostname", "user"):
+                    terms |= {t for t in parts[1:] if len(t) >= 6 and "*" not in t and t.lower() not in _GENERIC_TERMS}
+    except OSError:
+        pass
     literals = sorted({t.encode("utf-8").lower() for t in terms if t and len(t) >= 4 and t.lower() not in _GENERIC_TERMS})
     rx = re.compile(
         rb"(?:/users/|/home/|/var/folders/)[\w.-]+/"

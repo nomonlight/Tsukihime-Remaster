@@ -33,7 +33,7 @@ def main():
         parser.error("请先运行 python3 tools/project.py build")
     dest = ROOT / "dist"
     dest.mkdir(parents=True, exist_ok=True)
-    with tempfile.TemporaryDirectory(dir=dest) as tmp:
+    with tempfile.TemporaryDirectory(prefix="tkhm_dist_") as tmp:
         temp = Path(tmp)
         stage = temp / "stage"
         game = stage / "game"
@@ -80,8 +80,11 @@ def main():
             raise SystemExit("SDK 没有输出 ZIP；请检查所选平台的 SDK 组件")
         for archive in archives:
             audit(archive)
-            archive.replace(dest / archive.name)
-            print(dest / archive.name)
+            target = dest / archive.name
+            part = dest / (archive.name + ".part")
+            shutil.copyfile(archive, part)
+            part.replace(target)
+            print(target)
 
 
 if __name__ == "__main__":
